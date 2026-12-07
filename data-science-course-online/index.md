@@ -2,7 +2,7 @@
 
 > SkillKoder's Data Science Course Online is a live, instructor-led program covering Python, statistics, machine learning, deep learning and natural language processing. You build portfolio projects from data cleaning through modelling to a result you can defend in an interview, with placement assistance alongside. It assumes basic Python comfort and school-level maths, and you can attend a free demo class first.
 
-Canonical page: https://www.skillkoder.com/courses/data-science-course-online/  
+Canonical page: https://www.skillkoder.com/data-science-course-online/  
 Last updated: 6 December 2026  
 Provider: SkillKoder (https://www.skillkoder.com/)
 

@@ -68,7 +68,7 @@ Two or three projects that go end to end — messy source data, documented clean
 
 Avoid the tutorial datasets. Pick something you find genuinely interesting; it shows in how you talk about it.
 
-Our Data Analytics program covers every Tier 1 and Tier 2 skill above, built around the portfolio projects that get you through interviews. [See the Data Analytics course](https://www.skillkoder.com/courses/data-analytics-course-online/)
+Our Data Analytics program covers every Tier 1 and Tier 2 skill above, built around the portfolio projects that get you through interviews. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 

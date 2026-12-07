@@ -2,11 +2,11 @@
 
 > SkillKoder's Data Analytics course for beginners starts from zero. You begin with Excel, move to SQL and joins, then build your first Power BI visualisation on data you queried yourself. No coding, no degree and no prior tool experience are required: only school-level arithmetic, a computer and time set aside each week. Live classes are recorded, and you can try a free demo class first.
 
-Canonical page: https://www.skillkoder.com/courses/data-analytics-for-beginners/  
+Canonical page: https://www.skillkoder.com/data-analytics-for-beginners/  
 Last updated: 6 December 2026  
 Provider: SkillKoder (https://www.skillkoder.com/)
 
-This is a focused route within the [Data Analytics program](https://www.skillkoder.com/courses/data-analytics-course-online/).
+This is a focused route within the [Data Analytics program](https://www.skillkoder.com/data-analytics-course-online/).
 
 ## Data Analytics Course for Beginners at a glance
 
@@ -182,7 +182,7 @@ If you are working full time, the weekend or early-morning batches exist for exa
 
 ## Where this leads
 
-The full curriculum, tools and career outcomes are on the [Data Analytics course page](https://www.skillkoder.com/courses/data-analytics-course-online/). If you want to understand the destination before committing to the journey, read [what a data analyst actually does](https://www.skillkoder.com/careers/data-analyst/) — it describes a realistic working day rather than a job title.
+The full curriculum, tools and career outcomes are on the [Data Analytics course page](https://www.skillkoder.com/data-analytics-course-online/). If you want to understand the destination before committing to the journey, read [what a data analyst actually does](https://www.skillkoder.com/careers/data-analyst/) — it describes a realistic working day rather than a job title.
 
 ## Frequently asked questions
 

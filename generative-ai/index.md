@@ -2,7 +2,7 @@
 
 > SkillKoder's Generative AI course is a live, instructor-led online program that teaches you to build with large language models. It covers statistics and machine learning foundations, deep learning, prompt engineering, transformer architecture, Hugging Face, LangChain and building AI agents, with hands-on projects and placement assistance. It assumes basic Python comfort, and you can attend a free demo class first.
 
-Canonical page: https://www.skillkoder.com/courses/generative-ai/  
+Canonical page: https://www.skillkoder.com/generative-ai/  
 Last updated: 6 December 2026  
 Provider: SkillKoder (https://www.skillkoder.com/)
 

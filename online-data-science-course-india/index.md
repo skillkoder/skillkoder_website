@@ -14,10 +14,10 @@ Live instruction fixes that specific failure. You can ask the question in the mo
 
 | If you want to... | Choose | Typical starting point |
 | --- | --- | --- |
-| Analyse data and report on it | [Data Analytics](https://www.skillkoder.com/courses/data-analytics-course-online/) | Any graduate background; no coding needed to start |
-| Build predictive models | [Data Science](https://www.skillkoder.com/courses/data-science-course-online/) | Comfort with basic Python, or analytics first |
-| Build applications on AI models | [Generative AI](https://www.skillkoder.com/courses/generative-ai/) | Basic Python; software background is an advantage |
-| Build the pipelines everyone else uses | [Azure Data Engineering](https://www.skillkoder.com/courses/azure-data-engineering-course-online/) | Willingness to learn programming and infrastructure together |
+| Analyse data and report on it | [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/) | Any graduate background; no coding needed to start |
+| Build predictive models | [Data Science](https://www.skillkoder.com/data-science-course-online/) | Comfort with basic Python, or analytics first |
+| Build applications on AI models | [Generative AI](https://www.skillkoder.com/generative-ai/) | Basic Python; software background is an advantage |
+| Build the pipelines everyone else uses | [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/) | Willingness to learn programming and infrastructure together |
 
 If you are unsure, the career guides go deeper: [data analyst](https://www.skillkoder.com/careers/data-analyst/), [data scientist](https://www.skillkoder.com/careers/data-scientist/), [AI engineer](https://www.skillkoder.com/careers/ai-engineer/) and [Azure data engineer](https://www.skillkoder.com/careers/azure-data-engineer/).
 

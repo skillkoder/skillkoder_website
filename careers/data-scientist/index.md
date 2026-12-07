@@ -55,7 +55,7 @@ The second is via analytics, and it works more reliably. Get hired as an analyst
 - One that is **deployed or demoable**, even crudely. A model behind a simple interface beats another notebook.
 - Avoid Titanic, Iris and the other tutorial datasets. Interviewers have seen them thousands of times and they signal nothing.
 
-Our Data Science program covers Python, scikit-learn, TensorFlow and PyTorch, built around portfolio projects with the evaluation discipline interviews actually test. [See the Data Science course](https://www.skillkoder.com/courses/data-science-course-online/)
+Our Data Science program covers Python, scikit-learn, TensorFlow and PyTorch, built around portfolio projects with the evaluation discipline interviews actually test. [See the Data Science course](https://www.skillkoder.com/data-science-course-online/)
 
 ## Frequently asked questions
 

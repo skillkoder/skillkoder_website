@@ -2,11 +2,11 @@
 
 > SkillKoder's Power BI course with placement support is a live online program covering star schemas, relationships, DAX, time intelligence and report design. You finish with a published, refreshing multi-page dashboard. It suits analysts who want the BI layer specifically; the Data Analytics program adds SQL, Excel, Tableau and Python for a broader analyst path.
 
-Canonical page: https://www.skillkoder.com/courses/power-bi-course-with-placement/  
+Canonical page: https://www.skillkoder.com/power-bi-course-with-placement/  
 Last updated: 6 December 2026  
 Provider: SkillKoder (https://www.skillkoder.com/)
 
-This is a focused route within the [Data Analytics program](https://www.skillkoder.com/courses/data-analytics-course-online/).
+This is a focused route within the [Data Analytics program](https://www.skillkoder.com/data-analytics-course-online/).
 
 ## Power BI Course at a glance
 
@@ -199,7 +199,7 @@ A multi-page interactive dashboard on a properly modelled star schema, with DAX 
 
 ## Where Power BI fits in a wider skill set
 
-Power BI alone will get you into reporting roles. Combined with SQL it gets you into analyst roles, which is why our full [Data Analytics program](https://www.skillkoder.com/courses/data-analytics-course-online/) teaches both alongside Excel, Tableau and Python. If you only want the BI layer, this focused route is the faster path; if you want the analyst role, take the full program.
+Power BI alone will get you into reporting roles. Combined with SQL it gets you into analyst roles, which is why our full [Data Analytics program](https://www.skillkoder.com/data-analytics-course-online/) teaches both alongside Excel, Tableau and Python. If you only want the BI layer, this focused route is the faster path; if you want the analyst role, take the full program.
 
 See also: [what a data analyst actually does](https://www.skillkoder.com/careers/data-analyst/) and the [full tool list](https://www.skillkoder.com/tools/).
 

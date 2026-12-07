@@ -2,11 +2,11 @@
 
 > SkillKoder's Prompt Engineering course treats prompting as engineering: how models behave, structured prompting, building evaluation sets, retrieval and grounding, and handling failure and adversarial input such as prompt injection. You finish with a working LLM-backed application. It is for people who want reliable behaviour across thousands of real inputs, not a list of magic phrases.
 
-Canonical page: https://www.skillkoder.com/courses/prompt-engineering/  
+Canonical page: https://www.skillkoder.com/prompt-engineering/  
 Last updated: 6 December 2026  
 Provider: SkillKoder (https://www.skillkoder.com/)
 
-This is a focused route within the [Generative AI program](https://www.skillkoder.com/courses/generative-ai/).
+This is a focused route within the [Generative AI program](https://www.skillkoder.com/generative-ai/).
 
 ## Prompt Engineering Course at a glance
 
@@ -209,7 +209,7 @@ A working LLM-backed application with structured prompts, a retrieval layer over
 
 As a standalone job title in India, it is uncommon and the number of pure prompt engineering roles is small. As a skill inside an AI developer or software engineering role, it is genuinely in demand. We would rather say that plainly than let you build a career plan on a title that may not persist.
 
-The durable position is to be a competent engineer who is also fluent with these models. That is what the wider [Generative AI program](https://www.skillkoder.com/courses/generative-ai/) is built for, and [how to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/) sets out the fuller path.
+The durable position is to be a competent engineer who is also fluent with these models. That is what the wider [Generative AI program](https://www.skillkoder.com/generative-ai/) is built for, and [how to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/) sets out the fuller path.
 
 ## Frequently asked questions
 

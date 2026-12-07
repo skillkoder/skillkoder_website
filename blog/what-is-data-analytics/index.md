@@ -69,7 +69,7 @@ Demand has been consistent, and analytics remains one of the more accessible ent
 
 What has not been automated is deciding which question to ask, judging whether the underlying data can be trusted, and persuading someone to act on the answer. Those are most of the job, and they are the parts worth building deliberately.
 
-If this sounds like work you would enjoy, our Data Analytics program teaches this exact stack with the portfolio projects that get you hired. [See the Data Analytics course](https://www.skillkoder.com/courses/data-analytics-course-online/)
+If this sounds like work you would enjoy, our Data Analytics program teaches this exact stack with the portfolio projects that get you hired. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 

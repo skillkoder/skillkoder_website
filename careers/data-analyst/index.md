@@ -54,7 +54,7 @@ What you do need is demonstrable ability. In practice that means projects — wh
 - **Data scientist** — adding statistics and machine learning. See [how to become a data scientist](https://www.skillkoder.com/careers/data-scientist/).
 - **Product or business analyst** — moving toward decisions rather than the data behind them.
 
-Our Data Analytics program teaches this exact stack — SQL, Excel, Power BI, Tableau and Python — with the portfolio projects the route above depends on. [See the Data Analytics course](https://www.skillkoder.com/courses/data-analytics-course-online/)
+Our Data Analytics program teaches this exact stack — SQL, Excel, Power BI, Tableau and Python — with the portfolio projects the route above depends on. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 

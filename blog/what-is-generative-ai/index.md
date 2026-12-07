@@ -73,7 +73,7 @@ The honest picture, without either the doom or the evangelism.
 5. **Add retrieval**, over documents you know well enough to spot a wrong answer.
 6. **Build an evaluation set.** Fifty hand-labelled examples puts you ahead of most people working in this space.
 
-Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working software, not demos. [See the Generative AI course](https://www.skillkoder.com/courses/generative-ai/)
+Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working software, not demos. [See the Generative AI course](https://www.skillkoder.com/generative-ai/)
 
 ## Frequently asked questions
 

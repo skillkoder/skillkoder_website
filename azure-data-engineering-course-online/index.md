@@ -2,7 +2,7 @@
 
 > SkillKoder's Azure Data Engineering Course Online is a live, instructor-led program that teaches you to build cloud data pipelines with Azure Data Factory, Databricks (Apache Spark), Azure Synapse Analytics and Azure Data Lake Storage. It also covers data warehousing, governance, Azure DevOps and Power BI, with real pipeline projects and placement assistance. No prior cloud experience is needed.
 
-Canonical page: https://www.skillkoder.com/courses/azure-data-engineering-course-online/  
+Canonical page: https://www.skillkoder.com/azure-data-engineering-course-online/  
 Last updated: 6 December 2026  
 Provider: SkillKoder (https://www.skillkoder.com/)
 

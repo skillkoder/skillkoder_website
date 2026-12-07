@@ -83,7 +83,7 @@ Longer than bootcamp marketing implies and shorter than a degree. For someone wo
 
 The people who get there are not usually the fastest learners. They are the ones who kept going after the stage where it stopped being novel.
 
-Our Data Science program follows this progression with live mentorship at each stage, so you are not deciding alone whether you are ready to move on. [See the Data Science course](https://www.skillkoder.com/courses/data-science-course-online/)
+Our Data Science program follows this progression with live mentorship at each stage, so you are not deciding alone whether you are ready to move on. [See the Data Science course](https://www.skillkoder.com/data-science-course-online/)
 
 ## Frequently asked questions
 

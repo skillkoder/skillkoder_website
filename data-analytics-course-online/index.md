@@ -2,7 +2,7 @@
 
 > SkillKoder's Data Analytics Course Online is a live, instructor-led program that teaches Excel, SQL, Python, Power BI and Tableau from the ground up. It is built around portfolio projects and followed by placement assistance, and it suits beginners and career switchers aiming for Data Analyst, BI Analyst or Reporting Analyst roles. No coding experience is needed, and you can attend a free demo class before enrolling.
 
-Canonical page: https://www.skillkoder.com/courses/data-analytics-course-online/  
+Canonical page: https://www.skillkoder.com/data-analytics-course-online/  
 Last updated: 6 December 2026  
 Provider: SkillKoder (https://www.skillkoder.com/)
 

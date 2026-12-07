@@ -50,7 +50,7 @@ Analytics attracts far more entrants, partly because it is more visible and part
 - **From software engineering** — you already have engineering discipline. Add SQL depth, dimensional modelling and the cloud data services.
 - **From database administration** — you have more of this than you think. Add cloud services and distributed processing.
 
-Our Azure Data Engineering program covers Data Factory, Databricks, Synapse and Data Lake Storage, built around a pipeline you design, schedule and monitor yourself. [See the Azure Data Engineering course](https://www.skillkoder.com/courses/azure-data-engineering-course-online/)
+Our Azure Data Engineering program covers Data Factory, Databricks, Synapse and Data Lake Storage, built around a pipeline you design, schedule and monitor yourself. [See the Azure Data Engineering course](https://www.skillkoder.com/azure-data-engineering-course-online/)
 
 ## Frequently asked questions
 
