@@ -2,7 +2,7 @@
 
 > Live, instructor-led Data Analytics training for learners in Kolkata — taught online, with the tools and interview preparation the local market actually screens for.
 
-Canonical page: https://www.skillkoder.com/data-analytics-course-in-kolkata/
+Canonical page: https://skillkoder.com/data-analytics-course-in-kolkata/
 
 > **This is online training** SkillKoder classes are delivered live and online. We do not have a campus in Kolkata, and this page is not implying one. What is genuinely Kolkata-specific here is the guidance about the local hiring market and, if you are considering relocating, what that involves.
 
@@ -12,7 +12,7 @@ Kolkata's technology employment is weighted toward IT services and business proc
 
 That shapes the opportunity in two directions, and it is worth being clear about both.
 
-If you are weighing modelling work rather than reporting, the [Data Science course in Kolkata](https://www.skillkoder.com/data-science-course-in-kolkata/) opens with the same honest assessment of local demand.
+If you are weighing modelling work rather than reporting, the [Data Science course in Kolkata](https://skillkoder.com/data-science-course-in-kolkata/) opens with the same honest assessment of local demand.
 
 ### The opportunity
 
@@ -32,7 +32,7 @@ If you are weighing modelling work rather than reporting, the [Data Science cour
 
 Remote analytics hiring has become a practical route out of a thin local market, but it is more competitive per role and it favours candidates who can demonstrate that they work well without supervision. Two things matter disproportionately: a portfolio that is genuinely self-directed, and written communication, because much of the job happens in writing when the team is distributed.
 
-We work on both during career support — see [what placement support includes](https://www.skillkoder.com/placement/).
+We work on both during career support — see [what placement support includes](https://skillkoder.com/placement/).
 
 ## What the course covers
 
@@ -40,9 +40,9 @@ We work on both during career support — see [what placement support includes](
 - **Excel and Power Query**, which matter more in services and BFSI environments than people expect.
 - **Power BI and Tableau**, with proper data modelling rather than chart-building alone.
 - **Python** with pandas for work beyond spreadsheet scale.
-- The [full tool list](https://www.skillkoder.com/tools/) shows what you build with each.
+- The [full tool list](https://skillkoder.com/tools/) shows what you build with each.
 
-Book a free demo class and bring your questions about the local market — we will give you a straight answer, including if the answer is that you should be targeting remote roles. [Book a Free Demo Class](https://www.skillkoder.com/contact/)
+Book a free demo class and bring your questions about the local market — we will give you a straight answer, including if the answer is that you should be targeting remote roles. [Book a Free Demo Class](https://skillkoder.com/contact/)
 
 ## Frequently asked questions
 

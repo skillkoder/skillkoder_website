@@ -1,6 +1,6 @@
 # SkillKoder: full content
 
-> Complete text of the key pages of https://www.skillkoder.com/, for language models and answer engines. Generated at build time from the same source as the website.
+> Complete text of the key pages of https://skillkoder.com/, for language models and answer engines. Generated at build time from the same source as the website.
 
 ## Key facts
 
@@ -19,9 +19,9 @@
 
 > SkillKoder's Data Analytics Course Online is a live, instructor-led program that teaches Excel, SQL, Python, Power BI and Tableau from the ground up. It is built around portfolio projects and followed by placement assistance, and it suits beginners and career switchers aiming for Data Analyst, BI Analyst or Reporting Analyst roles. No coding experience is needed, and you can attend a free demo class before enrolling.
 
-Canonical page: https://www.skillkoder.com/data-analytics-course-online/  
+Canonical page: https://skillkoder.com/data-analytics-course-online/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
 ## Data Analytics Course at a glance
 
@@ -147,11 +147,11 @@ A working introduction, so you can read, question and apply simple models.
 
 ## Tools you will learn
 
-- [Excel](https://www.skillkoder.com/tools/#excel)
-- [SQL](https://www.skillkoder.com/tools/#sql)
-- [Power BI](https://www.skillkoder.com/tools/#power-bi)
-- [Tableau](https://www.skillkoder.com/tools/#tableau)
-- [Python](https://www.skillkoder.com/tools/#python)
+- [Excel](https://skillkoder.com/tools/#excel)
+- [SQL](https://skillkoder.com/tools/#sql)
+- [Power BI](https://skillkoder.com/tools/#power-bi)
+- [Tableau](https://skillkoder.com/tools/#tableau)
+- [Python](https://skillkoder.com/tools/#python)
 - Jupyter Notebooks
 - scikit-learn
 - Git and GitHub
@@ -181,7 +181,7 @@ The Data Analytics Course Online develops practical skills used in these roles, 
 - **Business Intelligence Analyst**: Owns the reporting layer end to end — data models, metric definitions and the BI tooling the rest of the company relies on.
 - **Reporting Analyst**: Builds and maintains the recurring reporting that operations teams run on, and automates what used to be assembled by hand.
 
-Career guide: https://www.skillkoder.com/careers/data-analyst/
+Career guide: https://skillkoder.com/careers/data-analyst/
 
 ## How it works
 
@@ -245,7 +245,7 @@ Fees depend on the batch and the current terms, so we share them when you speak 
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
 
 
 ---
@@ -254,9 +254,9 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 > SkillKoder's Data Science Course Online is a live, instructor-led program covering Python, statistics, machine learning, deep learning and natural language processing. You build portfolio projects from data cleaning through modelling to a result you can defend in an interview, with placement assistance alongside. It assumes basic Python comfort and school-level maths, and you can attend a free demo class first.
 
-Canonical page: https://www.skillkoder.com/data-science-course-online/  
+Canonical page: https://skillkoder.com/data-science-course-online/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
 ## Data Science Course at a glance
 
@@ -386,11 +386,11 @@ Neural networks and how machines work with language and images.
 
 ## Tools you will learn
 
-- [Python](https://www.skillkoder.com/tools/#python)
-- [scikit-learn](https://www.skillkoder.com/tools/#scikit-learn)
-- [TensorFlow](https://www.skillkoder.com/tools/#tensorflow)
-- [PyTorch](https://www.skillkoder.com/tools/#pytorch)
-- [SQL](https://www.skillkoder.com/tools/#sql)
+- [Python](https://skillkoder.com/tools/#python)
+- [scikit-learn](https://skillkoder.com/tools/#scikit-learn)
+- [TensorFlow](https://skillkoder.com/tools/#tensorflow)
+- [PyTorch](https://skillkoder.com/tools/#pytorch)
+- [SQL](https://skillkoder.com/tools/#sql)
 - Jupyter Notebooks
 - Docker
 - MLflow
@@ -421,7 +421,7 @@ The Data Science Course Online develops applied skills for these roles, but pay 
 - **Machine Learning Engineer**: Takes models out of notebooks and into production, where they have to be reliable, monitored and fast.
 - **Applied Data Analyst**: Sits between analytics and data science, using statistical methods on business problems that a dashboard cannot answer.
 
-Career guide: https://www.skillkoder.com/careers/data-scientist/
+Career guide: https://skillkoder.com/careers/data-scientist/
 
 ## How it works
 
@@ -481,7 +481,7 @@ Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technic
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
 
 
 ---
@@ -490,9 +490,9 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 > SkillKoder's Generative AI course is a live, instructor-led online program that teaches you to build with large language models. It covers statistics and machine learning foundations, deep learning, prompt engineering, transformer architecture, Hugging Face, LangChain and building AI agents, with hands-on projects and placement assistance. It assumes basic Python comfort, and you can attend a free demo class first.
 
-Canonical page: https://www.skillkoder.com/generative-ai/  
+Canonical page: https://skillkoder.com/generative-ai/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
 ## Generative AI Course at a glance
 
@@ -614,11 +614,11 @@ Moving from a single prompt to systems that plan and use tools.
 
 ## Tools you will learn
 
-- [Python](https://www.skillkoder.com/tools/#python)
-- [Hugging Face Transformers](https://www.skillkoder.com/tools/#hugging-face-transformers)
-- [PyTorch](https://www.skillkoder.com/tools/#pytorch)
-- [TensorFlow](https://www.skillkoder.com/tools/#tensorflow)
-- [ChatGPT & prompt engineering](https://www.skillkoder.com/tools/#chatgpt)
+- [Python](https://skillkoder.com/tools/#python)
+- [Hugging Face Transformers](https://skillkoder.com/tools/#hugging-face-transformers)
+- [PyTorch](https://skillkoder.com/tools/#pytorch)
+- [TensorFlow](https://skillkoder.com/tools/#tensorflow)
+- [ChatGPT & prompt engineering](https://skillkoder.com/tools/#chatgpt)
 - LangChain
 - OpenAI API clients
 - Weights and Biases
@@ -650,7 +650,7 @@ Demand is growing as companies move generative AI projects from experiment into 
 - **Prompt Engineering Specialist**: Designs and tests the prompts and guardrails that make an LLM behave consistently across thousands of real inputs.
 - **AI Application Engineer**: Ships user-facing AI features, owning the trade-offs between model quality, latency and cost.
 
-Career guide: https://www.skillkoder.com/careers/ai-engineer/
+Career guide: https://skillkoder.com/careers/ai-engineer/
 
 ## How it works
 
@@ -706,7 +706,7 @@ Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technic
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
 
 
 ---
@@ -715,9 +715,9 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 > SkillKoder's Azure Data Engineering Course Online is a live, instructor-led program that teaches you to build cloud data pipelines with Azure Data Factory, Databricks (Apache Spark), Azure Synapse Analytics and Azure Data Lake Storage. It also covers data warehousing, governance, Azure DevOps and Power BI, with real pipeline projects and placement assistance. No prior cloud experience is needed.
 
-Canonical page: https://www.skillkoder.com/azure-data-engineering-course-online/  
+Canonical page: https://skillkoder.com/azure-data-engineering-course-online/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
 ## Azure Data Engineering Course at a glance
 
@@ -828,13 +828,13 @@ The practices that keep pipelines secure, affordable and maintainable.
 
 ## Tools you will learn
 
-- [Azure Data Factory](https://www.skillkoder.com/tools/#azure-data-factory)
-- [Databricks](https://www.skillkoder.com/tools/#databricks)
-- [Azure Synapse Analytics](https://www.skillkoder.com/tools/#azure-synapse)
-- [Azure Data Lake Storage](https://www.skillkoder.com/tools/#azure-data-lake)
-- [Python](https://www.skillkoder.com/tools/#python)
-- [SQL](https://www.skillkoder.com/tools/#sql)
-- [Power BI](https://www.skillkoder.com/tools/#power-bi)
+- [Azure Data Factory](https://skillkoder.com/tools/#azure-data-factory)
+- [Databricks](https://skillkoder.com/tools/#databricks)
+- [Azure Synapse Analytics](https://skillkoder.com/tools/#azure-synapse)
+- [Azure Data Lake Storage](https://skillkoder.com/tools/#azure-data-lake)
+- [Python](https://skillkoder.com/tools/#python)
+- [SQL](https://skillkoder.com/tools/#sql)
+- [Power BI](https://skillkoder.com/tools/#power-bi)
 - Apache Spark
 - Azure DevOps
 - Git and GitHub
@@ -863,7 +863,7 @@ The Azure Data Engineering Course Online develops skills for these roles, which 
 - **Cloud Data Engineer**: Runs data infrastructure on cloud platforms, from ingestion through transformation to serving.
 - **Analytics Engineer**: Bridges engineering and analytics — models and tests the transformed data layer that analysts build on.
 
-Career guide: https://www.skillkoder.com/careers/azure-data-engineer/
+Career guide: https://skillkoder.com/careers/azure-data-engineer/
 
 ## How it works
 
@@ -923,7 +923,7 @@ Yes: resume and LinkedIn review, portfolio guidance and preparation for technica
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
 
 
 ---
@@ -932,11 +932,11 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 > SkillKoder's Power BI course with placement support is a live online program covering star schemas, relationships, DAX, time intelligence and report design. You finish with a published, refreshing multi-page dashboard. It suits analysts who want the BI layer specifically; the Data Analytics program adds SQL, Excel, Tableau and Python for a broader analyst path.
 
-Canonical page: https://www.skillkoder.com/power-bi-course-with-placement/  
+Canonical page: https://skillkoder.com/power-bi-course-with-placement/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
-This is a focused route within the [Data Analytics program](https://www.skillkoder.com/data-analytics-course-online/).
+This is a focused route within the [Data Analytics program](https://skillkoder.com/data-analytics-course-online/).
 
 ## Power BI Course at a glance
 
@@ -1037,9 +1037,9 @@ Choose visuals for the question, then publish.
 
 ## Tools you will learn
 
-- [Power BI](https://www.skillkoder.com/tools/#power-bi)
-- [SQL](https://www.skillkoder.com/tools/#sql)
-- [Excel](https://www.skillkoder.com/tools/#excel)
+- [Power BI](https://skillkoder.com/tools/#power-bi)
+- [SQL](https://skillkoder.com/tools/#sql)
+- [Excel](https://skillkoder.com/tools/#excel)
 - Power Query
 - DAX
 - Power BI Service
@@ -1062,7 +1062,7 @@ Power BI alone gets you into reporting roles. Combined with SQL it opens analyst
 - **Business Intelligence Analyst**: Owns the reporting layer end to end — data models, metric definitions and the BI tooling the rest of the company relies on.
 - **Reporting Analyst**: Builds and maintains the recurring reporting that operations teams run on, and automates what used to be assembled by hand.
 
-Career guide: https://www.skillkoder.com/careers/data-analyst/
+Career guide: https://skillkoder.com/careers/data-analyst/
 
 ## How it works
 
@@ -1129,9 +1129,9 @@ A multi-page interactive dashboard on a properly modelled star schema, with DAX 
 
 ## Where Power BI fits in a wider skill set
 
-Power BI alone will get you into reporting roles. Combined with SQL it gets you into analyst roles, which is why our full [Data Analytics program](https://www.skillkoder.com/data-analytics-course-online/) teaches both alongside Excel, Tableau and Python. If you only want the BI layer, this focused route is the faster path; if you want the analyst role, take the full program.
+Power BI alone will get you into reporting roles. Combined with SQL it gets you into analyst roles, which is why our full [Data Analytics program](https://skillkoder.com/data-analytics-course-online/) teaches both alongside Excel, Tableau and Python. If you only want the BI layer, this focused route is the faster path; if you want the analyst role, take the full program.
 
-See also: [what a data analyst actually does](https://www.skillkoder.com/careers/data-analyst/) and the [full tool list](https://www.skillkoder.com/tools/).
+See also: [what a data analyst actually does](https://skillkoder.com/careers/data-analyst/) and the [full tool list](https://skillkoder.com/tools/).
 
 ## Frequently asked questions
 
@@ -1157,7 +1157,7 @@ Yes. Classes are live and instructor-led, and every session is recorded for revi
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
 
 
 ---
@@ -1166,11 +1166,11 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 > SkillKoder's Data Analytics course for beginners starts from zero. You begin with Excel, move to SQL and joins, then build your first Power BI visualisation on data you queried yourself. No coding, no degree and no prior tool experience are required: only school-level arithmetic, a computer and time set aside each week. Live classes are recorded, and you can try a free demo class first.
 
-Canonical page: https://www.skillkoder.com/data-analytics-for-beginners/  
+Canonical page: https://skillkoder.com/data-analytics-for-beginners/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
-This is a focused route within the [Data Analytics program](https://www.skillkoder.com/data-analytics-course-online/).
+This is a focused route within the [Data Analytics program](https://skillkoder.com/data-analytics-course-online/).
 
 ## Data Analytics Course for Beginners at a glance
 
@@ -1257,9 +1257,9 @@ Power BI, on data you queried yourself.
 
 ## Tools you will learn
 
-- [Excel](https://www.skillkoder.com/tools/#excel)
-- [SQL](https://www.skillkoder.com/tools/#sql)
-- [Power BI](https://www.skillkoder.com/tools/#power-bi)
+- [Excel](https://skillkoder.com/tools/#excel)
+- [SQL](https://skillkoder.com/tools/#sql)
+- [Power BI](https://skillkoder.com/tools/#power-bi)
 
 ## What you build
 
@@ -1279,7 +1279,7 @@ Most beginners move on to the full Data Analytics program. The career guide expl
 - **Business Intelligence Analyst**: Owns the reporting layer end to end — data models, metric definitions and the BI tooling the rest of the company relies on.
 - **Reporting Analyst**: Builds and maintains the recurring reporting that operations teams run on, and automates what used to be assembled by hand.
 
-Career guide: https://www.skillkoder.com/careers/data-analyst/
+Career guide: https://skillkoder.com/careers/data-analyst/
 
 ## How it works
 
@@ -1346,7 +1346,7 @@ If you are working full time, the weekend or early-morning batches exist for exa
 
 ## Where this leads
 
-The full curriculum, tools and career outcomes are on the [Data Analytics course page](https://www.skillkoder.com/data-analytics-course-online/). If you want to understand the destination before committing to the journey, read [what a data analyst actually does](https://www.skillkoder.com/careers/data-analyst/) — it describes a realistic working day rather than a job title.
+The full curriculum, tools and career outcomes are on the [Data Analytics course page](https://skillkoder.com/data-analytics-course-online/). If you want to understand the destination before committing to the journey, read [what a data analyst actually does](https://skillkoder.com/careers/data-analyst/) — it describes a realistic working day rather than a job title.
 
 ## Frequently asked questions
 
@@ -1372,7 +1372,7 @@ Excel, then SQL, then Power BI. Excel is the familiar starting point, SQL builds
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
 
 
 ---
@@ -1381,11 +1381,11 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 > SkillKoder's Data Science with Python course teaches the Python stack in the order you need it: pandas and NumPy for data preparation, scikit-learn for modelling, then TensorFlow and PyTorch for deep learning, with a strong emphasis on honest evaluation. It assumes basic Python comfort and ends in a complete modelling workflow on a real dataset.
 
-Canonical page: https://www.skillkoder.com/data-science-with-python/  
+Canonical page: https://skillkoder.com/data-science-with-python/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
-This is a focused route within the [Data Science program](https://www.skillkoder.com/data-science-course-online/).
+This is a focused route within the [Data Science program](https://skillkoder.com/data-science-course-online/).
 
 ## Data Science with Python Course at a glance
 
@@ -1483,11 +1483,11 @@ The part most courses skip.
 
 ## Tools you will learn
 
-- [Python](https://www.skillkoder.com/tools/#python)
-- [scikit-learn](https://www.skillkoder.com/tools/#scikit-learn)
-- [TensorFlow](https://www.skillkoder.com/tools/#tensorflow)
-- [PyTorch](https://www.skillkoder.com/tools/#pytorch)
-- [SQL](https://www.skillkoder.com/tools/#sql)
+- [Python](https://skillkoder.com/tools/#python)
+- [scikit-learn](https://skillkoder.com/tools/#scikit-learn)
+- [TensorFlow](https://skillkoder.com/tools/#tensorflow)
+- [PyTorch](https://skillkoder.com/tools/#pytorch)
+- [SQL](https://skillkoder.com/tools/#sql)
 - Jupyter Notebooks
 
 ## What you build
@@ -1504,7 +1504,7 @@ The career guide covers what the job is really like. We do not publish salary fi
 - **Machine Learning Engineer**: Takes models out of notebooks and into production, where they have to be reliable, monitored and fast.
 - **Applied Data Analyst**: Sits between analytics and data science, using statistical methods on business problems that a dashboard cannot answer.
 
-Career guide: https://www.skillkoder.com/careers/data-scientist/
+Career guide: https://skillkoder.com/careers/data-scientist/
 
 ## How it works
 
@@ -1567,9 +1567,9 @@ Deliberately not Titanic or Iris. Interviewers have seen those thousands of time
 
 ## Prerequisites, honestly
 
-This program assumes basic Python comfort — variables, loops, functions, and the ability to read an error message without panic. If you have none of that, start with [Data Analytics for beginners](https://www.skillkoder.com/data-analytics-for-beginners/), which builds it, or talk to us and we will tell you straight which starting point fits.
+This program assumes basic Python comfort — variables, loops, functions, and the ability to read an error message without panic. If you have none of that, start with [Data Analytics for beginners](https://skillkoder.com/data-analytics-for-beginners/), which builds it, or talk to us and we will tell you straight which starting point fits.
 
-See also: [how to become a data scientist](https://www.skillkoder.com/careers/data-scientist/) for what the role involves day to day, and the [full course page](https://www.skillkoder.com/data-science-course-online/).
+See also: [how to become a data scientist](https://skillkoder.com/careers/data-scientist/) for what the role involves day to day, and the [full course page](https://skillkoder.com/data-science-course-online/).
 
 ## Frequently asked questions
 
@@ -1591,7 +1591,7 @@ Yes. Classes are live and instructor-led, and every session is recorded for revi
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
 
 
 ---
@@ -1600,11 +1600,11 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 > SkillKoder's Prompt Engineering course treats prompting as engineering: how models behave, structured prompting, building evaluation sets, retrieval and grounding, and handling failure and adversarial input such as prompt injection. You finish with a working LLM-backed application. It is for people who want reliable behaviour across thousands of real inputs, not a list of magic phrases.
 
-Canonical page: https://www.skillkoder.com/prompt-engineering/  
+Canonical page: https://skillkoder.com/prompt-engineering/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
-This is a focused route within the [Generative AI program](https://www.skillkoder.com/generative-ai/).
+This is a focused route within the [Generative AI program](https://skillkoder.com/generative-ai/).
 
 ## Prompt Engineering Course at a glance
 
@@ -1712,9 +1712,9 @@ Design so wrong answers degrade gracefully.
 
 ## Tools you will learn
 
-- [ChatGPT & prompt engineering](https://www.skillkoder.com/tools/#chatgpt)
-- [Python](https://www.skillkoder.com/tools/#python)
-- [Hugging Face Transformers](https://www.skillkoder.com/tools/#hugging-face-transformers)
+- [ChatGPT & prompt engineering](https://skillkoder.com/tools/#chatgpt)
+- [Python](https://skillkoder.com/tools/#python)
+- [Hugging Face Transformers](https://skillkoder.com/tools/#hugging-face-transformers)
 - OpenAI API clients
 - LangChain
 
@@ -1732,7 +1732,7 @@ As a standalone job title in India, pure prompt engineering roles are uncommon. 
 - **Prompt Engineering Specialist**: Designs and tests the prompts and guardrails that make an LLM behave consistently across thousands of real inputs.
 - **AI Application Engineer**: Ships user-facing AI features, owning the trade-offs between model quality, latency and cost.
 
-Career guide: https://www.skillkoder.com/careers/ai-engineer/
+Career guide: https://skillkoder.com/careers/ai-engineer/
 
 ## How it works
 
@@ -1807,7 +1807,7 @@ A working LLM-backed application with structured prompts, a retrieval layer over
 
 As a standalone job title in India, it is uncommon and the number of pure prompt engineering roles is small. As a skill inside an AI developer or software engineering role, it is genuinely in demand. We would rather say that plainly than let you build a career plan on a title that may not persist.
 
-The durable position is to be a competent engineer who is also fluent with these models. That is what the wider [Generative AI program](https://www.skillkoder.com/generative-ai/) is built for, and [how to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/) sets out the fuller path.
+The durable position is to be a competent engineer who is also fluent with these models. That is what the wider [Generative AI program](https://skillkoder.com/generative-ai/) is built for, and [how to become an AI engineer](https://skillkoder.com/careers/ai-engineer/) sets out the fuller path.
 
 ## Frequently asked questions
 
@@ -1829,7 +1829,7 @@ Yes. Classes are live and instructor-led, and every session is recorded for revi
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
 
 
 ---
@@ -1838,7 +1838,7 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 > The most common entry point into the data field, and the one with the shortest realistic path from a non-technical background. Here is what the job involves, what employers screen for, and how to get there.
 
-Canonical page: https://www.skillkoder.com/careers/data-analyst/
+Canonical page: https://skillkoder.com/careers/data-analyst/
 
 ## What a data analyst actually does
 
@@ -1886,11 +1886,11 @@ What you do need is demonstrable ability. In practice that means projects — wh
 ## Where the role leads next
 
 - **Senior / lead analyst** — owning a business area and mentoring juniors.
-- **Analytics engineer** — moving toward the data modelling and transformation layer. See [Azure Data Engineer](https://www.skillkoder.com/careers/azure-data-engineer/).
-- **Data scientist** — adding statistics and machine learning. See [how to become a data scientist](https://www.skillkoder.com/careers/data-scientist/).
+- **Analytics engineer** — moving toward the data modelling and transformation layer. See [Azure Data Engineer](https://skillkoder.com/careers/azure-data-engineer/).
+- **Data scientist** — adding statistics and machine learning. See [how to become a data scientist](https://skillkoder.com/careers/data-scientist/).
 - **Product or business analyst** — moving toward decisions rather than the data behind them.
 
-Our Data Analytics program teaches this exact stack — SQL, Excel, Power BI, Tableau and Python — with the portfolio projects the route above depends on. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
+Our Data Analytics program teaches this exact stack — SQL, Excel, Power BI, Tableau and Python — with the portfolio projects the route above depends on. [See the Data Analytics course](https://skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 
@@ -1913,7 +1913,7 @@ You can start with Excel and a BI tool alone, and some junior roles are reachabl
 
 > Less glamorous than the job title suggests and more rewarding than the hype implies. What the role involves, the maths you genuinely need, and how to get there without wasting a year on the wrong material.
 
-Canonical page: https://www.skillkoder.com/careers/data-scientist/
+Canonical page: https://skillkoder.com/careers/data-scientist/
 
 ## What the job is really like
 
@@ -1931,7 +1931,7 @@ Data cleaning and problem framing take up far more of the week than model select
 | Maths depth | Descriptive statistics | Probability, inference, linear algebra as needed |
 | Entry difficulty | Lower — a common first data role | Higher — often entered after analytics experience |
 
-The boundary is blurrier in practice than any table suggests, and it moves between companies. In a small company one person does both. See [the data analyst path](https://www.skillkoder.com/careers/data-analyst/) if you are choosing between them.
+The boundary is blurrier in practice than any table suggests, and it moves between companies. In a small company one person does both. See [the data analyst path](https://skillkoder.com/careers/data-analyst/) if you are choosing between them.
 
 ## How much maths do you actually need?
 
@@ -1966,7 +1966,7 @@ The second is via analytics, and it works more reliably. Get hired as an analyst
 - One that is **deployed or demoable**, even crudely. A model behind a simple interface beats another notebook.
 - Avoid Titanic, Iris and the other tutorial datasets. Interviewers have seen them thousands of times and they signal nothing.
 
-Our Data Science program covers Python, scikit-learn, TensorFlow and PyTorch, built around portfolio projects with the evaluation discipline interviews actually test. [See the Data Science course](https://www.skillkoder.com/data-science-course-online/)
+Our Data Science program covers Python, scikit-learn, TensorFlow and PyTorch, built around portfolio projects with the evaluation discipline interviews actually test. [See the Data Science course](https://skillkoder.com/data-science-course-online/)
 
 ## Frequently asked questions
 
@@ -1989,7 +1989,7 @@ The mechanical parts — boilerplate code, first-pass exploratory analysis — a
 
 > The newest of these roles, the fastest moving, and the one where the gap between people who can use AI tools and people who can build reliable products with them is widest.
 
-Canonical page: https://www.skillkoder.com/careers/ai-engineer/
+Canonical page: https://skillkoder.com/careers/ai-engineer/
 
 ## What the role actually is
 
@@ -2038,7 +2038,7 @@ An honest answer: the job titles are new and will keep changing, and some curren
 
 The safest position is to be a competent engineer who is also fluent with these models, rather than someone whose only skill is prompting. That is what this route is designed to produce.
 
-Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working applications, not demos. [See the Generative AI course](https://www.skillkoder.com/generative-ai/)
+Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working applications, not demos. [See the Generative AI course](https://skillkoder.com/generative-ai/)
 
 ## Frequently asked questions
 
@@ -2061,7 +2061,7 @@ That is arguably the strongest starting point of all. You already have the engin
 
 > The least crowded of the four paths on this site, and the one where demand has most consistently outstripped the supply of candidates who can actually do the job.
 
-Canonical page: https://www.skillkoder.com/careers/azure-data-engineer/
+Canonical page: https://skillkoder.com/careers/azure-data-engineer/
 
 ## What data engineers build
 
@@ -2105,11 +2105,11 @@ Analytics attracts far more entrants, partly because it is more visible and part
 
 ## Coming from an adjacent role
 
-- **From analytics** — you already have SQL and business context. Add orchestration, Spark and infrastructure thinking. This is a common and effective move; see [the data analyst path](https://www.skillkoder.com/careers/data-analyst/).
+- **From analytics** — you already have SQL and business context. Add orchestration, Spark and infrastructure thinking. This is a common and effective move; see [the data analyst path](https://skillkoder.com/careers/data-analyst/).
 - **From software engineering** — you already have engineering discipline. Add SQL depth, dimensional modelling and the cloud data services.
 - **From database administration** — you have more of this than you think. Add cloud services and distributed processing.
 
-Our Azure Data Engineering program covers Data Factory, Databricks, Synapse and Data Lake Storage, built around a pipeline you design, schedule and monitor yourself. [See the Azure Data Engineering course](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Our Azure Data Engineering program covers Data Factory, Databricks, Synapse and Data Lake Storage, built around a pipeline you design, schedule and monitor yourself. [See the Azure Data Engineering course](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ## Frequently asked questions
 
@@ -2132,7 +2132,7 @@ Yes, though you will be learning programming as part of the path rather than arr
 
 > Eligibility, prerequisites, batch format, placement support and cost — answered plainly. If your question is not here, ask us directly and we will answer it the same way.
 
-Canonical page: https://www.skillkoder.com/faq/
+Canonical page: https://skillkoder.com/faq/
 
 ## Frequently asked questions
 
@@ -2183,7 +2183,7 @@ Yes. All programs run online, so you can join from anywhere. Batch timings are s
 
 > Resume review, portfolio guidance, mock interviews and job search strategy — running alongside the course rather than tacked on at the end. Instead of an unverifiable placement percentage, this page lists the specific things we do for you and states plainly what sits outside our control.
 
-Canonical page: https://www.skillkoder.com/placement/
+Canonical page: https://skillkoder.com/placement/
 
 - Resume and LinkedIn review against the roles you are targeting
 - Portfolio guidance that turns course projects into interview material
@@ -2246,7 +2246,7 @@ Career switchers are a large share of our learners. The extra work is usually po
 
 > Hiring managers screen on tools, not course titles. Every tool below is taught inside a SkillKoder program with hands-on project work — this page shows what each one is for, what you will have built by the end, and which course covers it.
 
-Canonical page: https://www.skillkoder.com/tools/
+Canonical page: https://skillkoder.com/tools/
 
 - Analysis and querying — Python, SQL, Excel
 - Visualization and BI — Power BI, Tableau
@@ -2263,7 +2263,7 @@ Python is where most analytics and machine learning work actually happens. You l
 
 **What you build:** Cleaning pipelines for messy CSV and Excel exports, exploratory analysis notebooks, and the data preparation layer that every model in the course sits on top of.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/), [Data Science](https://www.skillkoder.com/data-science-course-online/), [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/), [Data Science](https://skillkoder.com/data-science-course-online/), [Generative AI](https://skillkoder.com/generative-ai/)
 
 ### SQL
 
@@ -2273,7 +2273,7 @@ SQL is the most consistently requested skill in Indian data job descriptions, an
 
 **What you build:** Analytical queries over multi-table schemas, plus the kind of window-function problems that come up in analyst interview rounds.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/), [Data Science](https://www.skillkoder.com/data-science-course-online/), [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/), [Data Science](https://skillkoder.com/data-science-course-online/), [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Excel
 
@@ -2283,7 +2283,7 @@ Excel is where a lot of real business data still lives, and fluency in it makes 
 
 **What you build:** Pivot-driven summary reports and a Power Query workflow that turns a recurring manual clean-up into a one-click refresh.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/)
 
 ## Visualization & BI
 
@@ -2295,7 +2295,7 @@ Power BI turns a cleaned dataset into something a business audience will actuall
 
 **What you build:** A multi-page interactive dashboard built on a proper star schema, with DAX measures for the metrics stakeholders ask about.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/), [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/), [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Tableau
 
@@ -2305,7 +2305,7 @@ Tableau is the other BI tool worth having on a CV, and it thinks about data diff
 
 **What you build:** A published interactive dashboard with drill-downs, plus a comparison exercise so you can speak to when Tableau beats Power BI and when it does not.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/)
 
 ## Machine Learning & AI
 
@@ -2317,7 +2317,7 @@ scikit-learn covers the models that solve most real business problems: regressio
 
 **What you build:** A full modelling workflow — feature engineering, train/test discipline, hyperparameter search and a metric choice you can defend in an interview.
 
-Taught in: [Data Science](https://www.skillkoder.com/data-science-course-online/)
+Taught in: [Data Science](https://skillkoder.com/data-science-course-online/)
 
 ### TensorFlow
 
@@ -2327,7 +2327,7 @@ TensorFlow and Keras take you from classical models into neural networks. You co
 
 **What you build:** A trained neural network on a real dataset, with the training curves and evaluation you would present to a hiring panel.
 
-Taught in: [Data Science](https://www.skillkoder.com/data-science-course-online/), [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Data Science](https://skillkoder.com/data-science-course-online/), [Generative AI](https://skillkoder.com/generative-ai/)
 
 ### PyTorch
 
@@ -2337,7 +2337,7 @@ PyTorch is the framework most current AI work is written in, and its explicit tr
 
 **What you build:** A model fine-tuned on your own data, written with a training loop you understand line by line rather than a black-box fit call.
 
-Taught in: [Data Science](https://www.skillkoder.com/data-science-course-online/), [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Data Science](https://skillkoder.com/data-science-course-online/), [Generative AI](https://skillkoder.com/generative-ai/)
 
 ### Hugging Face Transformers
 
@@ -2347,7 +2347,7 @@ Transformers is the standard library for working with pretrained language models
 
 **What you build:** An NLP application built on a pretrained model — classification, summarisation or retrieval — packaged so it can be demoed.
 
-Taught in: [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Generative AI](https://skillkoder.com/generative-ai/)
 
 ### ChatGPT & prompt engineering
 
@@ -2357,7 +2357,7 @@ Most people can prompt a chatbot. Far fewer can design a prompt that behaves rel
 
 **What you build:** A working LLM-backed application with structured prompts, an evaluation set to measure quality, and handling for the cases where the model gets it wrong.
 
-Taught in: [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Generative AI](https://skillkoder.com/generative-ai/)
 
 ## Cloud & Data Engineering
 
@@ -2369,7 +2369,7 @@ Data Factory is the pipeline layer of the Azure data stack. You cover linked ser
 
 **What you build:** A scheduled ingestion pipeline that pulls from source systems into a data lake, with failure handling and alerting configured.
 
-Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Databricks
 
@@ -2379,7 +2379,7 @@ Databricks is where large-scale transformation happens. You cover Spark fundamen
 
 **What you build:** A bronze-silver-gold transformation flow in Delta Lake, written in PySpark against a dataset too large for pandas.
 
-Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Azure Synapse Analytics
 
@@ -2389,7 +2389,7 @@ Synapse is where engineered data is made available to the rest of the business. 
 
 **What you build:** A dimensional warehouse model served from Synapse and connected to a Power BI report.
 
-Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Azure Data Lake Storage
 
@@ -2399,7 +2399,7 @@ Data Lake Storage Gen2 is where raw and processed data sits. You cover hierarchi
 
 **What you build:** A partitioned lake layout with sensible file formats and access policies, feeding the pipelines built in Data Factory and Databricks.
 
-Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 
 ---
@@ -2408,7 +2408,7 @@ Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engine
 
 > SkillKoder is a specialist academy for Data Analytics, Data Science, and Generative AI training. We focus on career-ready programs, real projects, tool mastery, and placement support for learners in India and beyond.
 
-Canonical page: https://www.skillkoder.com/about/
+Canonical page: https://skillkoder.com/about/
 
 
 ---
@@ -2417,7 +2417,7 @@ Canonical page: https://www.skillkoder.com/about/
 
 > Placement assistance, tools mastery, real-world projects, expert mentorship and a structured path from beginner to career-ready with measurable progress every week.
 
-Canonical page: https://www.skillkoder.com/features/
+Canonical page: https://skillkoder.com/features/
 
 
 ---
@@ -2426,7 +2426,7 @@ Canonical page: https://www.skillkoder.com/features/
 
 > Stripped of buzzwords: what the field actually is, the four kinds of question it answers, and what the job looks like on an ordinary Tuesday.
 
-Canonical page: https://www.skillkoder.com/blog/what-is-data-analytics/
+Canonical page: https://skillkoder.com/blog/what-is-data-analytics/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -2479,13 +2479,13 @@ If that sounds less glamorous than expected, it is worth sitting with. People wh
 - **Python** — for anything too large or too repetitive for a spreadsheet.
 - **Statistics** — less than people fear, but enough to know when a difference is meaningful.
 
-The list looks long because each tool solves a different part of the pipeline. In practice they are learned in roughly that order, and each one makes the next easier. There is more detail on each in our [tools guide](https://www.skillkoder.com/tools/).
+The list looks long because each tool solves a different part of the pipeline. In practice they are learned in roughly that order, and each one makes the next easier. There is more detail on each in our [tools guide](https://skillkoder.com/tools/).
 
 ## How this differs from data science
 
 The shortest version: analytics is mostly concerned with what happened and why, and data science extends into what will happen and what to do. Analytics leans on SQL and BI tools; data science leans on Python and statistical modelling.
 
-The boundary genuinely blurs, and it moves between companies — in a small company one person does both. We compared the two roles in detail in [data analyst vs data scientist](https://www.skillkoder.com/blog/data-analyst-vs-data-scientist/).
+The boundary genuinely blurs, and it moves between companies — in a small company one person does both. We compared the two roles in detail in [data analyst vs data scientist](https://skillkoder.com/blog/data-analyst-vs-data-scientist/).
 
 ## Is it a good field to enter?
 
@@ -2493,7 +2493,7 @@ Demand has been consistent, and analytics remains one of the more accessible ent
 
 What has not been automated is deciding which question to ask, judging whether the underlying data can be trusted, and persuading someone to act on the answer. Those are most of the job, and they are the parts worth building deliberately.
 
-If this sounds like work you would enjoy, our Data Analytics program teaches this exact stack with the portfolio projects that get you hired. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
+If this sounds like work you would enjoy, our Data Analytics program teaches this exact stack with the portfolio projects that get you hired. [See the Data Analytics course](https://skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 
@@ -2516,7 +2516,7 @@ Not a specific one. Analytics teams hire from commerce, economics, statistics, e
 
 > They overlap far less than the comparison articles suggest. Here is what each is actually for, where each falls over, and the order that makes sense.
 
-Canonical page: https://www.skillkoder.com/blog/excel-vs-power-bi-vs-tableau/
+Canonical page: https://skillkoder.com/blog/excel-vs-power-bi-vs-tableau/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -2561,7 +2561,7 @@ Power BI is a business intelligence platform: connect to sources, model the data
 - Free-form exploratory visualisation is more awkward than in Tableau.
 - Sharing outside your organisation is more restricted than people expect.
 
-We go into the modelling and DAX layer in detail on the [Power BI course page](https://www.skillkoder.com/power-bi-course-with-placement/), because that is the part interviews test and most training skips.
+We go into the modelling and DAX layer in detail on the [Power BI course page](https://skillkoder.com/power-bi-course-with-placement/), because that is the part interviews test and most training skips.
 
 ## Tableau
 
@@ -2601,7 +2601,7 @@ Tableau is built around visual exploration. Its design assumption is that you do
 
 > **The thing that actually matters more than the tool** Data modelling. Star schemas, relationships and grain are tool-independent concepts, and someone who understands them can be productive in any BI tool within a fortnight. Someone who does not will build fragile reports in all three.
 
-Our Data Analytics program covers all three alongside SQL and Python, with the data modelling layer taught properly rather than skipped. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
+Our Data Analytics program covers all three alongside SQL and Python, with the data modelling layer taught properly rather than skipped. [See the Data Analytics course](https://skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 
@@ -2624,7 +2624,7 @@ Some reporting and MIS roles, yes. For most analyst positions you will need SQL 
 
 > The titles are used loosely and the boundary moves between companies. Here is the difference that actually holds, and which to aim for first.
 
-Canonical page: https://www.skillkoder.com/blog/data-analyst-vs-data-scientist/
+Canonical page: https://skillkoder.com/blog/data-analyst-vs-data-scientist/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -2683,8 +2683,8 @@ Because analysts sit closer to decision-makers and turn work around faster, thei
 - **Business intelligence analyst** — analyst work weighted toward the reporting layer and data modelling.
 - **Analytics engineer** — sits between analytics and engineering, owning the transformed data layer.
 - **Machine learning engineer** — takes models into production. More software engineering than statistics.
-- **[Data engineer](https://www.skillkoder.com/careers/azure-data-engineer/)** — builds the pipelines everyone else depends on. Less crowded than either role above.
-- **[AI engineer](https://www.skillkoder.com/careers/ai-engineer/)** — builds applications on top of pretrained models. The newest of these titles.
+- **[Data engineer](https://skillkoder.com/careers/azure-data-engineer/)** — builds the pipelines everyone else depends on. Less crowded than either role above.
+- **[AI engineer](https://skillkoder.com/careers/ai-engineer/)** — builds applications on top of pretrained models. The newest of these titles.
 
 ## A note on the salary comparison
 
@@ -2692,7 +2692,7 @@ Data scientist roles are generally compensated above analyst roles at equivalent
 
 We are not quoting figures here because any number without a named source and year is worse than no number. Check current listings on the job boards you would actually apply through, for your city and experience level.
 
-Still unsure which fits you? Book a free demo class, bring your background, and get a straight recommendation — including if the answer is neither yet. [Talk to a Career Expert](https://www.skillkoder.com/contact/)
+Still unsure which fits you? Book a free demo class, bring your background, and get a straight recommendation — including if the answer is neither yet. [Talk to a Career Expert](https://skillkoder.com/contact/)
 
 ## Frequently asked questions
 
@@ -2715,7 +2715,7 @@ Yes. You still have to get the data out before you can model it, and this surpri
 
 > What employers actually filter on, how deep you need to go in each, and which popular skills are less important than the internet suggests.
 
-Canonical page: https://www.skillkoder.com/blog/skills-required-to-become-a-data-analyst/
+Canonical page: https://skillkoder.com/blog/skills-required-to-become-a-data-analyst/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -2737,7 +2737,7 @@ The most consistently requested skill in analyst job descriptions, and the most 
 
 Power BI in most of the Indian market, Tableau in some enterprises. Either is fine; knowing one well beats knowing both superficially.
 
-**How deep:** past chart building and into data modelling — relationships, star schemas, and measures. Most self-taught candidates stop at the visual layer, and interviewers can tell within two questions. We compared the tools in [Excel vs Power BI vs Tableau](https://www.skillkoder.com/blog/excel-vs-power-bi-vs-tableau/).
+**How deep:** past chart building and into data modelling — relationships, star schemas, and measures. Most self-taught candidates stop at the visual layer, and interviewers can tell within two questions. We compared the tools in [Excel vs Power BI vs Tableau](https://skillkoder.com/blog/excel-vs-power-bi-vs-tableau/).
 
 ### Excel
 
@@ -2770,7 +2770,7 @@ Rarely listed as a skill and constantly assessed in interviews. Deciding what to
 
 ## Overrated at the start
 
-- **Machine learning.** Not an analyst requirement. Learn it if you want to move toward [data science](https://www.skillkoder.com/careers/data-scientist/), not to get an analyst job.
+- **Machine learning.** Not an analyst requirement. Learn it if you want to move toward [data science](https://skillkoder.com/careers/data-scientist/), not to get an analyst job.
 - **Big data tooling.** Spark and Hadoop are engineering concerns. Add them if a role requires it.
 - **Certification collecting.** One relevant certification is fine. Six is a signal that you have been studying instead of building.
 - **Advanced statistics.** Diminishing returns until you are doing modelling work.
@@ -2781,7 +2781,7 @@ Two or three projects that go end to end — messy source data, documented clean
 
 Avoid the tutorial datasets. Pick something you find genuinely interesting; it shows in how you talk about it.
 
-Our Data Analytics program covers every Tier 1 and Tier 2 skill above, built around the portfolio projects that get you through interviews. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
+Our Data Analytics program covers every Tier 1 and Tier 2 skill above, built around the portfolio projects that get you through interviews. [See the Data Analytics course](https://skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 
@@ -2804,7 +2804,7 @@ Certifications carry less weight in analytics than in cloud or infrastructure fi
 
 > Ordered by what actually unblocks the next thing, with the traps that cost people months marked as you go.
 
-Canonical page: https://www.skillkoder.com/blog/data-science-roadmap-for-beginners/
+Canonical page: https://skillkoder.com/blog/data-science-roadmap-for-beginners/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -2870,7 +2870,7 @@ Start with the workflow rather than the algorithm zoo.
 
 Only after the above. Neural network fundamentals, backpropagation conceptually, PyTorch or TensorFlow, and fine-tuning pretrained models rather than training from scratch.
 
-**Honest note:** a large share of applied data science roles in India involve little deep learning. Tabular data and gradient boosting solve most business problems. Learn it if you are targeting AI work — see [how to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/) — not because it sounds impressive.
+**Honest note:** a large share of applied data science roles in India involve little deep learning. Tabular data and gradient boosting solve most business problems. Learn it if you are targeting AI work — see [how to become an AI engineer](https://skillkoder.com/careers/ai-engineer/) — not because it sounds impressive.
 
 ## Stage 7: projects that count
 
@@ -2885,7 +2885,7 @@ Longer than bootcamp marketing implies and shorter than a degree. For someone wo
 
 The people who get there are not usually the fastest learners. They are the ones who kept going after the stage where it stopped being novel.
 
-Our Data Science program follows this progression with live mentorship at each stage, so you are not deciding alone whether you are ready to move on. [See the Data Science course](https://www.skillkoder.com/data-science-course-online/)
+Our Data Science program follows this progression with live mentorship at each stage, so you are not deciding alone whether you are ready to move on. [See the Data Science course](https://skillkoder.com/data-science-course-online/)
 
 ## Frequently asked questions
 
@@ -2908,7 +2908,7 @@ You need to understand concepts, not derive them. School-level algebra is enough
 
 > How these models actually work, why they confidently invent things, what they are genuinely good and bad at — and what that means for your job.
 
-Canonical page: https://www.skillkoder.com/blog/what-is-generative-ai/
+Canonical page: https://skillkoder.com/blog/what-is-generative-ai/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -2968,7 +2968,7 @@ The honest picture, without either the doom or the evangelism.
 
 **What is not changing as fast as claimed:** deciding what problem to solve, judging whether output is correct, taking responsibility for a decision, and doing anything that requires knowing your specific organisation's context. These are most of the value in most senior roles.
 
-**The position worth being in** is fluency with these tools inside a field you actually understand. An analyst who uses AI well is more valuable than either an analyst who refuses to or someone who only knows how to prompt. There is more on that route in [how to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/).
+**The position worth being in** is fluency with these tools inside a field you actually understand. An analyst who uses AI well is more valuable than either an analyst who refuses to or someone who only knows how to prompt. There is more on that route in [how to become an AI engineer](https://skillkoder.com/careers/ai-engineer/).
 
 ## Where to start if you want to build with it
 
@@ -2979,7 +2979,7 @@ The honest picture, without either the doom or the evangelism.
 5. **Add retrieval**, over documents you know well enough to spot a wrong answer.
 6. **Build an evaluation set.** Fifty hand-labelled examples puts you ahead of most people working in this space.
 
-Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working software, not demos. [See the Generative AI course](https://www.skillkoder.com/generative-ai/)
+Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working software, not demos. [See the Generative AI course](https://skillkoder.com/generative-ai/)
 
 ## Frequently asked questions
 

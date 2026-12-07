@@ -2,7 +2,7 @@
 
 > Live, instructor-led Data Science training for learners in Hyderabad — Python, machine learning and the evaluation discipline that the city's product-company interviews actually test.
 
-Canonical page: https://www.skillkoder.com/data-science-course-in-hyderabad/
+Canonical page: https://skillkoder.com/data-science-course-in-hyderabad/
 
 > **This is online training** Classes are live and online rather than in a Hyderabad classroom. We are based in the city, so the market context and batch timings here are specific to it, but attendance is remote.
 
@@ -42,7 +42,7 @@ TensorFlow and PyTorch, network fundamentals, training dynamics and fine-tuning 
 
 ## Should you start here, or with analytics?
 
-If you have no SQL and no Python, analytics is the more realistic starting point — and moving into data science internally, once you know a company's data and business, faces far less competition than applying externally into a junior data scientist role. See the [Data Analyst course in Hyderabad](https://www.skillkoder.com/data-analytics-course-in-hyderabad/) and [how to become a data scientist](https://www.skillkoder.com/careers/data-scientist/).
+If you have no SQL and no Python, analytics is the more realistic starting point — and moving into data science internally, once you know a company's data and business, faces far less competition than applying externally into a junior data scientist role. See the [Data Analyst course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/) and [how to become a data scientist](https://skillkoder.com/careers/data-scientist/).
 
 If you already have basic Python comfort, start here.
 
@@ -52,11 +52,11 @@ Early-morning, evening and weekend IST batches, built around standard and shifte
 
 ## Other programs for Hyderabad learners
 
-- [Data Analyst course in Hyderabad](https://www.skillkoder.com/data-analytics-course-in-hyderabad/) — the shorter route into a data role
-- [Generative AI training in Hyderabad](https://www.skillkoder.com/generative-ai-training-in-hyderabad/) — building applications on language models
-- [Azure Data Engineering training in Hyderabad](https://www.skillkoder.com/azure-data-engineering-training-in-hyderabad/) — the least crowded of the four
+- [Data Analyst course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/) — the shorter route into a data role
+- [Generative AI training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/) — building applications on language models
+- [Azure Data Engineering training in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/) — the least crowded of the four
 
-Bring a dataset you care about to a free demo class and see how the teaching handles a real problem rather than a tutorial one. [Book a Free Demo Class](https://www.skillkoder.com/contact/)
+Bring a dataset you care about to a free demo class and see how the teaching handles a real problem rather than a tutorial one. [Book a Free Demo Class](https://skillkoder.com/contact/)
 
 ## Frequently asked questions
 

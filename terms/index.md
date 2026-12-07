@@ -2,7 +2,7 @@
 
 > These terms apply when you use this website, book a demo class, or enrol in a SkillKoder program. Last updated 1 August 2026.
 
-Canonical page: https://www.skillkoder.com/terms/
+Canonical page: https://skillkoder.com/terms/
 
 ## Agreement to these terms
 
@@ -10,7 +10,7 @@ By using this website or enrolling in a program, you agree to these terms. Skill
 
 ## What we provide
 
-SkillKoder provides online, instructor-led training in Data Analytics, Data Science, Generative AI and Azure Data Engineering, together with the career support set out on our [placement support page](https://www.skillkoder.com/placement/).
+SkillKoder provides online, instructor-led training in Data Analytics, Data Science, Generative AI and Azure Data Engineering, together with the career support set out on our [placement support page](https://skillkoder.com/placement/).
 
 Course content, curriculum, tools covered and batch schedules may be updated to keep pace with the technology being taught. Where a change materially affects a batch already running, we will tell that batch in advance.
 
@@ -23,7 +23,7 @@ Course content, curriculum, tools covered and batch schedules may be updated to 
 - Your place in a batch is confirmed once payment is received and we have acknowledged it.
 - Fees, instalment options and payment schedules are set out at the time of enrolment and form part of your agreement with us.
 - You are responsible for any bank charges or payment gateway fees applied by your provider.
-- Refunds are governed by our [refund policy](https://www.skillkoder.com/refund-policy/).
+- Refunds are governed by our [refund policy](https://skillkoder.com/refund-policy/).
 
 ## Your responsibilities as a learner
 
@@ -60,4 +60,4 @@ These terms are governed by the laws of India. The courts at Hyderabad, Telangan
 
 Questions about these terms: support@skillkoder.in or +91 99515 99922.
 
-Want the specific terms for the batch you are considering, in writing, before you commit? Ask us. [Talk to SkillKoder](https://www.skillkoder.com/contact/)
+Want the specific terms for the batch you are considering, in writing, before you commit? Ask us. [Talk to SkillKoder](https://skillkoder.com/contact/)

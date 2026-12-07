@@ -2,7 +2,7 @@
 
 > They overlap far less than the comparison articles suggest. Here is what each is actually for, where each falls over, and the order that makes sense.
 
-Canonical page: https://www.skillkoder.com/blog/excel-vs-power-bi-vs-tableau/
+Canonical page: https://skillkoder.com/blog/excel-vs-power-bi-vs-tableau/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -47,7 +47,7 @@ Power BI is a business intelligence platform: connect to sources, model the data
 - Free-form exploratory visualisation is more awkward than in Tableau.
 - Sharing outside your organisation is more restricted than people expect.
 
-We go into the modelling and DAX layer in detail on the [Power BI course page](https://www.skillkoder.com/power-bi-course-with-placement/), because that is the part interviews test and most training skips.
+We go into the modelling and DAX layer in detail on the [Power BI course page](https://skillkoder.com/power-bi-course-with-placement/), because that is the part interviews test and most training skips.
 
 ## Tableau
 
@@ -87,7 +87,7 @@ Tableau is built around visual exploration. Its design assumption is that you do
 
 > **The thing that actually matters more than the tool** Data modelling. Star schemas, relationships and grain are tool-independent concepts, and someone who understands them can be productive in any BI tool within a fortnight. Someone who does not will build fragile reports in all three.
 
-Our Data Analytics program covers all three alongside SQL and Python, with the data modelling layer taught properly rather than skipped. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
+Our Data Analytics program covers all three alongside SQL and Python, with the data modelling layer taught properly rather than skipped. [See the Data Analytics course](https://skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 

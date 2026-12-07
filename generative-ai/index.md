@@ -2,9 +2,9 @@
 
 > SkillKoder's Generative AI course is a live, instructor-led online program that teaches you to build with large language models. It covers statistics and machine learning foundations, deep learning, prompt engineering, transformer architecture, Hugging Face, LangChain and building AI agents, with hands-on projects and placement assistance. It assumes basic Python comfort, and you can attend a free demo class first.
 
-Canonical page: https://www.skillkoder.com/generative-ai/  
+Canonical page: https://skillkoder.com/generative-ai/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
 ## Generative AI Course at a glance
 
@@ -126,11 +126,11 @@ Moving from a single prompt to systems that plan and use tools.
 
 ## Tools you will learn
 
-- [Python](https://www.skillkoder.com/tools/#python)
-- [Hugging Face Transformers](https://www.skillkoder.com/tools/#hugging-face-transformers)
-- [PyTorch](https://www.skillkoder.com/tools/#pytorch)
-- [TensorFlow](https://www.skillkoder.com/tools/#tensorflow)
-- [ChatGPT & prompt engineering](https://www.skillkoder.com/tools/#chatgpt)
+- [Python](https://skillkoder.com/tools/#python)
+- [Hugging Face Transformers](https://skillkoder.com/tools/#hugging-face-transformers)
+- [PyTorch](https://skillkoder.com/tools/#pytorch)
+- [TensorFlow](https://skillkoder.com/tools/#tensorflow)
+- [ChatGPT & prompt engineering](https://skillkoder.com/tools/#chatgpt)
 - LangChain
 - OpenAI API clients
 - Weights and Biases
@@ -162,7 +162,7 @@ Demand is growing as companies move generative AI projects from experiment into 
 - **Prompt Engineering Specialist**: Designs and tests the prompts and guardrails that make an LLM behave consistently across thousands of real inputs.
 - **AI Application Engineer**: Ships user-facing AI features, owning the trade-offs between model quality, latency and cost.
 
-Career guide: https://www.skillkoder.com/careers/ai-engineer/
+Career guide: https://skillkoder.com/careers/ai-engineer/
 
 ## How it works
 
@@ -218,4 +218,4 @@ Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technic
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.

@@ -2,9 +2,9 @@
 
 > SkillKoder's Data Analytics Course Online is a live, instructor-led program that teaches Excel, SQL, Python, Power BI and Tableau from the ground up. It is built around portfolio projects and followed by placement assistance, and it suits beginners and career switchers aiming for Data Analyst, BI Analyst or Reporting Analyst roles. No coding experience is needed, and you can attend a free demo class before enrolling.
 
-Canonical page: https://www.skillkoder.com/data-analytics-course-online/  
+Canonical page: https://skillkoder.com/data-analytics-course-online/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
 ## Data Analytics Course at a glance
 
@@ -130,11 +130,11 @@ A working introduction, so you can read, question and apply simple models.
 
 ## Tools you will learn
 
-- [Excel](https://www.skillkoder.com/tools/#excel)
-- [SQL](https://www.skillkoder.com/tools/#sql)
-- [Power BI](https://www.skillkoder.com/tools/#power-bi)
-- [Tableau](https://www.skillkoder.com/tools/#tableau)
-- [Python](https://www.skillkoder.com/tools/#python)
+- [Excel](https://skillkoder.com/tools/#excel)
+- [SQL](https://skillkoder.com/tools/#sql)
+- [Power BI](https://skillkoder.com/tools/#power-bi)
+- [Tableau](https://skillkoder.com/tools/#tableau)
+- [Python](https://skillkoder.com/tools/#python)
 - Jupyter Notebooks
 - scikit-learn
 - Git and GitHub
@@ -164,7 +164,7 @@ The Data Analytics Course Online develops practical skills used in these roles, 
 - **Business Intelligence Analyst**: Owns the reporting layer end to end — data models, metric definitions and the BI tooling the rest of the company relies on.
 - **Reporting Analyst**: Builds and maintains the recurring reporting that operations teams run on, and automates what used to be assembled by hand.
 
-Career guide: https://www.skillkoder.com/careers/data-analyst/
+Career guide: https://skillkoder.com/careers/data-analyst/
 
 ## How it works
 
@@ -228,4 +228,4 @@ Fees depend on the batch and the current terms, so we share them when you speak 
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.

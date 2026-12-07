@@ -2,11 +2,11 @@
 
 > How to request a refund, how we assess it, and what happens if we cancel or reschedule a batch. Last updated 1 August 2026.
 
-Canonical page: https://www.skillkoder.com/refund-policy/
+Canonical page: https://skillkoder.com/refund-policy/
 
 ## Try before you pay
 
-The best way to avoid needing a refund is to sit in on a live class first. Every prospective learner can [book a free demo class](https://www.skillkoder.com/contact/) and see the teaching, the pace and the curriculum before committing any money. We would rather you decided against enrolling than enrolled and regretted it.
+The best way to avoid needing a refund is to sit in on a live class first. Every prospective learner can [book a free demo class](https://skillkoder.com/contact/) and see the teaching, the pace and the curriculum before committing any money. We would rather you decided against enrolling than enrolled and regretted it.
 
 ## Refund eligibility
 
@@ -31,10 +31,10 @@ This part does not depend on your enrolment terms and applies in every case:
 
 - Payment gateway or bank charges deducted by your provider, which we never receive.
 - Third-party costs paid on your behalf at your request, such as an examination or certification fee already submitted.
-- Fees where a learner has been removed from a program for conduct reasons under our [terms and conditions](https://www.skillkoder.com/terms/).
+- Fees where a learner has been removed from a program for conduct reasons under our [terms and conditions](https://skillkoder.com/terms/).
 
 ## If you are not satisfied with the outcome
 
 Reply to our decision explaining why you disagree, and it will be reviewed by someone who was not involved the first time. We would rather resolve a dispute directly than have you take it further.
 
-Not sure yet? Sit in on a live class first — it costs nothing and it is the honest way to decide. [Book a Free Demo Class](https://www.skillkoder.com/contact/)
+Not sure yet? Sit in on a live class first — it costs nothing and it is the honest way to decide. [Book a Free Demo Class](https://skillkoder.com/contact/)

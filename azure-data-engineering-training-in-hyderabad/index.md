@@ -2,7 +2,7 @@
 
 > Live, instructor-led Azure Data Engineering training for learners in Hyderabad — the least crowded of the four data paths, and the one where demand has most consistently outstripped supply.
 
-Canonical page: https://www.skillkoder.com/azure-data-engineering-training-in-hyderabad/
+Canonical page: https://skillkoder.com/azure-data-engineering-training-in-hyderabad/
 
 > **This is online training** Classes are live and online rather than from a Hyderabad classroom. We are based in the city; the market context below is specific to it, and attendance is remote.
 
@@ -47,15 +47,15 @@ Unlike analytics, where a portfolio outperforms any certificate, cloud data cert
 - **From software engineering** — you have the engineering discipline. Add SQL depth, dimensional modelling and the cloud services.
 - **From database administration** — you have more of this than you think. Add cloud services and distributed processing.
 
-More detail on the role itself in [how to become an Azure data engineer](https://www.skillkoder.com/careers/azure-data-engineer/).
+More detail on the role itself in [how to become an Azure data engineer](https://skillkoder.com/careers/azure-data-engineer/).
 
 ## Other programs for Hyderabad learners
 
-- [Data Analyst course in Hyderabad](https://www.skillkoder.com/data-analytics-course-in-hyderabad/) — the shortest route into a data role
-- [Data Science course in Hyderabad](https://www.skillkoder.com/data-science-course-in-hyderabad/) — Python and machine learning
-- [Generative AI training in Hyderabad](https://www.skillkoder.com/generative-ai-training-in-hyderabad/) — building on language models
+- [Data Analyst course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/) — the shortest route into a data role
+- [Data Science course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/) — Python and machine learning
+- [Generative AI training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/) — building on language models
 
-Sit in on a live class before deciding. Data engineering has a steeper start than analytics, and it is worth seeing that honestly before you commit. [Book a Free Demo Class](https://www.skillkoder.com/contact/)
+Sit in on a live class before deciding. Data engineering has a steeper start than analytics, and it is worth seeing that honestly before you commit. [Book a Free Demo Class](https://skillkoder.com/contact/)
 
 ## Frequently asked questions
 

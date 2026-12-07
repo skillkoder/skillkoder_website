@@ -2,7 +2,7 @@
 
 > Premium Data, AI and Analytics training for career-ready professionals. Learn live with mentors, build a real project portfolio, and get placement support across Data Analytics, Data Science, Generative AI and Azure Data Engineering.
 
-Canonical page: https://www.skillkoder.com/academy/
+Canonical page: https://skillkoder.com/academy/
 
 - Live instructor-led classes
 - Project-based portfolio

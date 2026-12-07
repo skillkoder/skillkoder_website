@@ -2,7 +2,7 @@
 
 > Hiring managers screen on tools, not course titles. Every tool below is taught inside a SkillKoder program with hands-on project work — this page shows what each one is for, what you will have built by the end, and which course covers it.
 
-Canonical page: https://www.skillkoder.com/tools/
+Canonical page: https://skillkoder.com/tools/
 
 - Analysis and querying — Python, SQL, Excel
 - Visualization and BI — Power BI, Tableau
@@ -19,7 +19,7 @@ Python is where most analytics and machine learning work actually happens. You l
 
 **What you build:** Cleaning pipelines for messy CSV and Excel exports, exploratory analysis notebooks, and the data preparation layer that every model in the course sits on top of.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/), [Data Science](https://www.skillkoder.com/data-science-course-online/), [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/), [Data Science](https://skillkoder.com/data-science-course-online/), [Generative AI](https://skillkoder.com/generative-ai/)
 
 ### SQL
 
@@ -29,7 +29,7 @@ SQL is the most consistently requested skill in Indian data job descriptions, an
 
 **What you build:** Analytical queries over multi-table schemas, plus the kind of window-function problems that come up in analyst interview rounds.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/), [Data Science](https://www.skillkoder.com/data-science-course-online/), [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/), [Data Science](https://skillkoder.com/data-science-course-online/), [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Excel
 
@@ -39,7 +39,7 @@ Excel is where a lot of real business data still lives, and fluency in it makes 
 
 **What you build:** Pivot-driven summary reports and a Power Query workflow that turns a recurring manual clean-up into a one-click refresh.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/)
 
 ## Visualization & BI
 
@@ -51,7 +51,7 @@ Power BI turns a cleaned dataset into something a business audience will actuall
 
 **What you build:** A multi-page interactive dashboard built on a proper star schema, with DAX measures for the metrics stakeholders ask about.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/), [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/), [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Tableau
 
@@ -61,7 +61,7 @@ Tableau is the other BI tool worth having on a CV, and it thinks about data diff
 
 **What you build:** A published interactive dashboard with drill-downs, plus a comparison exercise so you can speak to when Tableau beats Power BI and when it does not.
 
-Taught in: [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/)
+Taught in: [Data Analytics](https://skillkoder.com/data-analytics-course-online/)
 
 ## Machine Learning & AI
 
@@ -73,7 +73,7 @@ scikit-learn covers the models that solve most real business problems: regressio
 
 **What you build:** A full modelling workflow — feature engineering, train/test discipline, hyperparameter search and a metric choice you can defend in an interview.
 
-Taught in: [Data Science](https://www.skillkoder.com/data-science-course-online/)
+Taught in: [Data Science](https://skillkoder.com/data-science-course-online/)
 
 ### TensorFlow
 
@@ -83,7 +83,7 @@ TensorFlow and Keras take you from classical models into neural networks. You co
 
 **What you build:** A trained neural network on a real dataset, with the training curves and evaluation you would present to a hiring panel.
 
-Taught in: [Data Science](https://www.skillkoder.com/data-science-course-online/), [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Data Science](https://skillkoder.com/data-science-course-online/), [Generative AI](https://skillkoder.com/generative-ai/)
 
 ### PyTorch
 
@@ -93,7 +93,7 @@ PyTorch is the framework most current AI work is written in, and its explicit tr
 
 **What you build:** A model fine-tuned on your own data, written with a training loop you understand line by line rather than a black-box fit call.
 
-Taught in: [Data Science](https://www.skillkoder.com/data-science-course-online/), [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Data Science](https://skillkoder.com/data-science-course-online/), [Generative AI](https://skillkoder.com/generative-ai/)
 
 ### Hugging Face Transformers
 
@@ -103,7 +103,7 @@ Transformers is the standard library for working with pretrained language models
 
 **What you build:** An NLP application built on a pretrained model — classification, summarisation or retrieval — packaged so it can be demoed.
 
-Taught in: [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Generative AI](https://skillkoder.com/generative-ai/)
 
 ### ChatGPT & prompt engineering
 
@@ -113,7 +113,7 @@ Most people can prompt a chatbot. Far fewer can design a prompt that behaves rel
 
 **What you build:** A working LLM-backed application with structured prompts, an evaluation set to measure quality, and handling for the cases where the model gets it wrong.
 
-Taught in: [Generative AI](https://www.skillkoder.com/generative-ai/)
+Taught in: [Generative AI](https://skillkoder.com/generative-ai/)
 
 ## Cloud & Data Engineering
 
@@ -125,7 +125,7 @@ Data Factory is the pipeline layer of the Azure data stack. You cover linked ser
 
 **What you build:** A scheduled ingestion pipeline that pulls from source systems into a data lake, with failure handling and alerting configured.
 
-Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Databricks
 
@@ -135,7 +135,7 @@ Databricks is where large-scale transformation happens. You cover Spark fundamen
 
 **What you build:** A bronze-silver-gold transformation flow in Delta Lake, written in PySpark against a dataset too large for pandas.
 
-Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Azure Synapse Analytics
 
@@ -145,7 +145,7 @@ Synapse is where engineered data is made available to the rest of the business. 
 
 **What you build:** A dimensional warehouse model served from Synapse and connected to a Power BI report.
 
-Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ### Azure Data Lake Storage
 
@@ -155,4 +155,4 @@ Data Lake Storage Gen2 is where raw and processed data sits. You cover hierarchi
 
 **What you build:** A partitioned lake layout with sensible file formats and access policies, feeding the pipelines built in Data Factory and Databricks.
 
-Taught in: [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Taught in: [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/)

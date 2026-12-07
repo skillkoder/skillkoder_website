@@ -2,11 +2,11 @@
 
 > SkillKoder's Data Analytics course for beginners starts from zero. You begin with Excel, move to SQL and joins, then build your first Power BI visualisation on data you queried yourself. No coding, no degree and no prior tool experience are required: only school-level arithmetic, a computer and time set aside each week. Live classes are recorded, and you can try a free demo class first.
 
-Canonical page: https://www.skillkoder.com/data-analytics-for-beginners/  
+Canonical page: https://skillkoder.com/data-analytics-for-beginners/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
-This is a focused route within the [Data Analytics program](https://www.skillkoder.com/data-analytics-course-online/).
+This is a focused route within the [Data Analytics program](https://skillkoder.com/data-analytics-course-online/).
 
 ## Data Analytics Course for Beginners at a glance
 
@@ -93,9 +93,9 @@ Power BI, on data you queried yourself.
 
 ## Tools you will learn
 
-- [Excel](https://www.skillkoder.com/tools/#excel)
-- [SQL](https://www.skillkoder.com/tools/#sql)
-- [Power BI](https://www.skillkoder.com/tools/#power-bi)
+- [Excel](https://skillkoder.com/tools/#excel)
+- [SQL](https://skillkoder.com/tools/#sql)
+- [Power BI](https://skillkoder.com/tools/#power-bi)
 
 ## What you build
 
@@ -115,7 +115,7 @@ Most beginners move on to the full Data Analytics program. The career guide expl
 - **Business Intelligence Analyst**: Owns the reporting layer end to end — data models, metric definitions and the BI tooling the rest of the company relies on.
 - **Reporting Analyst**: Builds and maintains the recurring reporting that operations teams run on, and automates what used to be assembled by hand.
 
-Career guide: https://www.skillkoder.com/careers/data-analyst/
+Career guide: https://skillkoder.com/careers/data-analyst/
 
 ## How it works
 
@@ -182,7 +182,7 @@ If you are working full time, the weekend or early-morning batches exist for exa
 
 ## Where this leads
 
-The full curriculum, tools and career outcomes are on the [Data Analytics course page](https://www.skillkoder.com/data-analytics-course-online/). If you want to understand the destination before committing to the journey, read [what a data analyst actually does](https://www.skillkoder.com/careers/data-analyst/) — it describes a realistic working day rather than a job title.
+The full curriculum, tools and career outcomes are on the [Data Analytics course page](https://skillkoder.com/data-analytics-course-online/). If you want to understand the destination before committing to the journey, read [what a data analyst actually does](https://skillkoder.com/careers/data-analyst/) — it describes a realistic working day rather than a job title.
 
 ## Frequently asked questions
 
@@ -208,4 +208,4 @@ Excel, then SQL, then Power BI. Excel is the familiar starting point, SQL builds
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.

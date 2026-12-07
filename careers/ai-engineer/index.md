@@ -2,7 +2,7 @@
 
 > The newest of these roles, the fastest moving, and the one where the gap between people who can use AI tools and people who can build reliable products with them is widest.
 
-Canonical page: https://www.skillkoder.com/careers/ai-engineer/
+Canonical page: https://skillkoder.com/careers/ai-engineer/
 
 ## What the role actually is
 
@@ -51,7 +51,7 @@ An honest answer: the job titles are new and will keep changing, and some curren
 
 The safest position is to be a competent engineer who is also fluent with these models, rather than someone whose only skill is prompting. That is what this route is designed to produce.
 
-Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working applications, not demos. [See the Generative AI course](https://www.skillkoder.com/generative-ai/)
+Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working applications, not demos. [See the Generative AI course](https://skillkoder.com/generative-ai/)
 
 ## Frequently asked questions
 

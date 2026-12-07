@@ -2,7 +2,7 @@
 
 > The least crowded of the four paths on this site, and the one where demand has most consistently outstripped the supply of candidates who can actually do the job.
 
-Canonical page: https://www.skillkoder.com/careers/azure-data-engineer/
+Canonical page: https://skillkoder.com/careers/azure-data-engineer/
 
 ## What data engineers build
 
@@ -46,11 +46,11 @@ Analytics attracts far more entrants, partly because it is more visible and part
 
 ## Coming from an adjacent role
 
-- **From analytics** — you already have SQL and business context. Add orchestration, Spark and infrastructure thinking. This is a common and effective move; see [the data analyst path](https://www.skillkoder.com/careers/data-analyst/).
+- **From analytics** — you already have SQL and business context. Add orchestration, Spark and infrastructure thinking. This is a common and effective move; see [the data analyst path](https://skillkoder.com/careers/data-analyst/).
 - **From software engineering** — you already have engineering discipline. Add SQL depth, dimensional modelling and the cloud data services.
 - **From database administration** — you have more of this than you think. Add cloud services and distributed processing.
 
-Our Azure Data Engineering program covers Data Factory, Databricks, Synapse and Data Lake Storage, built around a pipeline you design, schedule and monitor yourself. [See the Azure Data Engineering course](https://www.skillkoder.com/azure-data-engineering-course-online/)
+Our Azure Data Engineering program covers Data Factory, Databricks, Synapse and Data Lake Storage, built around a pipeline you design, schedule and monitor yourself. [See the Azure Data Engineering course](https://skillkoder.com/azure-data-engineering-course-online/)
 
 ## Frequently asked questions
 

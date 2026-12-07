@@ -2,7 +2,7 @@
 
 > Resume review, portfolio guidance, mock interviews and job search strategy — running alongside the course rather than tacked on at the end. Instead of an unverifiable placement percentage, this page lists the specific things we do for you and states plainly what sits outside our control.
 
-Canonical page: https://www.skillkoder.com/placement/
+Canonical page: https://skillkoder.com/placement/
 
 - Resume and LinkedIn review against the roles you are targeting
 - Portfolio guidance that turns course projects into interview material

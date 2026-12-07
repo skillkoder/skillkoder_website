@@ -2,7 +2,7 @@
 
 > Four specialist programs taught live over IST batches, open to learners anywhere in India — and to anyone abroad whose time zone fits.
 
-Canonical page: https://www.skillkoder.com/online-data-science-course-india/
+Canonical page: https://skillkoder.com/online-data-science-course-india/
 
 ## Why online, and why live
 
@@ -14,12 +14,12 @@ Live instruction fixes that specific failure. You can ask the question in the mo
 
 | If you want to... | Choose | Typical starting point |
 | --- | --- | --- |
-| Analyse data and report on it | [Data Analytics](https://www.skillkoder.com/data-analytics-course-online/) | Any graduate background; no coding needed to start |
-| Build predictive models | [Data Science](https://www.skillkoder.com/data-science-course-online/) | Comfort with basic Python, or analytics first |
-| Build applications on AI models | [Generative AI](https://www.skillkoder.com/generative-ai/) | Basic Python; software background is an advantage |
-| Build the pipelines everyone else uses | [Azure Data Engineering](https://www.skillkoder.com/azure-data-engineering-course-online/) | Willingness to learn programming and infrastructure together |
+| Analyse data and report on it | [Data Analytics](https://skillkoder.com/data-analytics-course-online/) | Any graduate background; no coding needed to start |
+| Build predictive models | [Data Science](https://skillkoder.com/data-science-course-online/) | Comfort with basic Python, or analytics first |
+| Build applications on AI models | [Generative AI](https://skillkoder.com/generative-ai/) | Basic Python; software background is an advantage |
+| Build the pipelines everyone else uses | [Azure Data Engineering](https://skillkoder.com/azure-data-engineering-course-online/) | Willingness to learn programming and infrastructure together |
 
-If you are unsure, the career guides go deeper: [data analyst](https://www.skillkoder.com/careers/data-analyst/), [data scientist](https://www.skillkoder.com/careers/data-scientist/), [AI engineer](https://www.skillkoder.com/careers/ai-engineer/) and [Azure data engineer](https://www.skillkoder.com/careers/azure-data-engineer/).
+If you are unsure, the career guides go deeper: [data analyst](https://skillkoder.com/careers/data-analyst/), [data scientist](https://skillkoder.com/careers/data-scientist/), [AI engineer](https://skillkoder.com/careers/ai-engineer/) and [Azure data engineer](https://skillkoder.com/careers/azure-data-engineer/).
 
 ## Batch timings and time zones
 
@@ -29,8 +29,8 @@ All batches run in Indian Standard Time, with early-morning, evening and weekend
 
 - Live instructor-led sessions, recorded for revision.
 - Portfolio projects built end to end, not exercises with the answer supplied.
-- The [tools employers actually screen for](https://www.skillkoder.com/tools/) — SQL, Power BI, Python and the rest.
-- [Career support](https://www.skillkoder.com/placement/) — resume and portfolio review, mock interviews and job search strategy.
+- The [tools employers actually screen for](https://skillkoder.com/tools/) — SQL, Power BI, Python and the rest.
+- [Career support](https://skillkoder.com/placement/) — resume and portfolio review, mock interviews and job search strategy.
 - Direct mentor access while you are interviewing.
 
 ## Location-specific guidance
@@ -39,17 +39,17 @@ The job market genuinely differs by city, and generic advice is less useful than
 
 ### Hyderabad
 
-- [Data Analyst course in Hyderabad](https://www.skillkoder.com/data-analytics-course-in-hyderabad/)
-- [Data Science course in Hyderabad](https://www.skillkoder.com/data-science-course-in-hyderabad/)
-- [Generative AI training in Hyderabad](https://www.skillkoder.com/generative-ai-training-in-hyderabad/)
-- [Azure Data Engineering training in Hyderabad](https://www.skillkoder.com/azure-data-engineering-training-in-hyderabad/)
+- [Data Analyst course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/)
+- [Data Science course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/)
+- [Generative AI training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/)
+- [Azure Data Engineering training in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/)
 
 ### Kolkata
 
-- [Data Analytics course in Kolkata](https://www.skillkoder.com/data-analytics-course-in-kolkata/)
-- [Data Science course in Kolkata](https://www.skillkoder.com/data-science-course-in-kolkata/)
+- [Data Analytics course in Kolkata](https://skillkoder.com/data-analytics-course-in-kolkata/)
+- [Data Science course in Kolkata](https://skillkoder.com/data-science-course-in-kolkata/)
 
-Not sure which program fits your background? Book a free demo class and get a straight recommendation — including if the answer is that none of them is right for you yet. [Book a Free Demo Class](https://www.skillkoder.com/contact/)
+Not sure which program fits your background? Book a free demo class and get a straight recommendation — including if the answer is that none of them is right for you yet. [Book a Free Demo Class](https://skillkoder.com/contact/)
 
 ## Frequently asked questions
 

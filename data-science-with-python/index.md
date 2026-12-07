@@ -2,11 +2,11 @@
 
 > SkillKoder's Data Science with Python course teaches the Python stack in the order you need it: pandas and NumPy for data preparation, scikit-learn for modelling, then TensorFlow and PyTorch for deep learning, with a strong emphasis on honest evaluation. It assumes basic Python comfort and ends in a complete modelling workflow on a real dataset.
 
-Canonical page: https://www.skillkoder.com/data-science-with-python/  
+Canonical page: https://skillkoder.com/data-science-with-python/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
-This is a focused route within the [Data Science program](https://www.skillkoder.com/data-science-course-online/).
+This is a focused route within the [Data Science program](https://skillkoder.com/data-science-course-online/).
 
 ## Data Science with Python Course at a glance
 
@@ -104,11 +104,11 @@ The part most courses skip.
 
 ## Tools you will learn
 
-- [Python](https://www.skillkoder.com/tools/#python)
-- [scikit-learn](https://www.skillkoder.com/tools/#scikit-learn)
-- [TensorFlow](https://www.skillkoder.com/tools/#tensorflow)
-- [PyTorch](https://www.skillkoder.com/tools/#pytorch)
-- [SQL](https://www.skillkoder.com/tools/#sql)
+- [Python](https://skillkoder.com/tools/#python)
+- [scikit-learn](https://skillkoder.com/tools/#scikit-learn)
+- [TensorFlow](https://skillkoder.com/tools/#tensorflow)
+- [PyTorch](https://skillkoder.com/tools/#pytorch)
+- [SQL](https://skillkoder.com/tools/#sql)
 - Jupyter Notebooks
 
 ## What you build
@@ -125,7 +125,7 @@ The career guide covers what the job is really like. We do not publish salary fi
 - **Machine Learning Engineer**: Takes models out of notebooks and into production, where they have to be reliable, monitored and fast.
 - **Applied Data Analyst**: Sits between analytics and data science, using statistical methods on business problems that a dashboard cannot answer.
 
-Career guide: https://www.skillkoder.com/careers/data-scientist/
+Career guide: https://skillkoder.com/careers/data-scientist/
 
 ## How it works
 
@@ -188,9 +188,9 @@ Deliberately not Titanic or Iris. Interviewers have seen those thousands of time
 
 ## Prerequisites, honestly
 
-This program assumes basic Python comfort — variables, loops, functions, and the ability to read an error message without panic. If you have none of that, start with [Data Analytics for beginners](https://www.skillkoder.com/data-analytics-for-beginners/), which builds it, or talk to us and we will tell you straight which starting point fits.
+This program assumes basic Python comfort — variables, loops, functions, and the ability to read an error message without panic. If you have none of that, start with [Data Analytics for beginners](https://skillkoder.com/data-analytics-for-beginners/), which builds it, or talk to us and we will tell you straight which starting point fits.
 
-See also: [how to become a data scientist](https://www.skillkoder.com/careers/data-scientist/) for what the role involves day to day, and the [full course page](https://www.skillkoder.com/data-science-course-online/).
+See also: [how to become a data scientist](https://skillkoder.com/careers/data-scientist/) for what the role involves day to day, and the [full course page](https://skillkoder.com/data-science-course-online/).
 
 ## Frequently asked questions
 
@@ -212,4 +212,4 @@ Yes. Classes are live and instructor-led, and every session is recorded for revi
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.

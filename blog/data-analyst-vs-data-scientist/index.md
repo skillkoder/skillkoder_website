@@ -2,7 +2,7 @@
 
 > The titles are used loosely and the boundary moves between companies. Here is the difference that actually holds, and which to aim for first.
 
-Canonical page: https://www.skillkoder.com/blog/data-analyst-vs-data-scientist/
+Canonical page: https://skillkoder.com/blog/data-analyst-vs-data-scientist/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -61,8 +61,8 @@ Because analysts sit closer to decision-makers and turn work around faster, thei
 - **Business intelligence analyst** — analyst work weighted toward the reporting layer and data modelling.
 - **Analytics engineer** — sits between analytics and engineering, owning the transformed data layer.
 - **Machine learning engineer** — takes models into production. More software engineering than statistics.
-- **[Data engineer](https://www.skillkoder.com/careers/azure-data-engineer/)** — builds the pipelines everyone else depends on. Less crowded than either role above.
-- **[AI engineer](https://www.skillkoder.com/careers/ai-engineer/)** — builds applications on top of pretrained models. The newest of these titles.
+- **[Data engineer](https://skillkoder.com/careers/azure-data-engineer/)** — builds the pipelines everyone else depends on. Less crowded than either role above.
+- **[AI engineer](https://skillkoder.com/careers/ai-engineer/)** — builds applications on top of pretrained models. The newest of these titles.
 
 ## A note on the salary comparison
 
@@ -70,7 +70,7 @@ Data scientist roles are generally compensated above analyst roles at equivalent
 
 We are not quoting figures here because any number without a named source and year is worse than no number. Check current listings on the job boards you would actually apply through, for your city and experience level.
 
-Still unsure which fits you? Book a free demo class, bring your background, and get a straight recommendation — including if the answer is neither yet. [Talk to a Career Expert](https://www.skillkoder.com/contact/)
+Still unsure which fits you? Book a free demo class, bring your background, and get a straight recommendation — including if the answer is neither yet. [Talk to a Career Expert](https://skillkoder.com/contact/)
 
 ## Frequently asked questions
 

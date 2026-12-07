@@ -2,7 +2,7 @@
 
 > Live, instructor-led Data Analytics training for learners in Hyderabad — taught online, with batch timings set around the working hours of the city's tech corridor.
 
-Canonical page: https://www.skillkoder.com/data-analytics-course-in-hyderabad/
+Canonical page: https://skillkoder.com/data-analytics-course-in-hyderabad/
 
 > **This is online training** SkillKoder classes are delivered live and online, not from a classroom in Hyderabad. We are based in Hyderabad, and the batch timings and job-market guidance on this page are built around the city — but you attend from wherever you are. If you specifically want in-person classroom teaching, we are not the right fit and we would rather tell you now.
 
@@ -30,19 +30,19 @@ Most of our Hyderabad learners are already working, frequently on shifts overlap
 - **Power BI** — data modelling, DAX and report design.
 - **Tableau** — calculated fields, LOD expressions and dashboard actions.
 - **Python** — pandas and NumPy for cleaning and analysis at scale.
-- See the [full tool list](https://www.skillkoder.com/tools/) for what you build with each one.
+- See the [full tool list](https://skillkoder.com/tools/) for what you build with each one.
 
 ## Career support
 
-Resume review, portfolio guidance, mock interviews and job search strategy run alongside the curriculum. Our [placement support page](https://www.skillkoder.com/placement/) sets out exactly what is included and, just as importantly, what is not — we do not advertise a placement percentage.
+Resume review, portfolio guidance, mock interviews and job search strategy run alongside the curriculum. Our [placement support page](https://skillkoder.com/placement/) sets out exactly what is included and, just as importantly, what is not — we do not advertise a placement percentage.
 
 ## Other programs for Hyderabad learners
 
-- [Data Science course in Hyderabad](https://www.skillkoder.com/data-science-course-in-hyderabad/) — Python, machine learning and modelling
-- [Generative AI training in Hyderabad](https://www.skillkoder.com/generative-ai-training-in-hyderabad/) — building applications on language models
-- [Azure Data Engineering training in Hyderabad](https://www.skillkoder.com/azure-data-engineering-training-in-hyderabad/) — pipelines and the cloud data stack
+- [Data Science course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/) — Python, machine learning and modelling
+- [Generative AI training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/) — building applications on language models
+- [Azure Data Engineering training in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/) — pipelines and the cloud data stack
 
-Sit in on a live class before deciding. It costs nothing and it is the only honest way to judge whether the teaching works for you. [Book a Free Demo Class](https://www.skillkoder.com/contact/)
+Sit in on a live class before deciding. It costs nothing and it is the only honest way to judge whether the teaching works for you. [Book a Free Demo Class](https://skillkoder.com/contact/)
 
 ## Frequently asked questions
 

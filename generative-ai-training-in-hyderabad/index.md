@@ -2,7 +2,7 @@
 
 > Live, instructor-led Generative AI training for learners in Hyderabad — taught online, and built around shipping working applications rather than collecting prompt templates.
 
-Canonical page: https://www.skillkoder.com/generative-ai-training-in-hyderabad/
+Canonical page: https://skillkoder.com/generative-ai-training-in-hyderabad/
 
 > **This is online training** SkillKoder classes are delivered live and online, not from a classroom in Hyderabad. We are based in Hyderabad, so the batch timings and the hiring context on this page are built around the city — but you attend from wherever you are.
 
@@ -50,7 +50,7 @@ A working LLM-backed application with structured prompts, a retrieval layer over
 
 "Prompt engineer" as a standalone job title is uncommon in India and the number of pure prompt engineering roles is small. As a skill inside a developer or AI engineer role, it is genuinely in demand. We would rather tell you that than let you build a career plan around a title that may not persist.
 
-The durable position is being a competent engineer who is also fluent with these models. [How to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/) sets out that fuller path.
+The durable position is being a competent engineer who is also fluent with these models. [How to become an AI engineer](https://skillkoder.com/careers/ai-engineer/) sets out that fuller path.
 
 ## Batch timings
 
@@ -58,11 +58,11 @@ Most of our Hyderabad learners are already working, often on shifts overlapping 
 
 ## Other programs for Hyderabad learners
 
-- [Data Analyst course in Hyderabad](https://www.skillkoder.com/data-analytics-course-in-hyderabad/) — SQL, Power BI, Tableau and Excel
-- [Data Science course in Hyderabad](https://www.skillkoder.com/data-science-course-in-hyderabad/) — Python, machine learning and modelling
-- [Azure Data Engineering training in Hyderabad](https://www.skillkoder.com/azure-data-engineering-training-in-hyderabad/) — pipelines and the cloud data stack
+- [Data Analyst course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/) — SQL, Power BI, Tableau and Excel
+- [Data Science course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/) — Python, machine learning and modelling
+- [Azure Data Engineering training in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/) — pipelines and the cloud data stack
 
-Bring a problem you have actually tried to solve with ChatGPT and could not get working reliably. That is the best possible demo class. [Book a Free Demo Class](https://www.skillkoder.com/contact/)
+Bring a problem you have actually tried to solve with ChatGPT and could not get working reliably. That is the best possible demo class. [Book a Free Demo Class](https://skillkoder.com/contact/)
 
 ## Frequently asked questions
 

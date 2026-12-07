@@ -2,7 +2,7 @@
 
 > Ordered by what actually unblocks the next thing, with the traps that cost people months marked as you go.
 
-Canonical page: https://www.skillkoder.com/blog/data-science-roadmap-for-beginners/
+Canonical page: https://skillkoder.com/blog/data-science-roadmap-for-beginners/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -68,7 +68,7 @@ Start with the workflow rather than the algorithm zoo.
 
 Only after the above. Neural network fundamentals, backpropagation conceptually, PyTorch or TensorFlow, and fine-tuning pretrained models rather than training from scratch.
 
-**Honest note:** a large share of applied data science roles in India involve little deep learning. Tabular data and gradient boosting solve most business problems. Learn it if you are targeting AI work — see [how to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/) — not because it sounds impressive.
+**Honest note:** a large share of applied data science roles in India involve little deep learning. Tabular data and gradient boosting solve most business problems. Learn it if you are targeting AI work — see [how to become an AI engineer](https://skillkoder.com/careers/ai-engineer/) — not because it sounds impressive.
 
 ## Stage 7: projects that count
 
@@ -83,7 +83,7 @@ Longer than bootcamp marketing implies and shorter than a degree. For someone wo
 
 The people who get there are not usually the fastest learners. They are the ones who kept going after the stage where it stopped being novel.
 
-Our Data Science program follows this progression with live mentorship at each stage, so you are not deciding alone whether you are ready to move on. [See the Data Science course](https://www.skillkoder.com/data-science-course-online/)
+Our Data Science program follows this progression with live mentorship at each stage, so you are not deciding alone whether you are ready to move on. [See the Data Science course](https://skillkoder.com/data-science-course-online/)
 
 ## Frequently asked questions
 

@@ -2,9 +2,9 @@
 
 > SkillKoder's Data Science Course Online is a live, instructor-led program covering Python, statistics, machine learning, deep learning and natural language processing. You build portfolio projects from data cleaning through modelling to a result you can defend in an interview, with placement assistance alongside. It assumes basic Python comfort and school-level maths, and you can attend a free demo class first.
 
-Canonical page: https://www.skillkoder.com/data-science-course-online/  
+Canonical page: https://skillkoder.com/data-science-course-online/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
 ## Data Science Course at a glance
 
@@ -134,11 +134,11 @@ Neural networks and how machines work with language and images.
 
 ## Tools you will learn
 
-- [Python](https://www.skillkoder.com/tools/#python)
-- [scikit-learn](https://www.skillkoder.com/tools/#scikit-learn)
-- [TensorFlow](https://www.skillkoder.com/tools/#tensorflow)
-- [PyTorch](https://www.skillkoder.com/tools/#pytorch)
-- [SQL](https://www.skillkoder.com/tools/#sql)
+- [Python](https://skillkoder.com/tools/#python)
+- [scikit-learn](https://skillkoder.com/tools/#scikit-learn)
+- [TensorFlow](https://skillkoder.com/tools/#tensorflow)
+- [PyTorch](https://skillkoder.com/tools/#pytorch)
+- [SQL](https://skillkoder.com/tools/#sql)
 - Jupyter Notebooks
 - Docker
 - MLflow
@@ -169,7 +169,7 @@ The Data Science Course Online develops applied skills for these roles, but pay 
 - **Machine Learning Engineer**: Takes models out of notebooks and into production, where they have to be reliable, monitored and fast.
 - **Applied Data Analyst**: Sits between analytics and data science, using statistical methods on business problems that a dashboard cannot answer.
 
-Career guide: https://www.skillkoder.com/careers/data-scientist/
+Career guide: https://skillkoder.com/careers/data-scientist/
 
 ## How it works
 
@@ -229,4 +229,4 @@ Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technic
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.

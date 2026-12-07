@@ -2,7 +2,7 @@
 
 > Eligibility, prerequisites, batch format, placement support and cost — answered plainly. If your question is not here, ask us directly and we will answer it the same way.
 
-Canonical page: https://www.skillkoder.com/faq/
+Canonical page: https://skillkoder.com/faq/
 
 ## Frequently asked questions
 

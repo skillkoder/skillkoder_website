@@ -2,7 +2,7 @@
 
 > How these models actually work, why they confidently invent things, what they are genuinely good and bad at — and what that means for your job.
 
-Canonical page: https://www.skillkoder.com/blog/what-is-generative-ai/
+Canonical page: https://skillkoder.com/blog/what-is-generative-ai/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -62,7 +62,7 @@ The honest picture, without either the doom or the evangelism.
 
 **What is not changing as fast as claimed:** deciding what problem to solve, judging whether output is correct, taking responsibility for a decision, and doing anything that requires knowing your specific organisation's context. These are most of the value in most senior roles.
 
-**The position worth being in** is fluency with these tools inside a field you actually understand. An analyst who uses AI well is more valuable than either an analyst who refuses to or someone who only knows how to prompt. There is more on that route in [how to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/).
+**The position worth being in** is fluency with these tools inside a field you actually understand. An analyst who uses AI well is more valuable than either an analyst who refuses to or someone who only knows how to prompt. There is more on that route in [how to become an AI engineer](https://skillkoder.com/careers/ai-engineer/).
 
 ## Where to start if you want to build with it
 
@@ -73,7 +73,7 @@ The honest picture, without either the doom or the evangelism.
 5. **Add retrieval**, over documents you know well enough to spot a wrong answer.
 6. **Build an evaluation set.** Fifty hand-labelled examples puts you ahead of most people working in this space.
 
-Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working software, not demos. [See the Generative AI course](https://www.skillkoder.com/generative-ai/)
+Our Generative AI program covers LLM application development, retrieval, Hugging Face Transformers and evaluation — building working software, not demos. [See the Generative AI course](https://skillkoder.com/generative-ai/)
 
 ## Frequently asked questions
 

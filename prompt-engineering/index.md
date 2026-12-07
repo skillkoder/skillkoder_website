@@ -2,11 +2,11 @@
 
 > SkillKoder's Prompt Engineering course treats prompting as engineering: how models behave, structured prompting, building evaluation sets, retrieval and grounding, and handling failure and adversarial input such as prompt injection. You finish with a working LLM-backed application. It is for people who want reliable behaviour across thousands of real inputs, not a list of magic phrases.
 
-Canonical page: https://www.skillkoder.com/prompt-engineering/  
+Canonical page: https://skillkoder.com/prompt-engineering/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
-This is a focused route within the [Generative AI program](https://www.skillkoder.com/generative-ai/).
+This is a focused route within the [Generative AI program](https://skillkoder.com/generative-ai/).
 
 ## Prompt Engineering Course at a glance
 
@@ -114,9 +114,9 @@ Design so wrong answers degrade gracefully.
 
 ## Tools you will learn
 
-- [ChatGPT & prompt engineering](https://www.skillkoder.com/tools/#chatgpt)
-- [Python](https://www.skillkoder.com/tools/#python)
-- [Hugging Face Transformers](https://www.skillkoder.com/tools/#hugging-face-transformers)
+- [ChatGPT & prompt engineering](https://skillkoder.com/tools/#chatgpt)
+- [Python](https://skillkoder.com/tools/#python)
+- [Hugging Face Transformers](https://skillkoder.com/tools/#hugging-face-transformers)
 - OpenAI API clients
 - LangChain
 
@@ -134,7 +134,7 @@ As a standalone job title in India, pure prompt engineering roles are uncommon. 
 - **Prompt Engineering Specialist**: Designs and tests the prompts and guardrails that make an LLM behave consistently across thousands of real inputs.
 - **AI Application Engineer**: Ships user-facing AI features, owning the trade-offs between model quality, latency and cost.
 
-Career guide: https://www.skillkoder.com/careers/ai-engineer/
+Career guide: https://skillkoder.com/careers/ai-engineer/
 
 ## How it works
 
@@ -209,7 +209,7 @@ A working LLM-backed application with structured prompts, a retrieval layer over
 
 As a standalone job title in India, it is uncommon and the number of pure prompt engineering roles is small. As a skill inside an AI developer or software engineering role, it is genuinely in demand. We would rather say that plainly than let you build a career plan on a title that may not persist.
 
-The durable position is to be a competent engineer who is also fluent with these models. That is what the wider [Generative AI program](https://www.skillkoder.com/generative-ai/) is built for, and [how to become an AI engineer](https://www.skillkoder.com/careers/ai-engineer/) sets out the fuller path.
+The durable position is to be a competent engineer who is also fluent with these models. That is what the wider [Generative AI program](https://skillkoder.com/generative-ai/) is built for, and [how to become an AI engineer](https://skillkoder.com/careers/ai-engineer/) sets out the fuller path.
 
 ## Frequently asked questions
 
@@ -231,4 +231,4 @@ Yes. Classes are live and instructor-led, and every session is recorded for revi
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.

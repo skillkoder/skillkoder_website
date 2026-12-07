@@ -2,7 +2,7 @@
 
 > Stripped of buzzwords: what the field actually is, the four kinds of question it answers, and what the job looks like on an ordinary Tuesday.
 
-Canonical page: https://www.skillkoder.com/blog/what-is-data-analytics/
+Canonical page: https://skillkoder.com/blog/what-is-data-analytics/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -55,13 +55,13 @@ If that sounds less glamorous than expected, it is worth sitting with. People wh
 - **Python** — for anything too large or too repetitive for a spreadsheet.
 - **Statistics** — less than people fear, but enough to know when a difference is meaningful.
 
-The list looks long because each tool solves a different part of the pipeline. In practice they are learned in roughly that order, and each one makes the next easier. There is more detail on each in our [tools guide](https://www.skillkoder.com/tools/).
+The list looks long because each tool solves a different part of the pipeline. In practice they are learned in roughly that order, and each one makes the next easier. There is more detail on each in our [tools guide](https://skillkoder.com/tools/).
 
 ## How this differs from data science
 
 The shortest version: analytics is mostly concerned with what happened and why, and data science extends into what will happen and what to do. Analytics leans on SQL and BI tools; data science leans on Python and statistical modelling.
 
-The boundary genuinely blurs, and it moves between companies — in a small company one person does both. We compared the two roles in detail in [data analyst vs data scientist](https://www.skillkoder.com/blog/data-analyst-vs-data-scientist/).
+The boundary genuinely blurs, and it moves between companies — in a small company one person does both. We compared the two roles in detail in [data analyst vs data scientist](https://skillkoder.com/blog/data-analyst-vs-data-scientist/).
 
 ## Is it a good field to enter?
 
@@ -69,7 +69,7 @@ Demand has been consistent, and analytics remains one of the more accessible ent
 
 What has not been automated is deciding which question to ask, judging whether the underlying data can be trusted, and persuading someone to act on the answer. Those are most of the job, and they are the parts worth building deliberately.
 
-If this sounds like work you would enjoy, our Data Analytics program teaches this exact stack with the portfolio projects that get you hired. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
+If this sounds like work you would enjoy, our Data Analytics program teaches this exact stack with the portfolio projects that get you hired. [See the Data Analytics course](https://skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 

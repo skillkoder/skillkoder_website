@@ -2,7 +2,7 @@
 
 > What employers actually filter on, how deep you need to go in each, and which popular skills are less important than the internet suggests.
 
-Canonical page: https://www.skillkoder.com/blog/skills-required-to-become-a-data-analyst/
+Canonical page: https://skillkoder.com/blog/skills-required-to-become-a-data-analyst/
 
 Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
 
@@ -24,7 +24,7 @@ The most consistently requested skill in analyst job descriptions, and the most 
 
 Power BI in most of the Indian market, Tableau in some enterprises. Either is fine; knowing one well beats knowing both superficially.
 
-**How deep:** past chart building and into data modelling — relationships, star schemas, and measures. Most self-taught candidates stop at the visual layer, and interviewers can tell within two questions. We compared the tools in [Excel vs Power BI vs Tableau](https://www.skillkoder.com/blog/excel-vs-power-bi-vs-tableau/).
+**How deep:** past chart building and into data modelling — relationships, star schemas, and measures. Most self-taught candidates stop at the visual layer, and interviewers can tell within two questions. We compared the tools in [Excel vs Power BI vs Tableau](https://skillkoder.com/blog/excel-vs-power-bi-vs-tableau/).
 
 ### Excel
 
@@ -57,7 +57,7 @@ Rarely listed as a skill and constantly assessed in interviews. Deciding what to
 
 ## Overrated at the start
 
-- **Machine learning.** Not an analyst requirement. Learn it if you want to move toward [data science](https://www.skillkoder.com/careers/data-scientist/), not to get an analyst job.
+- **Machine learning.** Not an analyst requirement. Learn it if you want to move toward [data science](https://skillkoder.com/careers/data-scientist/), not to get an analyst job.
 - **Big data tooling.** Spark and Hadoop are engineering concerns. Add them if a role requires it.
 - **Certification collecting.** One relevant certification is fine. Six is a signal that you have been studying instead of building.
 - **Advanced statistics.** Diminishing returns until you are doing modelling work.
@@ -68,7 +68,7 @@ Two or three projects that go end to end — messy source data, documented clean
 
 Avoid the tutorial datasets. Pick something you find genuinely interesting; it shows in how you talk about it.
 
-Our Data Analytics program covers every Tier 1 and Tier 2 skill above, built around the portfolio projects that get you through interviews. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
+Our Data Analytics program covers every Tier 1 and Tier 2 skill above, built around the portfolio projects that get you through interviews. [See the Data Analytics course](https://skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 

@@ -2,7 +2,7 @@
 
 > This policy explains what personal data SkillKoder collects, why we collect it, how long we keep it and what you can ask us to do with it. Last updated 1 August 2026.
 
-Canonical page: https://www.skillkoder.com/privacy-policy/
+Canonical page: https://skillkoder.com/privacy-policy/
 
 ## Who we are
 
@@ -23,7 +23,7 @@ We do not ask for and do not want your financial account numbers, card details, 
 
 - To respond to your enquiry and arrange a demo class.
 - To deliver the course you enrolled in, including class access and materials.
-- To provide the career support described on our [placement support page](https://www.skillkoder.com/placement/).
+- To provide the career support described on our [placement support page](https://skillkoder.com/placement/).
 - To send information about courses you asked about. You can opt out of these at any time.
 - To understand which pages are useful, so we can improve them.
 
@@ -73,4 +73,4 @@ Our programs are intended for people aged 18 and over. We do not knowingly colle
 
 If we change how we handle your data, we will update this page and change the date at the top. Material changes affecting existing learners will also be sent by email.
 
-Questions about your data, or want a copy of what we hold? Ask us directly — we will answer plainly. [Contact SkillKoder](https://www.skillkoder.com/contact/)
+Questions about your data, or want a copy of what we hold? Ask us directly — we will answer plainly. [Contact SkillKoder](https://skillkoder.com/contact/)

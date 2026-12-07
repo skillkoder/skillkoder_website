@@ -2,9 +2,9 @@
 
 > SkillKoder's Azure Data Engineering Course Online is a live, instructor-led program that teaches you to build cloud data pipelines with Azure Data Factory, Databricks (Apache Spark), Azure Synapse Analytics and Azure Data Lake Storage. It also covers data warehousing, governance, Azure DevOps and Power BI, with real pipeline projects and placement assistance. No prior cloud experience is needed.
 
-Canonical page: https://www.skillkoder.com/azure-data-engineering-course-online/  
+Canonical page: https://skillkoder.com/azure-data-engineering-course-online/  
 Last updated: 6 December 2026  
-Provider: SkillKoder (https://www.skillkoder.com/)
+Provider: SkillKoder (https://skillkoder.com/)
 
 ## Azure Data Engineering Course at a glance
 
@@ -115,13 +115,13 @@ The practices that keep pipelines secure, affordable and maintainable.
 
 ## Tools you will learn
 
-- [Azure Data Factory](https://www.skillkoder.com/tools/#azure-data-factory)
-- [Databricks](https://www.skillkoder.com/tools/#databricks)
-- [Azure Synapse Analytics](https://www.skillkoder.com/tools/#azure-synapse)
-- [Azure Data Lake Storage](https://www.skillkoder.com/tools/#azure-data-lake)
-- [Python](https://www.skillkoder.com/tools/#python)
-- [SQL](https://www.skillkoder.com/tools/#sql)
-- [Power BI](https://www.skillkoder.com/tools/#power-bi)
+- [Azure Data Factory](https://skillkoder.com/tools/#azure-data-factory)
+- [Databricks](https://skillkoder.com/tools/#databricks)
+- [Azure Synapse Analytics](https://skillkoder.com/tools/#azure-synapse)
+- [Azure Data Lake Storage](https://skillkoder.com/tools/#azure-data-lake)
+- [Python](https://skillkoder.com/tools/#python)
+- [SQL](https://skillkoder.com/tools/#sql)
+- [Power BI](https://skillkoder.com/tools/#power-bi)
 - Apache Spark
 - Azure DevOps
 - Git and GitHub
@@ -150,7 +150,7 @@ The Azure Data Engineering Course Online develops skills for these roles, which 
 - **Cloud Data Engineer**: Runs data infrastructure on cloud platforms, from ingestion through transformation to serving.
 - **Analytics Engineer**: Bridges engineering and analytics — models and tests the transformed data layer that analysts build on.
 
-Career guide: https://www.skillkoder.com/careers/azure-data-engineer/
+Career guide: https://skillkoder.com/careers/azure-data-engineer/
 
 ## How it works
 
@@ -210,4 +210,4 @@ Yes: resume and LinkedIn review, portfolio guidance and preparation for technica
 
 ## Next step
 
-Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://www.skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.
+Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way. Book a free demo class: https://skillkoder.com/contact/. Call +91 9951599922 or email support@skillkoder.in.

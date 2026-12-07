@@ -2,7 +2,7 @@
 
 > The most common entry point into the data field, and the one with the shortest realistic path from a non-technical background. Here is what the job involves, what employers screen for, and how to get there.
 
-Canonical page: https://www.skillkoder.com/careers/data-analyst/
+Canonical page: https://skillkoder.com/careers/data-analyst/
 
 ## What a data analyst actually does
 
@@ -50,11 +50,11 @@ What you do need is demonstrable ability. In practice that means projects — wh
 ## Where the role leads next
 
 - **Senior / lead analyst** — owning a business area and mentoring juniors.
-- **Analytics engineer** — moving toward the data modelling and transformation layer. See [Azure Data Engineer](https://www.skillkoder.com/careers/azure-data-engineer/).
-- **Data scientist** — adding statistics and machine learning. See [how to become a data scientist](https://www.skillkoder.com/careers/data-scientist/).
+- **Analytics engineer** — moving toward the data modelling and transformation layer. See [Azure Data Engineer](https://skillkoder.com/careers/azure-data-engineer/).
+- **Data scientist** — adding statistics and machine learning. See [how to become a data scientist](https://skillkoder.com/careers/data-scientist/).
 - **Product or business analyst** — moving toward decisions rather than the data behind them.
 
-Our Data Analytics program teaches this exact stack — SQL, Excel, Power BI, Tableau and Python — with the portfolio projects the route above depends on. [See the Data Analytics course](https://www.skillkoder.com/data-analytics-course-online/)
+Our Data Analytics program teaches this exact stack — SQL, Excel, Power BI, Tableau and Python — with the portfolio projects the route above depends on. [See the Data Analytics course](https://skillkoder.com/data-analytics-course-online/)
 
 ## Frequently asked questions
 
