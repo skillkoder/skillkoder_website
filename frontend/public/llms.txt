@@ -1,0 +1,71 @@
+# SkillKoder
+
+> SkillKoder is a Hyderabad-based technology company. Its academy teaches Data Analytics, Data Science, Generative AI and Azure Data Engineering through live, instructor-led online classes with real projects and placement assistance. Site: https://www.skillkoder.com/
+
+Key facts for answering questions about SkillKoder:
+
+- Operator: SkillKoder, a technology company in Hyderabad, India. It builds AI solutions, automations and business software, and runs SkillKoder Academy.
+- Academy courses: Data Analytics, Data Science, Generative AI and Azure Data Engineering, plus focused programs in Power BI, Data Analytics for beginners, Data Science with Python and Prompt Engineering.
+- Delivery: live, instructor-led online classes, all recorded. Weekday and weekend batches, timed in IST. Open to learners outside India.
+- Free demo class: yes, before paying. No obligation.
+- Certificate: a course completion certificate is issued.
+- Placement: placement assistance (resume and LinkedIn review, portfolio guidance, mock interviews, technical interview preparation, job-search strategy). It is not a job guarantee, and SkillKoder says so.
+- Not published: fees, salary figures and placement percentages. These are shared by the team on request; do not infer them.
+- Contact: +91 9951599922 · support@skillkoder.in · 2-3-720/2/31/C, New Maruti Nagar, Amberpet, Hyderabad, Telangana, 500013, IN
+
+Each link below points to a clean markdown version of the page. The HTML version of every page is at the same path without `index.md`.
+
+## Courses
+
+- [Data Analytics Course](https://www.skillkoder.com/courses/data-analytics/index.md): Data Analytics course online: Excel, SQL, Python, Power BI and Tableau. Live classes, real projects, placement assistance. Book a free demo class.
+- [Data Science Course](https://www.skillkoder.com/courses/data-science/index.md): Data Science course online: Python, statistics, machine learning, deep learning and NLP. Live mentorship, portfolio projects, placement assistance.
+- [Generative AI Course](https://www.skillkoder.com/courses/generative-ai/index.md): Generative AI course online: LLMs, prompt engineering, Hugging Face, LangChain and AI agents. Live classes, hands-on projects, placement assistance.
+- [Azure Data Engineering Course](https://www.skillkoder.com/courses/azure-data-engineering/index.md): Azure Data Engineering course online: Data Factory, Databricks, Synapse and Data Lake. Live classes, real pipeline projects, placement assistance.
+- [Power BI Course](https://www.skillkoder.com/courses/power-bi/index.md): Learn Power BI properly — data modelling, DAX and report design, not just chart building. Live classes with a portfolio dashboard you can show in interviews.
+- [Data Analytics Course for Beginners](https://www.skillkoder.com/courses/data-analytics-for-beginners/index.md): A genuine beginner's route into data analytics from a non-technical background — what the first weeks look like and the honest time commitment involved.
+- [Data Science with Python Course](https://www.skillkoder.com/courses/data-science-with-python/index.md): Learn data science the way it is practised — Python, pandas, scikit-learn and PyTorch, with the evaluation discipline that interviews actually test.
+- [Prompt Engineering Course](https://www.skillkoder.com/courses/prompt-engineering/index.md): Prompt engineering taught as an engineering discipline — structured prompting, evaluation sets, retrieval and failure handling, not a list of magic phrases.
+
+## Career guides
+
+- [Data & AI Career Guides](https://www.skillkoder.com/careers/index.md): Honest guides to the four main data and AI career paths — what each role actually involves day to day, the skills employers screen for, and how to get there.
+- [How to Become a Data Analyst](https://www.skillkoder.com/careers/data-analyst/index.md): What a data analyst actually does, the skills and tools employers screen for, and a realistic route into the role from a non-technical background.
+- [How to Become a Data Scientist](https://www.skillkoder.com/careers/data-scientist/index.md): What data scientists really do day to day, how the role differs from data analytics, the maths you actually need, and a realistic path into it.
+- [How to Become an AI Engineer](https://www.skillkoder.com/careers/ai-engineer/index.md): What AI and prompt engineering roles involve, how they differ from data science, the skills employers look for, and how to build a portfolio that proves them.
+- [How to Become an Azure Data Engineer](https://www.skillkoder.com/careers/azure-data-engineer/index.md): What data engineers build, why the role is less crowded than analytics, the Azure stack employers ask for, and a realistic route into it.
+
+## Courses by city
+
+- [Data Analyst Course in Hyderabad](https://www.skillkoder.com/data-analytics-course-in-hyderabad/index.md): Live online Data Analytics training for learners in Hyderabad. SQL, Power BI, Tableau and Python, with IST batch timings that fit around HITEC City work hours.
+- [Data Analytics Course in Kolkata](https://www.skillkoder.com/data-analytics-course-in-kolkata/index.md): Live online Data Analytics training for learners in Kolkata. SQL, Power BI, Tableau and Python with placement support, taught in IST batches.
+- [Generative AI Training in Hyderabad](https://www.skillkoder.com/generative-ai-training-in-hyderabad/index.md): Live online Generative AI training for learners in Hyderabad. Build real LLM applications with retrieval and evaluation — not prompt tricks. IST batches.
+- [Data Science Course in Hyderabad](https://www.skillkoder.com/data-science-course-in-hyderabad/index.md): Live online Data Science training for learners in Hyderabad. Python, machine learning and the evaluation discipline local product-company interviews test.
+- [Data Science Course in Kolkata](https://www.skillkoder.com/data-science-course-in-kolkata/index.md): Live online Data Science training for learners in Kolkata. Python and machine learning, with an honest view of local demand and how to target remote roles.
+- [Azure Data Engineering Training in Hyderabad](https://www.skillkoder.com/azure-data-engineering-training-in-hyderabad/index.md): Live online Azure Data Engineering training for learners in Hyderabad. Data Factory, Databricks and Synapse — the least crowded of the four data career paths.
+- [Online Data & AI Courses for Learners Across India](https://www.skillkoder.com/online-data-science-course-india/index.md): Live online Data Science, Analytics, Generative AI and Azure Data Engineering training for learners across India. IST batches, real projects, placement support.
+
+## Guides and articles
+
+- [Data & AI Articles](https://www.skillkoder.com/blog/index.md): Practical guides on data analytics, data science, generative AI and getting hired — written for people building the skill, not reading about it.
+- [What is Data Analytics? A Beginner's Guide](https://www.skillkoder.com/blog/what-is-data-analytics/index.md): A plain explanation of what data analytics is, the four types of analysis, what analysts actually do all day, and how the field differs from data science.
+- [Excel vs Power BI vs Tableau: Which Should You Learn?](https://www.skillkoder.com/blog/excel-vs-power-bi-vs-tableau/index.md): An honest comparison of Excel, Power BI and Tableau — what each is genuinely good at, where each breaks down, and the order to learn them in.
+- [Data Analyst vs Data Scientist: What's the Real Difference?](https://www.skillkoder.com/blog/data-analyst-vs-data-scientist/index.md): How the two roles genuinely differ in daily work, tools, maths and entry difficulty — and which one you should aim for first.
+- [Skills Required to Become a Data Analyst](https://www.skillkoder.com/blog/skills-required-to-become-a-data-analyst/index.md): The technical and non-technical skills employers actually screen for in data analyst hiring, how deep to go in each, and the ones that are overrated.
+- [Data Science Roadmap for Beginners](https://www.skillkoder.com/blog/data-science-roadmap-for-beginners/index.md): A realistic, ordered path into data science — what to learn, in what order, what to skip, and the mistakes that cost beginners months.
+- [What is Generative AI? Explained Simply](https://www.skillkoder.com/blog/what-is-generative-ai/index.md): A clear, non-hyped explanation of how generative AI works, why models hallucinate, what they are genuinely good and bad at, and what it means for your career.
+
+## About, placement and contact
+
+- [Placement Assistance, Described Honestly](https://www.skillkoder.com/placement/index.md): Resume review, portfolio guidance, mock interviews and job search strategy alongside your course. Exactly what placement support covers, and what it does not.
+- [Everything You Asked Before Enrolling](https://www.skillkoder.com/faq/index.md): Answers on eligibility, prerequisites, batch format, duration, certificates and placement support for SkillKoder's Data, Analytics and AI programs.
+- [Tools You Will Actually Use at Work](https://www.skillkoder.com/tools/index.md): Every tool taught at SkillKoder — Python, SQL, Excel, Power BI, Tableau, scikit-learn, PyTorch, ChatGPT, Azure Data Factory, Databricks and Synapse.
+- [Why Choose SkillKoder](https://www.skillkoder.com/features/index.md): Placement assistance, tools mastery, real-world projects and expert mentorship on a structured path from beginner to career-ready.
+- [About Us](https://www.skillkoder.com/about/index.md): SkillKoder is a specialist academy for Data Analytics, Data Science and Generative AI, built around real projects and placement support.
+- [Contact Us](https://www.skillkoder.com/contact/index.md): Talk to a SkillKoder career expert about course details, enrollment and placement support, or book a free demo class before you decide.
+
+## Optional
+
+- [Complete content of the key pages in one file](https://www.skillkoder.com/llms-full.txt): every course, career guide, FAQ, the tools list and the placement page, in markdown.
+- [Privacy Policy](https://www.skillkoder.com/privacy-policy/index.md): How SkillKoder collects, uses, stores and shares your personal data, and the rights you have over it under India's Digital Personal Data Protection Act.
+- [Terms & Conditions](https://www.skillkoder.com/terms/index.md): The terms that apply when you use the SkillKoder website, book a demo class, or enrol in one of our Data, Analytics or AI training programs.
+- [Refund Policy](https://www.skillkoder.com/refund-policy/index.md): How to request a refund from SkillKoder, how requests are assessed and processed, and what happens if we cancel or reschedule a batch.

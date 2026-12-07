@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <title>Generative AI conversation and glowing model illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="85" y1="48" x2="1100" y2="855" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F0FF"/>
+      <stop offset=".52" stop-color="#FDF7F2"/>
+      <stop offset="1" stop-color="#E8F6FF"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientTransform="matrix(204 190 -170 183 605 395)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".42" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#F7F4FF"/>
+    </linearGradient>
+    <filter id="shadow" x="80" y="80" width="1040" height="760" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".14"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" rx="54" fill="url(#bg)"/>
+  <circle cx="605" cy="422" r="278" fill="#A78BFA" opacity=".14"/>
+  <circle cx="605" cy="422" r="218" fill="url(#orb)" opacity=".93"/>
+  <circle cx="605" cy="422" r="159" stroke="#fff" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M605 242v360M425 422h360M477 294l256 256m0-256L477 550" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M575 430c13-34 31-52 55-52 34 0 55 28 55 63 0 53-80 104-80 104s-79-51-79-104c0-35 21-63 54-63 24 0 42 18 55 52Z" fill="#fff" fill-opacity=".88"/>
+  <path d="m596 421 14-24 13 24 25 14-25 13-13 25-14-25-24-13 24-14Z" fill="#8B5CF6"/>
+  <g fill="#fff">
+    <circle cx="457" cy="364" r="7"/><circle cx="732" cy="508" r="6"/>
+    <circle cx="675" cy="287" r="5"/><circle cx="520" cy="556" r="5"/>
+    <circle cx="780" cy="388" r="8"/><circle cx="443" cy="476" r="4"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="95" y="178" width="292" height="188" rx="26" fill="url(#card)" stroke="#E6DDFB" stroke-width="2"/>
+    <circle cx="132" cy="218" r="13" fill="#C2410C"/>
+    <rect x="158" y="210" width="112" height="15" rx="7.5" fill="#334155"/>
+    <rect x="131" y="254" width="213" height="11" rx="5.5" fill="#CBD5E1"/>
+    <rect x="131" y="278" width="176" height="11" rx="5.5" fill="#CBD5E1"/>
+    <rect x="131" y="312" width="88" height="24" rx="12" fill="#FFE8DC"/>
+    <rect x="235" y="312" width="94" height="24" rx="12" fill="#EDE9FE"/>
+    <rect x="805" y="550" width="292" height="190" rx="26" fill="url(#card)" stroke="#D9EAFE" stroke-width="2"/>
+    <circle cx="842" cy="590" r="13" fill="#7C3AED"/>
+    <rect x="868" y="582" width="125" height="15" rx="7.5" fill="#334155"/>
+    <rect x="842" y="626" width="213" height="11" rx="5.5" fill="#CBD5E1"/>
+    <rect x="842" y="650" width="183" height="11" rx="5.5" fill="#CBD5E1"/>
+    <rect x="842" y="684" width="154" height="28" rx="14" fill="#EDE9FE"/>
+  </g>
+  <path d="M382 330c70-5 91 5 133 36M818 564c-62-34-91-49-133-67" stroke="#8B5CF6" stroke-width="4" stroke-dasharray="8 12" stroke-linecap="round"/>
+  <circle cx="380" cy="330" r="8" fill="#C2410C"/>
+  <circle cx="818" cy="564" r="8" fill="#0EA5E9"/>
+</svg>

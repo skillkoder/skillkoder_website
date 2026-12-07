@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <title>Data science model and neural network illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="96" y1="70" x2="1090" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101B3C"/>
+      <stop offset=".58" stop-color="#263B73"/>
+      <stop offset="1" stop-color="#7656A8"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="170" y1="180" x2="1000" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A5F3FC"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <filter id="glow" x="160" y="140" width="880" height="650" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" rx="54" fill="url(#bg)"/>
+  <circle cx="950" cy="168" r="180" fill="#A78BFA" opacity=".12"/>
+  <circle cx="180" cy="735" r="220" fill="#22D3EE" opacity=".10"/>
+  <path d="M60 180h1080M60 270h1080M60 360h1080M60 450h1080M60 540h1080M60 630h1080M60 720h1080" stroke="#fff" stroke-opacity=".055"/>
+  <path d="M160 70v760M280 70v760M400 70v760M520 70v760M640 70v760M760 70v760M880 70v760M1000 70v760" stroke="#fff" stroke-opacity=".045"/>
+  <rect x="104" y="110" width="992" height="680" rx="38" fill="url(#panel)" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="142" y="150" width="280" height="218" rx="24" fill="#101A37" fill-opacity=".72" stroke="#A5F3FC" stroke-opacity=".22"/>
+  <rect x="174" y="182" width="136" height="15" rx="7.5" fill="#C4B5FD" opacity=".85"/>
+  <path d="M175 230h214M175 252h165M175 274h194M175 296h130M175 318h182" stroke="#9BB0D8" stroke-opacity=".52" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="190" cy="342" r="8" fill="#22D3EE"/>
+  <circle cx="216" cy="342" r="8" fill="#A78BFA"/>
+  <circle cx="242" cy="342" r="8" fill="#FB923C"/>
+  <rect x="720" y="150" width="330" height="218" rx="24" fill="#101A37" fill-opacity=".72" stroke="#C4B5FD" stroke-opacity=".28"/>
+  <path d="M758 320h255M758 276h255M758 232h255M758 188h255" stroke="#fff" stroke-opacity=".1" stroke-width="2"/>
+  <path d="M770 306c37-68 62-14 99-74s61 20 94-34 46-8 71-52" stroke="#67E8F9" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="770" cy="306" r="8" fill="#67E8F9"/>
+  <circle cx="869" cy="232" r="8" fill="#67E8F9"/>
+  <circle cx="963" cy="198" r="8" fill="#67E8F9"/>
+  <g opacity=".36" filter="url(#glow)" stroke="#A5F3FC" stroke-width="12">
+    <path d="m300 540 170-90 180 120 178-118 190 96"/>
+    <path d="m300 540 170 142 180-112 178 120 190-142"/>
+  </g>
+  <g stroke="#A5F3FC" stroke-opacity=".7" stroke-width="3">
+    <path d="m300 540 170-90 180 120 178-118 190 96"/>
+    <path d="m300 540 170 142 180-112 178 120 190-142"/>
+    <path d="m300 540 170 55 180-25 178-28 190 96"/>
+  </g>
+  <g fill="url(#node)" stroke="#fff" stroke-opacity=".7" stroke-width="3">
+    <circle cx="300" cy="540" r="25"/>
+    <circle cx="470" cy="450" r="24"/>
+    <circle cx="470" cy="595" r="24"/>
+    <circle cx="650" cy="570" r="31"/>
+    <circle cx="828" cy="452" r="24"/>
+    <circle cx="828" cy="690" r="24"/>
+    <circle cx="1018" cy="548" r="28"/>
+  </g>
+  <rect x="456" y="735" width="288" height="18" rx="9" fill="#fff" fill-opacity=".18"/>
+  <rect x="456" y="735" width="190" height="18" rx="9" fill="#67E8F9"/>
+</svg>

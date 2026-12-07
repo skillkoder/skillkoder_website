@@ -1,0 +1,2794 @@
+{
+  "_README": [
+    "Single source of truth for every course landing page.",
+    "",
+    "Read by: src/pages/CoursePage.jsx (rendering), src/seo/allRoutes.js (titles,",
+    "meta, schema), scripts/prerender.mjs (static HTML, sitemap, llms.txt,",
+    "llms-full.txt and the .md twins of each page).",
+    "",
+    "To add a course: append an object here and a tools.json courseLabels entry if",
+    "it is a flagship. The route, sitemap entry, schema, llms.txt line and static",
+    "page all follow automatically.",
+    "",
+    "seo.primary is the ONE keyword this URL owns. No two courses may share a",
+    "primary keyword — that is keyword cannibalisation. scripts/prerender.mjs",
+    "fails the build if two routes claim the same primary keyword.",
+    "",
+    "Content rule: no salary figures, placement percentages, partner names or",
+    "fees unless a real, sourced number is added. Program lengths come from the",
+    "listing on /courses; confirm them before changing."
+  ],
+  "shared": {
+    "updated": "2026-12-06",
+    "trust": [
+      "Live instructor-led classes",
+      "Every session recorded",
+      "Free demo class before you pay",
+      "Course completion certificate",
+      "Placement assistance (not a job guarantee)"
+    ],
+    "process": [
+      {
+        "title": "Book a free demo class",
+        "body": "Sit in on a live session, see how the teaching works and ask about the curriculum. It costs nothing and commits you to nothing."
+      },
+      {
+        "title": "Talk to a career expert",
+        "body": "Tell us your background and the role you are aiming for. We will tell you honestly whether this program fits, or whether a different one fits better."
+      },
+      {
+        "title": "Join a weekday or weekend batch",
+        "body": "Classes are live and instructor-led, with batches timed in IST. Weekday and weekend options exist for students and for people who work full time."
+      },
+      {
+        "title": "Learn by building",
+        "body": "Every module ends in something you built. Sessions are recorded, so a missed class is a catch-up, not a gap. Your mentor stays reachable between sessions."
+      },
+      {
+        "title": "Prepare for the job search",
+        "body": "Resume and LinkedIn review, portfolio guidance, mock interviews and technical-round preparation run alongside the course, starting once you have your first substantial project."
+      }
+    ],
+    "compare": {
+      "headers": [
+        "",
+        "Data Analytics",
+        "Data Science",
+        "Generative AI",
+        "Azure Data Engineering"
+      ],
+      "paths": [
+        null,
+        "/courses/data-analytics-course-online",
+        "/courses/data-science-course-online",
+        "/courses/generative-ai",
+        "/courses/azure-data-engineering-course-online"
+      ],
+      "rows": [
+        [
+          "The question it answers",
+          "What happened, and why?",
+          "What will happen, and what should we do?",
+          "How do we build products on top of language models?",
+          "How does data get to where analysts can use it?"
+        ],
+        [
+          "Where you start",
+          "No coding needed. Begins with Excel and SQL.",
+          "Basic Python comfort assumed.",
+          "Basic Python comfort assumed; statistics and ML foundations taught first.",
+          "Basic Python comfort; Azure fundamentals taught first."
+        ],
+        [
+          "Main tools",
+          "Excel, SQL, Power BI, Tableau, Python",
+          "Python, scikit-learn, TensorFlow, PyTorch",
+          "Python, Hugging Face, LangChain, OpenAI API clients",
+          "Azure Data Factory, Databricks, Synapse, Data Lake"
+        ],
+        [
+          "Typical first roles",
+          "Data Analyst, BI Analyst, Reporting Analyst",
+          "Data Scientist, ML Engineer, Applied Data Analyst",
+          "AI Developer, Prompt Engineering Specialist, AI Application Engineer",
+          "Azure Data Engineer, Cloud Data Engineer, Analytics Engineer"
+        ],
+        [
+          "Choose it if",
+          "You want to analyse data and report on it.",
+          "You want to build predictive models.",
+          "You want to build AI applications.",
+          "You prefer infrastructure and pipelines to analysis."
+        ]
+      ]
+    }
+  },
+  "pages": [
+    {
+      "path": "/courses/data-analytics-course-online",
+      "kind": "flagship",
+      "label": "Data Analytics",
+      "title": "Data Analytics Course Online with Placement | SkillKoder",
+      "description": "Data Analytics Course Online: learn Excel, SQL, Python, Power BI and Tableau through live classes, real projects and placement assistance. Book a free demo class.",
+      "ogImage": "/course2.webp",
+      "image": {
+        "src": "/course-hero-data-analytics.svg",
+        "width": 1200,
+        "height": 900,
+        "alt": "Illustrated analytics dashboard with trend lines and comparison charts"
+      },
+      "eyebrow": "DATA ANALYTICS PROGRAM",
+      "h1": "Data Analytics Course Online with Placement Support",
+      "kicker": "Turn data into decisions",
+      "intro": "Our Data Analytics Course Online teaches you to analyse, visualise and explain data using Excel, SQL, Python, Power BI and Tableau, with live classes built around projects you can show an employer.",
+      "seo": {
+        "primary": "data analytics course online",
+        "secondary": [
+          "data analyst course with placement",
+          "data analytics course with placement assistance",
+          "data analytics training online india",
+          "power bi sql python course"
+        ],
+        "questions": [
+          "is coding required for data analytics",
+          "is data analytics a good career in 2026",
+          "what do you learn in a data analytics course"
+        ],
+        "intent": "Commercial: compare and enrol. Owns the head term; /courses/data-analytics-for-beginners owns beginner phrasing; /courses/power-bi-course-with-placement owns Power BI tool queries; city pages own city queries."
+      },
+      "quickAnswer": "SkillKoder's Data Analytics Course Online is a live, instructor-led program that teaches Excel, SQL, Python, Power BI and Tableau from the ground up. It is built around portfolio projects and followed by placement assistance, and it suits beginners and career switchers aiming for Data Analyst, BI Analyst or Reporting Analyst roles. No coding experience is needed, and you can attend a free demo class before enrolling.",
+      "glance": [
+        [
+          "Format",
+          "Live online, instructor-led. Every session recorded."
+        ],
+        [
+          "Level",
+          "Beginner to professional"
+        ],
+        [
+          "Starting point",
+          "No coding needed. Begins with Excel and SQL."
+        ],
+        [
+          "Listed program length",
+          "12 weeks. Pace varies by batch, so confirm the current schedule."
+        ],
+        [
+          "Tools",
+          "Excel, SQL, Python (pandas, NumPy), Power BI, Tableau"
+        ],
+        [
+          "Roles you can target",
+          "Data Analyst, Business Intelligence Analyst, Reporting Analyst"
+        ],
+        [
+          "Certificate",
+          "Course completion certificate"
+        ],
+        [
+          "Career support",
+          "Resume and LinkedIn review, portfolio guidance, mock interviews. Assistance, not a guaranteed job."
+        ],
+        [
+          "Try it first",
+          "Free demo class"
+        ]
+      ],
+      "pain": {
+        "heading": "Why most people stall on the way to a data analyst job",
+        "items": [
+          {
+            "title": "Tools learned one at a time, never together",
+            "body": "Excel from one course, SQL from another, Power BI from a video. A well-structured Data Analytics Course Online connects those tools and shows how raw data becomes a decision somebody acts on. Interviews test the whole chain."
+          },
+          {
+            "title": "Nothing finished to show",
+            "body": "Hours of tutorials and no completed project. A hiring manager has nothing to open, and you have nothing to talk through when they ask what you built."
+          },
+          {
+            "title": "Dashboards that look good and answer nothing",
+            "body": "Colourful visuals on a badly modelled dataset fall apart the moment someone asks a follow-up question. Modelling and SQL are what interviews actually probe."
+          },
+          {
+            "title": "No one to ask when it stops making sense",
+            "body": "Self-paced videos leave you alone at the exact moment a join or a DAX measure stops behaving. Most people quit at that point, not because it is too hard but because nobody unstuck them."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "What our Data Analytics Course Online does about it",
+        "items": [
+          {
+            "title": "Live, instructor-led classes",
+            "body": "In the Data Analytics Course Online, ask your question while the topic is being taught. Every session is recorded, so you can revisit anything or catch up on a missed class."
+          },
+          {
+            "title": "One connected toolchain",
+            "body": "The Data Analytics Course Online teaches Excel, SQL, Python, Power BI and Tableau as a single workflow, from raw data to a dashboard someone can act on."
+          },
+          {
+            "title": "Projects you can walk through",
+            "body": "Each module produces something you built. By the end you have a portfolio you can open in an interview and explain without notes."
+          },
+          {
+            "title": "Mentor access",
+            "body": "A named mentor stays reachable between sessions, and while you are interviewing, so you can bring back real questions from real rounds."
+          },
+          {
+            "title": "Career support alongside the course",
+            "body": "Resume and LinkedIn review, portfolio guidance, mock interviews and technical-round preparation start after your first substantial project, not in the last week."
+          },
+          {
+            "title": "Try before you commit",
+            "body": "Book a free demo class and judge the teaching yourself before paying anything."
+          }
+        ]
+      },
+      "audience": {
+        "fits": [
+          "Final-year students and recent graduates who want a clear route into analytics",
+          "Working professionals in operations, finance, marketing or commerce moving into an analyst role",
+          "Career switchers from non-technical backgrounds. No computer science degree is required",
+          "You use Excel and want a guided Data Analytics Course Online that builds your SQL and BI skills"
+        ],
+        "notFits": [
+          "You want to build predictive models or neural networks. The Data Science program is the better fit",
+          "You are looking for a guaranteed job offer. Nobody can honestly promise that, and we do not",
+          "You expect to learn without practising between classes. The skill is built in the practice"
+        ]
+      },
+      "curriculum": {
+        "heading": "Data Analytics course curriculum",
+        "intro": "The Data Analytics Course Online covers five modules, taking you from spreadsheets and SQL to Power BI, Python and applied statistics. Tableau is taught alongside as a second BI tool.",
+        "modules": [
+          {
+            "title": "Spreadsheet and SQL foundations",
+            "summary": "Where most analysts start, and where most interview screens begin.",
+            "topics": [
+              "Advanced Excel for analysis and reporting",
+              "Introduction to SQL",
+              "Working with multiple tables and joins"
+            ]
+          },
+          {
+            "title": "Power BI: from data model to published report",
+            "summary": "Build reports on a properly modelled dataset, not on a flat spreadsheet.",
+            "topics": [
+              "Power BI ecosystem and report design",
+              "Visual interaction, grouping and hierarchies",
+              "Data transformation with Power Query",
+              "Power BI Service and cloud features",
+              "Data Analysis Expressions (DAX) and data modelling",
+              "Power BI administration and security"
+            ]
+          },
+          {
+            "title": "Python for data analysis",
+            "summary": "Automate what Excel cannot and handle data too large or messy for a spreadsheet.",
+            "topics": [
+              "Introduction to Python",
+              "Core Python concepts",
+              "Essential libraries for AI and data science",
+              "Data handling and preprocessing"
+            ]
+          },
+          {
+            "title": "Statistics for decisions",
+            "summary": "Enough statistics to know when a number means something and when it is noise.",
+            "topics": [
+              "Probability for data analysis",
+              "Inferential statistics for decision making",
+              "Exploratory data analysis (EDA) for better insights",
+              "Statistical methods for data modelling"
+            ]
+          },
+          {
+            "title": "Machine learning for analysts",
+            "summary": "A working introduction, so you can read, question and apply simple models.",
+            "topics": [
+              "Introduction to machine learning in data analytics",
+              "Supervised learning for data analytics",
+              "Unsupervised learning for data exploration and insights",
+              "Model evaluation and optimisation in analytics",
+              "Feature engineering for improved data insights"
+            ]
+          }
+        ]
+      },
+      "tools": {
+        "slugs": [
+          "excel",
+          "sql",
+          "power-bi",
+          "tableau",
+          "python"
+        ],
+        "more": [
+          "Jupyter Notebooks",
+          "scikit-learn",
+          "Git and GitHub",
+          "VS Code"
+        ]
+      },
+      "projects": {
+        "heading": "What you build",
+        "items": [
+          {
+            "title": "A SQL analysis across multiple tables",
+            "body": "In the Data Analytics Course Online, pull, join and aggregate data to answer real business questions, with the queries documented so someone else can follow them."
+          },
+          {
+            "title": "An interactive Power BI dashboard",
+            "body": "A modelled dataset, DAX measures and a report you can walk a stakeholder through, published to the Power BI Service."
+          },
+          {
+            "title": "An exploratory analysis in Python",
+            "body": "Clean, explore and summarise a dataset in a notebook, with findings written for a reader who does not code."
+          }
+        ],
+        "note": "Exact project briefs are shared in the demo class and the counselling call."
+      },
+      "careers": {
+        "heading": "Career paths after the Data Analytics Course Online",
+        "roles": [
+          "Data Analyst",
+          "Business Intelligence Analyst",
+          "Reporting Analyst"
+        ],
+        "guide": "/careers/data-analyst",
+        "note": "The Data Analytics Course Online develops practical skills used in these roles, but pay varies with city, employer and the depth of your SQL and BI skills. We do not publish salary figures we cannot source. The career guide explains what the job involves and what employers screen for."
+      },
+      "related": {
+        "blog": [
+          "what-is-data-analytics",
+          "excel-vs-power-bi-vs-tableau",
+          "skills-required-to-become-a-data-analyst",
+          "data-analyst-vs-data-scientist"
+        ],
+        "careers": [
+          "/careers/data-analyst"
+        ],
+        "locations": [
+          "/data-analytics-course-in-hyderabad",
+          "/data-analytics-course-in-kolkata"
+        ],
+        "courses": [
+          "/courses/data-analytics-for-beginners",
+          "/courses/power-bi-course-with-placement",
+          "/courses/data-science-course-online"
+        ],
+        "other": [
+          "/placement",
+          "/tools",
+          "/faq"
+        ]
+      },
+      "faqs": [
+        {
+          "q": "What will I learn in the Data Analytics Course Online?",
+          "a": "The Data Analytics Course Online covers Excel, SQL, Power BI, Tableau and Python through guided practice and portfolio projects."
+        },
+        {
+          "q": "Is coding required to join the Data Analytics course?",
+          "a": "No prior coding experience is required. The course starts with Excel and SQL fundamentals before introducing Python, so beginners can follow along from the first session."
+        },
+        {
+          "q": "Does the Data Analytics Course Online include placement assistance?",
+          "a": "Yes. SkillKoder provides resume guidance, interview preparation and placement support alongside the technical curriculum."
+        },
+        {
+          "q": "Which tools will I learn in the Data Analytics course?",
+          "a": "You will work with Excel, SQL, Power BI, Tableau and Python (pandas, NumPy), which are the tools most commonly listed in Data Analyst job descriptions in India."
+        },
+        {
+          "q": "Is Data Analytics a good career in 2026?",
+          "a": "Data Analytics remains one of the most in-demand skill sets across industries, with strong hiring for analysts who can combine SQL, a BI tool and clear business communication."
+        },
+        {
+          "q": "How long is the Data Analytics course?",
+          "a": "The program is listed at 12 weeks. Pace differs between weekday and weekend batches, so confirm the schedule of the batch you are considering during a free demo class or a call with a career expert."
+        },
+        {
+          "q": "Are Data Analytics classes live or recorded?",
+          "a": "Classes are live and instructor-led, so you can ask questions during the session. Every session is also recorded, so you can revisit a topic or catch up on one you missed."
+        },
+        {
+          "q": "Do I need a degree to become a data analyst?",
+          "a": "No. Analytics teams regularly hire from commerce, economics, statistics and engineering, and from operations roles inside the same company. What employers look for is demonstrable ability, which is why this course is built around projects."
+        },
+        {
+          "q": "Can I do this course while working full time?",
+          "a": "Yes. Weekday and weekend batches run at different paces to suit students and working professionals. Plan on practice time between classes as well, since that is where the skill is built."
+        },
+        {
+          "q": "What is the fee for the Data Analytics course?",
+          "a": "Fees depend on the batch and the current terms, so we share them when you speak to the team. Ask for the full fee and exactly what it includes in writing before you enrol."
+        }
+      ],
+      "updated": "2026-12-06",
+      "cta": {
+        "title": "See the teaching before you decide",
+        "body": "Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way."
+      },
+      "keywords": "data analytics course online, data analyst course with placement, data analytics course with placement assistance, data analytics training online india, power bi sql python course",
+      "course": {
+        "name": "Data Analytics Course",
+        "tools": [
+          "Python (pandas, NumPy)",
+          "SQL (MySQL / PostgreSQL)",
+          "Power BI",
+          "Tableau",
+          "Excel"
+        ],
+        "roles": [
+          "Data Analyst",
+          "Business Intelligence Analyst",
+          "Reporting Analyst"
+        ],
+        "level": "Beginner",
+        "prerequisites": "None. No coding experience required."
+      }
+    },
+    {
+      "path": "/courses/data-science-course-online",
+      "kind": "flagship",
+      "label": "Data Science",
+      "title": "Data Science Course Online with Python | SkillKoder",
+      "description": "Data Science Course Online: learn Python, statistics, machine learning, deep learning and NLP through live mentorship, portfolio projects and placement assistance.",
+      "ogImage": "/data_science.webp",
+      "image": {
+        "src": "/course-hero-data-science.svg",
+        "width": 1200,
+        "height": 900,
+        "alt": "Illustrated machine learning network with model metrics and data visualizations"
+      },
+      "eyebrow": "DATA SCIENCE PROGRAM",
+      "h1": "Data Science Course Online with Python and Machine Learning",
+      "kicker": "Build intelligent systems",
+      "intro": "This Data Science Course Online teaches you to model, predict and automate in Python. Build machine learning and NLP systems with mentor guidance and real project work, going beyond dashboards.",
+      "seo": {
+        "primary": "data science course online",
+        "secondary": [
+          "data science course online india",
+          "data science course with python",
+          "machine learning course online",
+          "data scientist training program",
+          "data science course with placement assistance"
+        ],
+        "questions": [
+          "do i need maths for data science",
+          "difference between data analytics and data science",
+          "what is taught in a data science course"
+        ],
+        "intent": "Commercial: compare and enrol. Owns the head term. /courses/data-science-with-python owns Python-first phrasing; city pages own city queries."
+      },
+      "quickAnswer": "SkillKoder's Data Science Course Online is a live, instructor-led program covering Python, statistics, machine learning, deep learning and natural language processing. You build portfolio projects from data cleaning through modelling to a result you can defend in an interview, with placement assistance alongside. It assumes basic Python comfort and school-level maths, and you can attend a free demo class first.",
+      "glance": [
+        [
+          "Format",
+          "Live online, instructor-led. Every session recorded."
+        ],
+        [
+          "Level",
+          "Intermediate to advanced"
+        ],
+        [
+          "Starting point",
+          "Basic Python comfort and school-level maths. Statistics and linear algebra are taught in context."
+        ],
+        [
+          "Listed program length",
+          "16 weeks. Pace varies by batch, so confirm the current schedule."
+        ],
+        [
+          "Tools",
+          "Python (pandas, NumPy), scikit-learn, TensorFlow, PyTorch, SQL"
+        ],
+        [
+          "Roles you can target",
+          "Data Scientist, Machine Learning Engineer, Applied Data Analyst"
+        ],
+        [
+          "Certificate",
+          "Course completion certificate"
+        ],
+        [
+          "Career support",
+          "Resume and LinkedIn review, portfolio guidance, mock and technical interviews. Assistance, not a guaranteed job."
+        ],
+        [
+          "Try it first",
+          "Free demo class"
+        ]
+      ],
+      "pain": {
+        "heading": "Why data science learners get stuck",
+        "items": [
+          {
+            "title": "Models that work in the tutorial and nowhere else",
+            "body": "Copying notebooks teaches syntax, not judgement. A practical Data Science Course Online should help you handle data that misbehaves and reason through cases no tutorial covers."
+          },
+          {
+            "title": "Maths that arrives as a wall, not a tool",
+            "body": "Statistics taught separately from the models that use it feels pointless until it suddenly matters. Here it is taught inside the modelling work it supports."
+          },
+          {
+            "title": "Accuracy numbers that mean nothing",
+            "body": "A model reporting 97% accuracy on an imbalanced dataset is usually useless. Evaluation reasoning is tested in interviews far more than algorithm derivations."
+          },
+          {
+            "title": "A portfolio of the same three datasets",
+            "body": "Interviewers have seen the same beginner projects thousands of times. They signal very little about how you handle messy data."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "What this Data Science Course Online does about it",
+        "items": [
+          {
+            "title": "Statistics taught in context",
+            "body": "In the Data Science Course Online, probability, inference and EDA appear where the modelling needs them, so the maths has a reason to exist."
+          },
+          {
+            "title": "The full path to deep learning",
+            "body": "The Data Science Course Online takes you from pandas and scikit-learn through neural networks, CNNs, RNNs and NLP in one continuous program."
+          },
+          {
+            "title": "Evaluation discipline",
+            "body": "Metrics, baselines and honest reporting are treated as core skills, because that is what interviews examine."
+          },
+          {
+            "title": "Live mentorship",
+            "body": "Instructor-led classes, recorded sessions and a mentor you can reach while you build and while you interview."
+          },
+          {
+            "title": "Production-shaped tooling",
+            "body": "Git, Docker and MLflow alongside the modelling libraries, so your work looks like something a team could run."
+          },
+          {
+            "title": "Placement assistance",
+            "body": "Resume, portfolio and mock-interview support alongside the course. Assistance, not a guarantee."
+          }
+        ]
+      },
+      "audience": {
+        "fits": [
+          "Graduates in engineering, maths, statistics or science who want an applied route into machine learning",
+          "Data analysts who want to move from describing data to predicting from it",
+          "Working developers who want to add modelling to what they already build",
+          "Career switchers with basic Python who want a guided Data Science Course Online and are ready for substantial project work"
+        ],
+        "notFits": [
+          "You have never written any code. Start with the Data Analytics program, which begins with Excel and SQL, then return",
+          "You mainly want to report on data with dashboards. Data Analytics is the more direct route",
+          "You want to build applications on large language models. Generative AI is the better fit"
+        ]
+      },
+      "curriculum": {
+        "heading": "Data Science course curriculum",
+        "intro": "The Data Science Course Online covers five modules, taking you from AI foundations and Python through statistics and machine learning to neural networks and NLP.",
+        "modules": [
+          {
+            "title": "AI and data foundations",
+            "summary": "The landscape and the life cycle of an applied AI project.",
+            "topics": [
+              "Understanding AI",
+              "Application life cycle",
+              "Data fundamentals",
+              "Computing for AI",
+              "AI applications"
+            ]
+          },
+          {
+            "title": "Python for data science",
+            "summary": "The language nearly all applied data science is written in.",
+            "topics": [
+              "Introduction to Python",
+              "Core Python concepts",
+              "Object-oriented programming (OOP) in Python",
+              "Essential libraries for AI and data science",
+              "Data handling and preprocessing"
+            ]
+          },
+          {
+            "title": "Statistics for data science",
+            "summary": "The reasoning behind every model, taught alongside the work that uses it.",
+            "topics": [
+              "Introduction to statistics for AI and data science",
+              "Descriptive statistics",
+              "Probability basics",
+              "Inferential statistics",
+              "Exploratory data analysis (EDA)",
+              "Statistical foundations for machine learning, with a project"
+            ]
+          },
+          {
+            "title": "Machine learning",
+            "summary": "The modelling workflow, from features to honest evaluation.",
+            "topics": [
+              "Introduction to machine learning",
+              "Supervised learning",
+              "Unsupervised learning",
+              "Model evaluation and optimisation",
+              "Feature engineering, with a project"
+            ]
+          },
+          {
+            "title": "Deep learning and NLP",
+            "summary": "Neural networks and how machines work with language and images.",
+            "topics": [
+              "Neural networks basics",
+              "Artificial neural networks (ANNs)",
+              "Convolutional neural networks (CNNs)",
+              "Natural language processing (NLP)",
+              "Recurrent neural networks (RNNs)"
+            ]
+          }
+        ]
+      },
+      "tools": {
+        "slugs": [
+          "python",
+          "scikit-learn",
+          "tensorflow",
+          "pytorch",
+          "sql"
+        ],
+        "more": [
+          "Jupyter Notebooks",
+          "Docker",
+          "MLflow",
+          "Git and GitHub",
+          "VS Code"
+        ]
+      },
+      "projects": {
+        "heading": "What you build",
+        "items": [
+          {
+            "title": "An end-to-end modelling project",
+            "body": "In the Data Science Course Online, follow the workflow from cleaning and feature engineering through training and evaluation to a result you can explain and defend."
+          },
+          {
+            "title": "A statistical foundations project",
+            "body": "Apply probability and inference to a real dataset and report what the data can and cannot support."
+          },
+          {
+            "title": "A neural network or NLP build",
+            "body": "Train and evaluate a deep learning model, with the reasoning for each design choice written down."
+          }
+        ],
+        "note": "Exact project briefs are shared in the demo class and the counselling call."
+      },
+      "careers": {
+        "heading": "Career paths after the Data Science Course Online",
+        "roles": [
+          "Data Scientist",
+          "Machine Learning Engineer",
+          "Applied Data Analyst"
+        ],
+        "guide": "/careers/data-scientist",
+        "note": "The Data Science Course Online develops applied skills for these roles, but pay varies widely by company, city and how much of your work reaches production. We do not publish salary figures we cannot source. The career guide covers what the job is really like and what gets people hired."
+      },
+      "related": {
+        "blog": [
+          "data-science-roadmap-for-beginners",
+          "data-analyst-vs-data-scientist"
+        ],
+        "careers": [
+          "/careers/data-scientist"
+        ],
+        "locations": [
+          "/data-science-course-in-hyderabad",
+          "/data-science-course-in-kolkata",
+          "/online-data-science-course-india"
+        ],
+        "courses": [
+          "/courses/data-science-with-python",
+          "/courses/data-analytics-course-online",
+          "/courses/generative-ai"
+        ],
+        "other": [
+          "/placement",
+          "/tools",
+          "/faq"
+        ]
+      },
+      "faqs": [
+        {
+          "q": "What will I learn in the Data Science Course Online?",
+          "a": "The Data Science Course Online covers Python, statistics, machine learning, deep learning and NLP through applied projects."
+        },
+        {
+          "q": "What is the difference between Data Analytics and Data Science?",
+          "a": "Data Analytics focuses on describing and explaining what happened using SQL and BI tools. Data Science extends that into prediction and automation using statistics and machine learning."
+        },
+        {
+          "q": "Do I need a maths background for the Data Science course?",
+          "a": "Comfort with school-level maths is enough to start. The required statistics and linear algebra are taught within the course, in the context of the models that use them."
+        },
+        {
+          "q": "Does the Data Science Course Online include real projects?",
+          "a": "Yes. Every learner builds portfolio projects end to end, from data cleaning through modelling to a presentable result you can defend in an interview."
+        },
+        {
+          "q": "How long is the Data Science course?",
+          "a": "The program is listed at 16 weeks. Pace differs between weekday and weekend batches, so confirm the schedule of the batch you are considering during a free demo class."
+        },
+        {
+          "q": "Do I need to know Python before joining?",
+          "a": "Basic Python comfort is assumed: variables, loops, functions and reading an error message. If you are starting from zero, the Data Analytics program or a short pre-course module will get you there."
+        },
+        {
+          "q": "Will I learn deep learning and NLP?",
+          "a": "Yes. After statistics and classical machine learning, the program covers neural networks, convolutional networks, recurrent networks and natural language processing, using TensorFlow and PyTorch."
+        },
+        {
+          "q": "Are Data Science classes live?",
+          "a": "Yes. Classes are live and instructor-led, with every session recorded so you can revisit anything. A mentor stays reachable between sessions."
+        },
+        {
+          "q": "Does the Data Science course include placement assistance?",
+          "a": "Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technical interview preparation. It is career support, not a guaranteed job offer."
+        }
+      ],
+      "updated": "2026-12-06",
+      "cta": {
+        "title": "See the teaching before you decide",
+        "body": "Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way."
+      },
+      "keywords": "data science course online, data science course online india, data science course with python, machine learning course online, data scientist training program, data science course with placement assistance",
+      "course": {
+        "name": "Data Science Course",
+        "tools": [
+          "Python (pandas, NumPy)",
+          "scikit-learn",
+          "TensorFlow",
+          "PyTorch",
+          "SQL"
+        ],
+        "roles": [
+          "Data Scientist",
+          "Machine Learning Engineer",
+          "Applied Data Analyst"
+        ],
+        "level": "Intermediate",
+        "prerequisites": "Basic Python comfort and school-level maths."
+      }
+    },
+    {
+      "path": "/courses/generative-ai",
+      "kind": "flagship",
+      "label": "Generative AI",
+      "title": "Generative AI & ChatGPT Course Online | SkillKoder",
+      "description": "Generative AI course online: LLMs, prompt engineering, Hugging Face, LangChain and AI agents. Live classes, hands-on projects, placement assistance.",
+      "ogImage": "/genai.webp",
+      "image": {
+        "src": "/course-hero-generative-ai.svg",
+        "width": 1200,
+        "height": 900,
+        "alt": "Illustrated generative AI model connecting conversational prompts to generated responses"
+      },
+      "eyebrow": "GENERATIVE AI PROGRAM",
+      "h1": "Generative AI Course Online: LLMs, Prompt Engineering and AI Agents",
+      "kicker": "Create with AI power",
+      "intro": "Learn to build with generative AI rather than just use it. Cover large language models, prompt engineering, Hugging Face and AI agents, and turn the fastest-moving area in tech into a career advantage.",
+      "seo": {
+        "primary": "generative ai course online",
+        "secondary": [
+          "chatgpt course india",
+          "ai tools course for beginners",
+          "generative ai training with placement support",
+          "llm and ai agents course"
+        ],
+        "questions": [
+          "what will i learn in a generative ai course",
+          "are there jobs in generative ai in india",
+          "can i learn generative ai without coding"
+        ],
+        "intent": "Commercial: compare and enrol. Owns the head term. /courses/prompt-engineering owns prompt-engineering queries; the Hyderabad page owns the city query."
+      },
+      "quickAnswer": "SkillKoder's Generative AI course is a live, instructor-led online program that teaches you to build with large language models. It covers statistics and machine learning foundations, deep learning, prompt engineering, transformer architecture, Hugging Face, LangChain and building AI agents, with hands-on projects and placement assistance. It assumes basic Python comfort, and you can attend a free demo class first.",
+      "glance": [
+        [
+          "Format",
+          "Live online, instructor-led. Every session recorded."
+        ],
+        [
+          "Level",
+          "Beginner to advanced"
+        ],
+        [
+          "Starting point",
+          "Basic Python comfort. Statistics, ML and deep-learning foundations are taught first."
+        ],
+        [
+          "Listed program length",
+          "8 weeks. Pace varies by batch, so confirm the current schedule."
+        ],
+        [
+          "Tools",
+          "Python, Hugging Face Transformers, PyTorch, TensorFlow, LangChain, OpenAI API clients, ChatGPT"
+        ],
+        [
+          "Roles you can target",
+          "AI Developer, Prompt Engineering Specialist, AI Application Engineer"
+        ],
+        [
+          "Certificate",
+          "Course completion certificate"
+        ],
+        [
+          "Career support",
+          "Resume and LinkedIn review, portfolio guidance, mock interviews. Assistance, not a guaranteed job."
+        ],
+        [
+          "Try it first",
+          "Free demo class"
+        ]
+      ],
+      "pain": {
+        "heading": "Why using ChatGPT is not the same as a career in AI",
+        "items": [
+          {
+            "title": "Everyone can prompt, few can build",
+            "body": "Typing into a chatbot is now a baseline skill. Employers are looking for people who can wire a model into a product and make it behave reliably."
+          },
+          {
+            "title": "Tutorials that go stale in a month",
+            "body": "Tool-of-the-week courses date quickly. Understanding transformers, evaluation and retrieval lasts longer than any single interface."
+          },
+          {
+            "title": "Demos that fall apart on real input",
+            "body": "A prompt that works on three examples can fail on a thousand. Reliability, evaluation and failure handling are the unglamorous skills that decide whether an AI feature ships."
+          },
+          {
+            "title": "No clear route from curiosity to a role",
+            "body": "AI job titles are inconsistent. A structured path from foundations to a working application gives you something concrete to show."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "What this program does about it",
+        "items": [
+          {
+            "title": "Foundations before frameworks",
+            "body": "Statistics, machine learning and deep learning come first, so LLMs and agents make sense rather than feeling like magic."
+          },
+          {
+            "title": "Prompt engineering as a discipline",
+            "body": "Structured prompting, evaluation and failure handling, not a list of phrases that stop working next month."
+          },
+          {
+            "title": "Build real applications",
+            "body": "Hugging Face, LangChain and OpenAI API clients, used to build working AI applications and agents."
+          },
+          {
+            "title": "Live, hands-on classes",
+            "body": "Instructor-led sessions you can interrupt, recorded for revision, with a mentor between sessions."
+          },
+          {
+            "title": "Weights and Biases, Docker, Git",
+            "body": "Experiment tracking and reproducible environments, so your projects look like engineering work."
+          },
+          {
+            "title": "Placement assistance",
+            "body": "Resume, portfolio and interview preparation alongside the course. Assistance, not a guarantee."
+          }
+        ]
+      },
+      "audience": {
+        "fits": [
+          "Developers and analysts who want to build applications on large language models",
+          "Graduates and career switchers with basic Python who want a path into AI roles",
+          "Professionals who use AI tools daily and want to understand and build what is underneath",
+          "Learners who want AI agents and LLM applications in their portfolio"
+        ],
+        "notFits": [
+          "You have never written code. Begin with the Data Analytics program, then come back",
+          "You only want a quick tour of AI tools without building anything",
+          "You want a pure statistics and modelling route. Data Science is the closer match"
+        ]
+      },
+      "curriculum": {
+        "heading": "Generative AI course curriculum",
+        "intro": "Four modules take you from statistics and machine learning through deep learning to large language models and AI agents.",
+        "modules": [
+          {
+            "title": "Statistics and machine learning foundations",
+            "summary": "The reasoning that every later module relies on.",
+            "topics": [
+              "Introduction to statistics for AI and data science",
+              "Descriptive statistics",
+              "Probability basics",
+              "Inferential statistics",
+              "Exploratory data analysis (EDA)",
+              "Statistical foundations for machine learning",
+              "Introduction to machine learning",
+              "Supervised learning",
+              "Unsupervised learning",
+              "Model evaluation and optimisation",
+              "Feature engineering"
+            ]
+          },
+          {
+            "title": "Deep learning and NLP",
+            "summary": "How neural networks learn, and how they work with language.",
+            "topics": [
+              "Neural networks basics",
+              "Artificial neural networks (ANNs)",
+              "Convolutional neural networks (CNNs)",
+              "Natural language processing (NLP)",
+              "Recurrent neural networks (RNNs)"
+            ]
+          },
+          {
+            "title": "Generative AI and large language models",
+            "summary": "How modern language models work, and how to direct them reliably.",
+            "topics": [
+              "Introduction to generative AI",
+              "Prompt engineering",
+              "Transformer architecture, LLMs and other generative models",
+              "Tools and frameworks"
+            ]
+          },
+          {
+            "title": "AI agents",
+            "summary": "Moving from a single prompt to systems that plan and use tools.",
+            "topics": [
+              "Introduction to AI agents",
+              "AI agent frameworks",
+              "Building AI agents"
+            ]
+          }
+        ]
+      },
+      "tools": {
+        "slugs": [
+          "python",
+          "hugging-face-transformers",
+          "pytorch",
+          "tensorflow",
+          "chatgpt"
+        ],
+        "more": [
+          "LangChain",
+          "OpenAI API clients",
+          "Weights and Biases",
+          "Jupyter Notebooks",
+          "Docker",
+          "Git and GitHub"
+        ]
+      },
+      "projects": {
+        "heading": "What you build",
+        "items": [
+          {
+            "title": "A prompt-engineered application",
+            "body": "Structured prompts with outputs you can parse, tested against inputs you did not design for."
+          },
+          {
+            "title": "A model built with Hugging Face",
+            "body": "Load, adapt and evaluate a pretrained transformer on a task you choose."
+          },
+          {
+            "title": "An AI agent",
+            "body": "An agent built with a framework such as LangChain that plans steps and calls tools to finish a task."
+          }
+        ],
+        "note": "Exact project briefs are shared in the demo class and the counselling call."
+      },
+      "careers": {
+        "heading": "Careers after the Generative AI course",
+        "roles": [
+          "AI Developer",
+          "Prompt Engineering Specialist",
+          "AI Application Engineer"
+        ],
+        "guide": "/careers/ai-engineer",
+        "note": "Demand is growing as companies move generative AI projects from experiment into production, but standalone prompt-engineer titles are still uncommon. Most roles want an engineer who is also fluent with these models. We do not publish salary figures we cannot source."
+      },
+      "related": {
+        "blog": [
+          "what-is-generative-ai"
+        ],
+        "careers": [
+          "/careers/ai-engineer"
+        ],
+        "locations": [
+          "/generative-ai-training-in-hyderabad"
+        ],
+        "courses": [
+          "/courses/prompt-engineering",
+          "/courses/data-science-course-online",
+          "/courses/data-science-with-python"
+        ],
+        "other": [
+          "/placement",
+          "/tools",
+          "/faq"
+        ]
+      },
+      "faqs": [
+        {
+          "q": "Who should join the Generative AI course?",
+          "a": "It suits both beginners curious about AI tools and working professionals who want to build applications on top of large language models."
+        },
+        {
+          "q": "Will I learn prompt engineering?",
+          "a": "Yes. Prompt engineering is covered as a practical discipline alongside model behaviour, evaluation and building real AI applications."
+        },
+        {
+          "q": "Are there career opportunities in Generative AI in India?",
+          "a": "Demand is growing quickly for AI developers and prompt engineering specialists as companies move generative AI projects from experiment into production."
+        },
+        {
+          "q": "Do I need to know coding for the Generative AI course?",
+          "a": "Basic Python comfort is assumed. The program builds statistics, machine learning and deep learning foundations first, then moves to large language models and agents."
+        },
+        {
+          "q": "Is this a ChatGPT course only?",
+          "a": "No. ChatGPT is one of the tools, but the program covers how transformers and large language models work, Hugging Face Transformers, LangChain, OpenAI API clients and building AI agents."
+        },
+        {
+          "q": "Will I build AI agents?",
+          "a": "Yes. The final module introduces AI agents and agent frameworks and has you build agents that plan and use tools."
+        },
+        {
+          "q": "How long is the Generative AI course?",
+          "a": "The program is listed at 8 weeks. Pace differs between weekday and weekend batches, so confirm the schedule of the batch you are considering during a free demo class."
+        },
+        {
+          "q": "Does the Generative AI course include placement assistance?",
+          "a": "Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technical interview preparation. It is career support, not a guaranteed job offer."
+        }
+      ],
+      "updated": "2026-12-06",
+      "cta": {
+        "title": "See the teaching before you decide",
+        "body": "Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way."
+      },
+      "keywords": "generative ai course online, chatgpt course india, ai tools course for beginners, generative ai training with placement support, llm and ai agents course",
+      "course": {
+        "name": "Generative AI Course",
+        "tools": [
+          "Python (pandas, NumPy)",
+          "Hugging Face Transformers",
+          "PyTorch",
+          "TensorFlow",
+          "ChatGPT"
+        ],
+        "roles": [
+          "AI Developer",
+          "Prompt Engineering Specialist",
+          "AI Application Engineer"
+        ],
+        "level": "Beginner",
+        "prerequisites": "Basic Python comfort."
+      }
+    },
+    {
+      "path": "/courses/azure-data-engineering-course-online",
+      "kind": "flagship",
+      "label": "Azure Data Engineering",
+      "title": "Azure Data Engineering Course Online | SkillKoder",
+      "description": "Azure Data Engineering Course Online: learn Data Factory, Databricks, Synapse and Data Lake through live classes, real pipeline projects and placement assistance.",
+      "ogImage": "/logo512.png",
+      "image": {
+        "src": "/course-hero-azure-data-engineering.svg",
+        "width": 1200,
+        "height": 900,
+        "alt": "Illustrated cloud data pipeline connecting ingestion, processing, storage and reporting"
+      },
+      "eyebrow": "AZURE DATA ENGINEERING PROGRAM",
+      "h1": "Azure Data Engineering Course Online: Data Factory, Databricks and Synapse",
+      "kicker": "Build cloud data pipelines",
+      "intro": "The Azure Data Engineering Course Online teaches the enterprise data stack companies hire for. Design and operate pipelines with Azure Data Factory, Databricks, Azure Synapse and Azure Data Lake.",
+      "seo": {
+        "primary": "azure data engineering course online",
+        "secondary": [
+          "azure data engineer training",
+          "azure data factory course",
+          "databricks course online",
+          "azure synapse analytics course"
+        ],
+        "questions": [
+          "what does an azure data engineer do",
+          "azure data engineering vs data analytics",
+          "do i need cloud experience for azure data engineering"
+        ],
+        "intent": "Commercial: compare and enrol. Owns the head term; the Hyderabad page owns the city query."
+      },
+      "quickAnswer": "SkillKoder's Azure Data Engineering Course Online is a live, instructor-led program that teaches you to build cloud data pipelines with Azure Data Factory, Databricks (Apache Spark), Azure Synapse Analytics and Azure Data Lake Storage. It also covers data warehousing, governance, Azure DevOps and Power BI, with real pipeline projects and placement assistance. No prior cloud experience is needed.",
+      "glance": [
+        [
+          "Format",
+          "Live online, instructor-led. Every session recorded."
+        ],
+        [
+          "Level",
+          "Intermediate to expert"
+        ],
+        [
+          "Starting point",
+          "Basic Python comfort. No prior cloud experience. Azure fundamentals are taught first."
+        ],
+        [
+          "Listed program length",
+          "14 weeks. Pace varies by batch, so confirm the current schedule."
+        ],
+        [
+          "Tools",
+          "Azure Data Factory, Databricks, Apache Spark, Azure Synapse, Azure Data Lake, Python, SQL, Power BI"
+        ],
+        [
+          "Roles you can target",
+          "Azure Data Engineer, Cloud Data Engineer, Analytics Engineer"
+        ],
+        [
+          "Certificate",
+          "Course completion certificate"
+        ],
+        [
+          "Career support",
+          "Resume and LinkedIn review, portfolio guidance, technical interview preparation. Assistance, not a guaranteed job."
+        ],
+        [
+          "Try it first",
+          "Free demo class"
+        ]
+      ],
+      "pain": {
+        "heading": "Why data engineering is hard to break into",
+        "items": [
+          {
+            "title": "The tools need a cloud account and a budget",
+            "body": "Data Factory, Databricks and Synapse are hard to practise on from a laptop alone. A well-structured Azure Data Engineering Course Online makes guided, hands-on access part of learning these tools."
+          },
+          {
+            "title": "Courses teach services, jobs need pipelines",
+            "body": "Knowing what each Azure service does is not the same as designing a pipeline that ingests, transforms, secures and serves data reliably."
+          },
+          {
+            "title": "Analytics is crowded, engineering is not",
+            "body": "Many people learn dashboards. Fewer combine programming with infrastructure skills, which is why engineering roles tend to be less crowded."
+          },
+          {
+            "title": "Cost and performance surprises",
+            "body": "Cloud pipelines that work can still be slow and expensive. Tuning and cost control are what separate a working pipeline from a production one."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "What the Azure Data Engineering Course Online does about it",
+        "items": [
+          {
+            "title": "The Azure stack employers name",
+            "body": "In the Azure Data Engineering Course Online, Data Factory, Databricks, Synapse and Data Lake are taught together, as they are used together."
+          },
+          {
+            "title": "Pipelines, not isolated services",
+            "body": "The Azure Data Engineering Course Online builds ingestion, transformation, storage and serving as one flow, in batch and streaming forms."
+          },
+          {
+            "title": "Engineering practice",
+            "body": "Data modelling, governance and security, Azure DevOps and Git, so your work is maintainable."
+          },
+          {
+            "title": "Performance and cost tuning",
+            "body": "A dedicated focus on making pipelines fast and affordable, which is where real teams spend their time."
+          },
+          {
+            "title": "Power BI for engineers",
+            "body": "Close the loop by serving the data you prepare to a reporting layer."
+          },
+          {
+            "title": "Live classes and placement assistance",
+            "body": "Instructor-led, recorded sessions with mentor access and career support. Assistance, not a guarantee."
+          }
+        ]
+      },
+      "audience": {
+        "fits": [
+          "Data analysts and BI developers who want to move upstream into engineering",
+          "Developers and database professionals moving to cloud data platforms",
+          "Graduates with basic Python and SQL who prefer infrastructure to analysis",
+          "Professionals targeting Azure-centred employers who want an Azure Data Engineering Course Online focused on enterprise data teams"
+        ],
+        "notFits": [
+          "You have never written code or SQL. Start with the Data Analytics program",
+          "You mainly want to build models and predictions. Data Science fits better",
+          "You want a general AI course rather than a cloud data platform one"
+        ]
+      },
+      "curriculum": {
+        "heading": "Azure Data Engineering course curriculum",
+        "intro": "The Azure Data Engineering Course Online covers twelve topics in four modules, from ingestion and Spark through warehousing to governance and delivery.",
+        "modules": [
+          {
+            "title": "Ingest and orchestrate",
+            "summary": "Move data reliably from source systems into the lake.",
+            "topics": [
+              "Azure Data Factory ETL pipelines",
+              "Azure Data Lake Storage",
+              "Python for data engineering"
+            ]
+          },
+          {
+            "title": "Transform at scale",
+            "summary": "Process large data with Spark, in batch and as it streams.",
+            "topics": [
+              "Databricks Spark development",
+              "Structured streaming and batch processing"
+            ]
+          },
+          {
+            "title": "Store, model and serve",
+            "summary": "Design the warehouse layer analysts depend on.",
+            "topics": [
+              "Azure Synapse Analytics",
+              "Data warehousing best practices",
+              "Data modelling for analytics",
+              "Power BI reporting for data engineers"
+            ]
+          },
+          {
+            "title": "Operate and govern",
+            "summary": "The practices that keep pipelines secure, affordable and maintainable.",
+            "topics": [
+              "Data governance and security",
+              "Azure DevOps for data projects",
+              "Performance tuning and cost optimisation"
+            ]
+          }
+        ]
+      },
+      "tools": {
+        "slugs": [
+          "azure-data-factory",
+          "databricks",
+          "azure-synapse",
+          "azure-data-lake",
+          "python",
+          "sql",
+          "power-bi"
+        ],
+        "more": [
+          "Apache Spark",
+          "Azure DevOps",
+          "Git and GitHub"
+        ]
+      },
+      "projects": {
+        "heading": "What you build",
+        "items": [
+          {
+            "title": "An ETL pipeline in Data Factory",
+            "body": "In the Azure Data Engineering Course Online, ingest from source systems, land data in the lake and schedule the flow with monitoring."
+          },
+          {
+            "title": "A Spark transformation in Databricks",
+            "body": "Clean and reshape large datasets, in both batch and streaming form."
+          },
+          {
+            "title": "A warehouse and reporting layer",
+            "body": "Model data in Synapse and serve it to a Power BI report."
+          }
+        ],
+        "note": "Exact project briefs are shared in the demo class and the counselling call."
+      },
+      "careers": {
+        "heading": "Career paths after the Azure Data Engineering Course Online",
+        "roles": [
+          "Azure Data Engineer",
+          "Cloud Data Engineer",
+          "Analytics Engineer"
+        ],
+        "guide": "/careers/azure-data-engineer",
+        "note": "The Azure Data Engineering Course Online develops skills for these roles, which are typically less crowded than analytics roles because they need both programming and infrastructure skills. We do not publish salary figures we cannot source. The career guide covers the role in detail."
+      },
+      "related": {
+        "blog": [],
+        "careers": [
+          "/careers/azure-data-engineer"
+        ],
+        "locations": [
+          "/azure-data-engineering-training-in-hyderabad"
+        ],
+        "courses": [
+          "/courses/data-analytics-course-online",
+          "/courses/power-bi-course-with-placement",
+          "/courses/data-science-course-online"
+        ],
+        "other": [
+          "/placement",
+          "/tools",
+          "/faq"
+        ]
+      },
+      "faqs": [
+        {
+          "q": "What will I learn in the Azure Data Engineering Course Online?",
+          "a": "The Azure Data Engineering Course Online covers Data Factory, Databricks, Synapse, Data Lake, pipeline design, governance and delivery through practical work."
+        },
+        {
+          "q": "What does an Azure Data Engineer do?",
+          "a": "An Azure Data Engineer designs and runs the pipelines that move, clean and store data so analysts and data scientists can use it reliably at scale."
+        },
+        {
+          "q": "Do I need prior cloud experience for this course?",
+          "a": "No. The course covers Azure fundamentals before moving into Data Factory, Databricks and Synapse, so you can start without previous cloud exposure."
+        },
+        {
+          "q": "Why choose Azure Data Engineering over Data Analytics?",
+          "a": "Data engineering roles are less crowded and typically command higher salaries, because they require both programming and infrastructure skills that fewer candidates have."
+        },
+        {
+          "q": "Which Azure services does the course cover?",
+          "a": "Azure Data Factory, Azure Databricks (Apache Spark), Azure Synapse Analytics and Azure Data Lake Storage, plus Azure DevOps and Power BI for delivery and reporting."
+        },
+        {
+          "q": "How long is the Azure Data Engineering course?",
+          "a": "The program is listed at 14 weeks. Pace differs between weekday and weekend batches, so confirm the schedule of the batch you are considering during a free demo class."
+        },
+        {
+          "q": "Do I need to know Python and SQL first?",
+          "a": "Basic Python comfort is assumed, and SQL is used throughout. The course teaches Python for data engineering. If you are starting from zero, the Data Analytics program is the gentler on-ramp."
+        },
+        {
+          "q": "Does the course cover streaming data?",
+          "a": "Yes. Structured streaming and batch processing are taught together in the Databricks Spark module."
+        },
+        {
+          "q": "Does the Azure Data Engineering Course Online include placement assistance?",
+          "a": "Yes: resume and LinkedIn review, portfolio guidance and preparation for technical rounds such as pipeline design. It is career support, not a guaranteed job offer."
+        }
+      ],
+      "faqsAlwaysOpen": true,
+      "updated": "2026-12-06",
+      "cta": {
+        "title": "See the teaching before you decide",
+        "body": "Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way."
+      },
+      "keywords": "azure data engineering course online, azure data engineer training, azure data factory course, databricks course online, azure synapse analytics course",
+      "course": {
+        "name": "Azure Data Engineering Course",
+        "tools": [
+          "Azure Data Factory",
+          "Databricks",
+          "Azure Synapse",
+          "Azure Data Lake",
+          "Python",
+          "Power BI"
+        ],
+        "roles": [
+          "Azure Data Engineer",
+          "Cloud Data Engineer",
+          "Analytics Engineer"
+        ],
+        "level": "Intermediate",
+        "prerequisites": "Basic Python comfort. No prior cloud experience."
+      }
+    },
+    {
+      "path": "/courses/power-bi-course-with-placement",
+      "kind": "focused",
+      "parent": "/courses/data-analytics-course-online",
+      "label": "Power BI",
+      "title": "Power BI Course with Placement Support | SkillKoder",
+      "description": "Power BI course with placement support: learn data modelling, DAX and report design through live classes and a portfolio dashboard you can show in interviews.",
+      "ogImage": "/data_analytics.webp",
+      "image": {
+        "src": "/course-hero-power-bi.svg",
+        "width": 1200,
+        "height": 900,
+        "alt": "Illustrated business intelligence dashboard with KPI cards, bar charts and a circular chart"
+      },
+      "eyebrow": "TOOL-FOCUSED PROGRAM",
+      "h1": "Power BI Course with Placement Support",
+      "kicker": "Data modelling, DAX and report design",
+      "intro": "Our Power BI course with placement support teaches the BI tool most Indian employers ask for by name, starting with data modelling because that is the part most training skips and most interviews test.",
+      "seo": {
+        "primary": "power bi course with placement",
+        "secondary": [
+          "power bi data modelling course",
+          "dax course online",
+          "power bi training india",
+          "power bi course for data analysts"
+        ],
+        "questions": [
+          "do i need sql before power bi",
+          "power bi vs tableau",
+          "power bi pl-300 preparation"
+        ],
+        "intent": "Commercial, tool-specific. Deliberately targets long-tail variants, not 'power bi course online', which is dominated by Microsoft's own documentation."
+      },
+      "quickAnswer": "SkillKoder's Power BI course with placement support is a live online program covering star schemas, relationships, DAX, time intelligence and report design. You finish with a published, refreshing multi-page dashboard. It suits analysts who want the BI layer specifically; the Data Analytics program adds SQL, Excel, Tableau and Python for a broader analyst path.",
+      "glance": [
+        [
+          "Format",
+          "Live online, instructor-led. Every session recorded."
+        ],
+        [
+          "Focus",
+          "Power BI: Power Query, data modelling, DAX, report design, publishing"
+        ],
+        [
+          "Starting point",
+          "No Power BI experience. SQL helps but is not required to begin."
+        ],
+        [
+          "Tools",
+          "Power BI Desktop, Power Query, DAX, Power BI Service"
+        ],
+        [
+          "Roles you can target",
+          "Data Analyst, BI Analyst, Reporting Analyst"
+        ],
+        [
+          "Part of",
+          "The Data Analytics program, taught as a focused route"
+        ],
+        [
+          "Certificate",
+          "Course completion certificate"
+        ],
+        [
+          "Try it first",
+          "Free demo class"
+        ]
+      ],
+      "pain": {
+        "heading": "Why Power BI training often fails the interview",
+        "items": [
+          {
+            "title": "Taught as chart-making",
+            "body": "Dragging fields onto a canvas takes about a week. It is not what employers hire for."
+          },
+          {
+            "title": "The data model is skipped",
+            "body": "Relationships, cardinality and star schemas are where reports quietly go wrong, and where interviews probe."
+          },
+          {
+            "title": "DAX memorised, not understood",
+            "body": "Without filter context and row context, a measure that is right in one visual is wrong in another, and you cannot say why."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "What this course does about it",
+        "items": [
+          {
+            "title": "Model-first teaching",
+            "body": "Star schemas and relationships before visuals, so reports stay correct as they grow."
+          },
+          {
+            "title": "DAX you can reason about",
+            "body": "Filter and row context, CALCULATE and time intelligence taught as concepts you can debug."
+          },
+          {
+            "title": "A dashboard to open in interviews",
+            "body": "A multi-page report published and refreshing on a schedule."
+          },
+          {
+            "title": "Live, recorded, mentored",
+            "body": "Instructor-led sessions, recordings for revision, and mentor access."
+          }
+        ]
+      },
+      "audience": {
+        "fits": [
+          "Analysts and Excel users who want a proper BI skill",
+          "Professionals moving into reporting or BI roles",
+          "Anyone who has built Power BI visuals but cannot explain DAX or modelling"
+        ],
+        "notFits": [
+          "You want the full analyst skill set including SQL and Python. Take the Data Analytics program",
+          "You want predictive modelling. Data Science is the fit"
+        ]
+      },
+      "curriculum": {
+        "heading": "Power BI course curriculum",
+        "intro": "Four modules, from getting data in reliably to publishing reports people use.",
+        "modules": [
+          {
+            "title": "Getting data in, reliably",
+            "summary": "Connect, clean and refresh.",
+            "topics": [
+              "Connecting to files, databases and services",
+              "Power Query transformation",
+              "Import versus DirectQuery",
+              "Handling source data that changes shape"
+            ]
+          },
+          {
+            "title": "The data model",
+            "summary": "The part that decides whether numbers are right.",
+            "topics": [
+              "Star schemas: fact and dimension tables",
+              "Relationships, cardinality and filter direction",
+              "Date tables",
+              "Model size and performance"
+            ]
+          },
+          {
+            "title": "DAX, understood rather than memorised",
+            "summary": "Reason about measures instead of copying them.",
+            "topics": [
+              "Calculated columns versus measures",
+              "Row context and filter context",
+              "CALCULATE",
+              "Time intelligence",
+              "Debugging a measure"
+            ]
+          },
+          {
+            "title": "Report design people use",
+            "summary": "Choose visuals for the question, then publish.",
+            "topics": [
+              "Choosing the right visual",
+              "Layout, hierarchy and drill-through",
+              "Accessible colour choices",
+              "Publishing, workspaces and refresh scheduling"
+            ]
+          }
+        ]
+      },
+      "tools": {
+        "slugs": [
+          "power-bi",
+          "sql",
+          "excel"
+        ],
+        "more": [
+          "Power Query",
+          "DAX",
+          "Power BI Service"
+        ]
+      },
+      "projects": {
+        "heading": "What you build",
+        "items": [
+          {
+            "title": "A multi-page interactive dashboard",
+            "body": "Built on a properly modelled star schema, with DAX measures for the metrics a business would ask about."
+          },
+          {
+            "title": "A published, refreshing report",
+            "body": "Deployed to a workspace with a scheduled refresh, ready to open in an interview."
+          }
+        ],
+        "note": ""
+      },
+      "careers": {
+        "heading": "Careers after the Power BI course",
+        "roles": [
+          "Data Analyst",
+          "Business Intelligence Analyst",
+          "Reporting Analyst"
+        ],
+        "guide": "/careers/data-analyst",
+        "note": "Power BI alone gets you into reporting roles. Combined with SQL it opens analyst roles. We do not publish salary figures we cannot source."
+      },
+      "deepDive": {
+        "heading": "Power BI in depth",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "Why most Power BI training produces people who cannot pass an interview"
+          },
+          {
+            "type": "p",
+            "text": "The typical Power BI course teaches you to connect to a spreadsheet, drag fields onto a canvas and produce something colourful. That is genuinely useful, and it takes about a week. It is also not what employers are hiring for."
+          },
+          {
+            "type": "p",
+            "text": "What separates a Power BI developer from someone who can operate Power BI is the layer underneath the visuals: how the data is modelled, how tables relate, how DAX evaluates in context, and why a measure returns the right number in one visual and a wrong one in another. That is where interview questions land, and it is where most self-taught candidates come unstuck."
+          },
+          {
+            "type": "callout",
+            "title": "The question that separates candidates",
+            "text": "'Why is this measure giving a different total at the row level than at the grand total?' If filter context and row context are just phrases you have heard, the conversation ends there. This course spends real time on that."
+          },
+          {
+            "type": "h2",
+            "text": "What the program covers"
+          },
+          {
+            "type": "h3",
+            "text": "1. Getting data in, reliably"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Connecting to files, databases and services, and knowing which to use when.",
+              "Power Query for transformation — so a monthly clean-up becomes a refresh button.",
+              "Import versus DirectQuery, and the trade-off each makes.",
+              "Handling source data that changes shape without warning."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "2. The data model — the part that matters"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Star schemas: fact and dimension tables, and why flattening everything into one table causes problems you will not see until it is too late.",
+              "Relationships, cardinality and filter direction.",
+              "Date tables, and why nearly every time-based calculation needs one.",
+              "Model size and performance — what makes a report slow."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "3. DAX, understood rather than memorised"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Calculated columns versus measures, and when each is correct.",
+              "Row context and filter context — the concept everything else depends on.",
+              "CALCULATE, and why it is both the most useful and most misunderstood function in DAX.",
+              "Time intelligence: year-to-date, prior period, running totals.",
+              "Debugging a measure that returns something surprising."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "4. Report design people actually use"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Choosing the right visual for the question, and dropping the ones that only look impressive.",
+              "Layout, hierarchy and drill-through.",
+              "Accessible colour choices, which increasingly appear in enterprise design standards.",
+              "Publishing, workspaces and refresh scheduling."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "What you build"
+          },
+          {
+            "type": "p",
+            "text": "A multi-page interactive dashboard on a properly modelled star schema, with DAX measures for the metrics a business audience would actually ask about, published and refreshing on a schedule. It is designed to be the artefact you open during an interview when someone asks what you have built."
+          },
+          {
+            "type": "h2",
+            "text": "Where Power BI fits in a wider skill set"
+          },
+          {
+            "type": "p",
+            "text": "Power BI alone will get you into reporting roles. Combined with SQL it gets you into analyst roles, which is why our full [Data Analytics program](/courses/data-analytics-course-online) teaches both alongside Excel, Tableau and Python. If you only want the BI layer, this focused route is the faster path; if you want the analyst role, take the full program."
+          },
+          {
+            "type": "p",
+            "text": "See also: [what a data analyst actually does](/careers/data-analyst) and the [full tool list](/tools)."
+          }
+        ]
+      },
+      "related": {
+        "blog": [
+          "excel-vs-power-bi-vs-tableau"
+        ],
+        "careers": [
+          "/careers/data-analyst"
+        ],
+        "locations": [
+          "/data-analytics-course-in-hyderabad"
+        ],
+        "courses": [
+          "/courses/data-analytics-course-online",
+          "/courses/data-analytics-for-beginners"
+        ],
+        "other": [
+          "/tools",
+          "/placement",
+          "/faq"
+        ]
+      },
+      "faqs": [
+        {
+          "q": "Do I need SQL before learning Power BI?",
+          "a": "Not to start — Power BI can connect directly to files and services. You will hit a ceiling quickly without SQL though, because most real data sits in databases and most analyst roles expect you to query them yourself."
+        },
+        {
+          "q": "Is Power BI better than Tableau?",
+          "a": "Power BI appears more often in Indian job listings and costs less, which is why it is usually the first one to learn. Tableau has strengths in exploratory visualisation. Learning one makes the other far quicker to pick up, and our Data Analytics program covers both."
+        },
+        {
+          "q": "Will this prepare me for the PL-300 certification?",
+          "a": "The material covers the same ground — modelling, DAX, visualisation and deployment. The course is built around being able to do the work rather than around the exam format, so if certification is your goal, plan on separate exam-specific practice as well."
+        },
+        {
+          "q": "How long does it take to learn Power BI?",
+          "a": "Building basic visuals takes about a week. Becoming genuinely employable, with data modelling and DAX you can reason about, takes considerably longer and depends on how much you practise between live classes. Confirm the current batch schedule at a free demo class."
+        },
+        {
+          "q": "Is this Power BI course live?",
+          "a": "Yes. Classes are live and instructor-led, and every session is recorded for revision."
+        }
+      ],
+      "updated": "2026-12-06",
+      "cta": {
+        "title": "See the teaching before you decide",
+        "body": "Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way."
+      },
+      "keywords": "power bi course with placement, power bi data modelling course, dax course online, power bi training india, power bi course for data analysts",
+      "course": {
+        "name": "Power BI Course",
+        "tools": [
+          "Power BI",
+          "DAX",
+          "Power Query"
+        ],
+        "roles": [
+          "Data Analyst",
+          "Business Intelligence Analyst",
+          "Reporting Analyst"
+        ],
+        "level": "Beginner",
+        "prerequisites": "None. SQL helps but is not required to begin."
+      }
+    },
+    {
+      "path": "/courses/data-analytics-for-beginners",
+      "kind": "focused",
+      "parent": "/courses/data-analytics-course-online",
+      "label": "Data Analytics for Beginners",
+      "title": "Data Analytics Course for Beginners | SkillKoder",
+      "description": "A genuine beginner's route into data analytics from a non-technical background — what the first weeks look like and the honest time commitment involved.",
+      "ogImage": "/data_analytics.webp",
+      "image": {
+        "src": "/course-hero-analytics-beginners.svg",
+        "width": 1200,
+        "height": 900,
+        "alt": "Illustrated beginner learning path from spreadsheets to databases and dashboards"
+      },
+      "eyebrow": "FOR COMPLETE BEGINNERS",
+      "h1": "Data Analytics Course for Beginners",
+      "kicker": "Start from zero, honestly",
+      "intro": "Written for people who have never written a line of code and are not sure whether this field is realistically open to them. It is — but the honest version of how, not the marketing version.",
+      "seo": {
+        "primary": "data analytics course for beginners",
+        "secondary": [
+          "learn data analytics from scratch",
+          "data analytics without coding",
+          "data analyst course no experience",
+          "beginner data analytics training india"
+        ],
+        "questions": [
+          "can i become a data analyst with no experience",
+          "is data analytics hard for beginners",
+          "how long does it take to learn data analytics"
+        ],
+        "intent": "Informational-to-commercial, beginner phrasing. Funnels to /courses/data-analytics-course-online for the full curriculum."
+      },
+      "quickAnswer": "SkillKoder's Data Analytics course for beginners starts from zero. You begin with Excel, move to SQL and joins, then build your first Power BI visualisation on data you queried yourself. No coding, no degree and no prior tool experience are required: only school-level arithmetic, a computer and time set aside each week. Live classes are recorded, and you can try a free demo class first.",
+      "glance": [
+        [
+          "Format",
+          "Live online, instructor-led. Every session recorded."
+        ],
+        [
+          "Starting point",
+          "None. No degree, no coding and no tool experience needed."
+        ],
+        [
+          "First tools",
+          "Excel, then SQL, then Power BI"
+        ],
+        [
+          "You need",
+          "A computer you can install software on, a working internet connection, school-level arithmetic and weekly time"
+        ],
+        [
+          "Batches",
+          "Weekday and weekend, timed in IST"
+        ],
+        [
+          "Leads to",
+          "The full Data Analytics program and Data Analyst roles"
+        ],
+        [
+          "Try it first",
+          "Free demo class"
+        ]
+      ],
+      "pain": {
+        "heading": "The three fears that stop beginners starting",
+        "items": [
+          {
+            "title": "\"I am bad at maths\"",
+            "body": "Analytics needs averages, percentages, ratios and a working sense of what a number means. Not calculus."
+          },
+          {
+            "title": "\"I cannot code\"",
+            "body": "Nobody could, initially. The first tool is Excel, which you have probably used, and SQL reads closer to English than to programming."
+          },
+          {
+            "title": "\"I am from the wrong background\"",
+            "body": "Commerce, economics, humanities and operations backgrounds are common in analytics teams, and career switchers in their thirties and forties are a large share of learners."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "How a beginner route differs",
+        "items": [
+          {
+            "title": "A realistic pace",
+            "body": "Excel first, then SQL, then BI, so each step rests on the one before it."
+          },
+          {
+            "title": "Honest about the hard weeks",
+            "body": "Joins are where most people struggle. You are told in advance, and the live format lets you ask on the spot."
+          },
+          {
+            "title": "Recorded sessions",
+            "body": "Nothing is lost if you fall behind. Rewatch and raise it in the next class."
+          },
+          {
+            "title": "A route to the full program",
+            "body": "When you are ready, the Data Analytics program adds Python, Tableau, statistics and machine learning."
+          }
+        ]
+      },
+      "audience": {
+        "fits": [
+          "People with no technical background who want a way into analytics",
+          "Career switchers from non-technical jobs",
+          "Students and graduates from any discipline"
+        ],
+        "notFits": [
+          "You already write SQL and Python. The full Data Analytics program is a better start",
+          "You want a quick, effortless route. There is a real learning curve and we will not pretend otherwise"
+        ]
+      },
+      "curriculum": {
+        "heading": "What the first weeks look like",
+        "intro": "A beginner sequence that builds each skill on the one before.",
+        "modules": [
+          {
+            "title": "Excel, properly",
+            "summary": "Beyond the basics you know.",
+            "topics": [
+              "Lookups",
+              "Pivot tables",
+              "Conditional logic and cleaning data"
+            ]
+          },
+          {
+            "title": "SQL fundamentals",
+            "summary": "Answer questions from a database within a couple of sessions.",
+            "topics": [
+              "SELECT and WHERE",
+              "GROUP BY and aggregation",
+              "Joins across multiple tables"
+            ]
+          },
+          {
+            "title": "Your first visualisation",
+            "summary": "Power BI, on data you queried yourself.",
+            "topics": [
+              "Connecting to data",
+              "Building a first report",
+              "Reading what the chart says"
+            ]
+          }
+        ]
+      },
+      "tools": {
+        "slugs": [
+          "excel",
+          "sql",
+          "power-bi"
+        ],
+        "more": []
+      },
+      "projects": {
+        "heading": "What you build",
+        "items": [
+          {
+            "title": "A first analysis from a database",
+            "body": "Query real tables with SQL and summarise what you find."
+          },
+          {
+            "title": "A first Power BI report",
+            "body": "A visual report built on data you pulled yourself."
+          }
+        ],
+        "note": ""
+      },
+      "careers": {
+        "heading": "Where this leads",
+        "roles": [
+          "Data Analyst",
+          "Business Intelligence Analyst",
+          "Reporting Analyst"
+        ],
+        "guide": "/careers/data-analyst",
+        "note": "Most beginners move on to the full Data Analytics program. The career guide explains what an analyst does and what employers screen for. We do not publish salary figures we cannot source."
+      },
+      "deepDive": {
+        "heading": "The beginner's guide in depth",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "Can you actually do this with no technical background?"
+          },
+          {
+            "type": "p",
+            "text": "Yes, and it is genuinely common. Analytics teams routinely hire from commerce, economics, humanities, operations and customer-facing roles. Existing domain knowledge is an advantage rather than a handicap — someone who already understands how insurance claims or retail inventory work brings context that a fresh graduate does not have."
+          },
+          {
+            "type": "p",
+            "text": "What we are not going to tell you is that it is quick or effortless. There is a genuine learning curve, most of it in the first six to eight weeks, and the people who get through it are the ones who expected it."
+          },
+          {
+            "type": "h2",
+            "text": "The three fears that stop people starting"
+          },
+          {
+            "type": "h3",
+            "text": "\"I am bad at maths\""
+          },
+          {
+            "type": "p",
+            "text": "Data analytics needs far less maths than people assume. Averages, percentages, ratios and a working sense of what a distribution is will carry you through most analyst work. There is no calculus. If you can handle school-level arithmetic and think logically, the maths will not be what stops you."
+          },
+          {
+            "type": "h3",
+            "text": "\"I cannot code\""
+          },
+          {
+            "type": "p",
+            "text": "Nobody could, initially. More usefully: the first tool you learn here is Excel, which you have probably already used, and the second is SQL, which reads much more like structured English than like programming. By the time Python appears, you have been reasoning about data for weeks and it lands as a better tool for a job you already understand rather than as an abstract new subject."
+          },
+          {
+            "type": "h3",
+            "text": "\"I am too old / from the wrong background\""
+          },
+          {
+            "type": "p",
+            "text": "Career switchers in their thirties and forties are a large share of our learners. The extra work for a switcher is usually positioning, not technical — framing prior experience as domain expertise instead of an unexplained gap. That is something career support works on with you directly."
+          },
+          {
+            "type": "h2",
+            "text": "What the first weeks actually look like"
+          },
+          {
+            "type": "ol",
+            "items": [
+              "**Excel, properly.** Not the basics you already know — lookups, pivot tables, conditional logic, and Power Query so a repetitive clean-up becomes one click. This is where you start thinking in terms of data rather than spreadsheets.",
+              "**SQL fundamentals.** SELECT, WHERE, GROUP BY. Within a couple of sessions you are answering real questions against a real database, which is usually the point at which it clicks that this is doable.",
+              "**Joins.** The first genuine difficulty. Almost everyone finds these confusing at first, and almost everyone gets them. Expect to need practice rather than a single explanation.",
+              "**Your first visualisation.** Power BI, connected to data you queried yourself. This is where most people stop doubting they can do it."
+            ]
+          },
+          {
+            "type": "callout",
+            "title": "The week most people want to quit",
+            "text": "It is usually the joins week, and it is worth knowing that in advance. Almost nobody finds joins intuitive on first contact. The learners who struggle at that point and continue anyway are not less able than the ones who found it easy — they just met their difficulty earlier."
+          },
+          {
+            "type": "h2",
+            "text": "The honest time commitment"
+          },
+          {
+            "type": "p",
+            "text": "Live sessions are only part of it. Plan on meaningful practice time between classes — the skill is built in the doing, and learners who attend but do not practise reliably fall behind by the second month."
+          },
+          {
+            "type": "p",
+            "text": "If you are working full time, the weekend or early-morning batches exist for exactly this reason. What does not work is enrolling with no time set aside and hoping to catch up on recordings later. We would rather you started a batch you can actually attend than paid for one you cannot."
+          },
+          {
+            "type": "h2",
+            "text": "What you need before you start"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "A computer you can install software on. A tablet or phone is not sufficient.",
+              "A working internet connection able to hold a video call.",
+              "School-level arithmetic and comfort with logical reasoning.",
+              "Time genuinely set aside each week, not time you hope to find.",
+              "That is the whole list. No degree requirement, no prior coding, no prior tool experience."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "Where this leads"
+          },
+          {
+            "type": "p",
+            "text": "The full curriculum, tools and career outcomes are on the [Data Analytics course page](/courses/data-analytics-course-online). If you want to understand the destination before committing to the journey, read [what a data analyst actually does](/careers/data-analyst) — it describes a realistic working day rather than a job title."
+          }
+        ]
+      },
+      "related": {
+        "blog": [
+          "what-is-data-analytics",
+          "skills-required-to-become-a-data-analyst"
+        ],
+        "careers": [
+          "/careers/data-analyst"
+        ],
+        "locations": [
+          "/data-analytics-course-in-hyderabad",
+          "/data-analytics-course-in-kolkata"
+        ],
+        "courses": [
+          "/courses/data-analytics-course-online",
+          "/courses/power-bi-course-with-placement"
+        ],
+        "other": [
+          "/placement",
+          "/faq"
+        ]
+      },
+      "faqs": [
+        {
+          "q": "Is data analytics really possible without any coding experience?",
+          "a": "Yes. The course starts with Excel and SQL before introducing Python, so beginners can follow from the first session. SQL in particular is far closer to structured English than to programming."
+        },
+        {
+          "q": "How long before I could realistically apply for jobs?",
+          "a": "For a complete beginner working consistently, building genuine job-ready skill plus a portfolio takes several months rather than weeks. Anyone promising employability in thirty days is not being straight with you."
+        },
+        {
+          "q": "What if I fall behind?",
+          "a": "Sessions are recorded and mentors are reachable between classes. What matters most is telling us early — learners who flag that they are struggling in week three almost always recover; those who go quiet until week ten usually do not."
+        },
+        {
+          "q": "Do I need a degree to start?",
+          "a": "No. There is no degree requirement, no prior coding and no prior tool experience. You need a computer, an internet connection, school-level arithmetic and time set aside each week."
+        },
+        {
+          "q": "Which tool do beginners learn first?",
+          "a": "Excel, then SQL, then Power BI. Excel is the familiar starting point, SQL builds on it, and Power BI turns what you queried into a visual report."
+        }
+      ],
+      "updated": "2026-12-06",
+      "cta": {
+        "title": "See the teaching before you decide",
+        "body": "Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way."
+      },
+      "keywords": "data analytics course for beginners, learn data analytics from scratch, data analytics without coding, data analyst course no experience, beginner data analytics training india",
+      "course": {
+        "name": "Data Analytics Course for Beginners",
+        "tools": [
+          "Excel",
+          "SQL",
+          "Power BI"
+        ],
+        "roles": [
+          "Data Analyst",
+          "Business Intelligence Analyst",
+          "Reporting Analyst"
+        ],
+        "level": "Beginner",
+        "prerequisites": "None. School-level arithmetic only."
+      }
+    },
+    {
+      "path": "/courses/data-science-with-python",
+      "kind": "focused",
+      "parent": "/courses/data-science-course-online",
+      "label": "Data Science with Python",
+      "title": "Data Science with Python Course Online | SkillKoder",
+      "description": "Learn data science the way it is practised — Python, pandas, scikit-learn and PyTorch, with the evaluation discipline that interviews actually test.",
+      "ogImage": "/data_science.webp",
+      "image": {
+        "src": "/course-hero-data-science-python.svg",
+        "width": 1200,
+        "height": 900,
+        "alt": "Illustrated Python data science workflow with code, model metrics and charts"
+      },
+      "eyebrow": "PYTHON-FIRST PROGRAM",
+      "h1": "Data Science with Python Course Online",
+      "kicker": "pandas, scikit-learn and honest evaluation",
+      "intro": "Python is where essentially all applied data science is written. This is the route through it — from pandas to production-shaped modelling — with the evaluation reasoning that separates candidates who get offers from candidates who get feedback.",
+      "seo": {
+        "primary": "data science with python course",
+        "secondary": [
+          "python data science course online",
+          "python machine learning course india",
+          "pandas scikit-learn training",
+          "learn python for data science"
+        ],
+        "questions": [
+          "how much python do i need for data science",
+          "python or r for data science",
+          "do i need a gpu for deep learning"
+        ],
+        "intent": "Commercial, language-specific. Funnels to /courses/data-science-course-online for the full curriculum."
+      },
+      "quickAnswer": "SkillKoder's Data Science with Python course teaches the Python stack in the order you need it: pandas and NumPy for data preparation, scikit-learn for modelling, then TensorFlow and PyTorch for deep learning, with a strong emphasis on honest evaluation. It assumes basic Python comfort and ends in a complete modelling workflow on a real dataset.",
+      "glance": [
+        [
+          "Format",
+          "Live online, instructor-led. Every session recorded."
+        ],
+        [
+          "Focus",
+          "pandas, NumPy, scikit-learn, TensorFlow, PyTorch"
+        ],
+        [
+          "Starting point",
+          "Basic Python: variables, loops, functions and reading an error message"
+        ],
+        [
+          "Distinct angle",
+          "Evaluation reasoning: metrics, baselines, data leakage"
+        ],
+        [
+          "Roles you can target",
+          "Data Scientist, Machine Learning Engineer, Applied Data Analyst"
+        ],
+        [
+          "Part of",
+          "The Data Science program, taught as a Python-first route"
+        ],
+        [
+          "Try it first",
+          "Free demo class"
+        ]
+      ],
+      "pain": {
+        "heading": "Why Python data science courses disappoint",
+        "items": [
+          {
+            "title": "Modelling without data preparation",
+            "body": "Most of a data scientist's week is cleaning and framing. Courses that skip it leave you unprepared for real data."
+          },
+          {
+            "title": "Leaky, over-optimistic models",
+            "body": "Data leakage produces impossible results, and many learners never learn to catch it."
+          },
+          {
+            "title": "The same famous datasets",
+            "body": "Titanic and Iris signal nothing to an interviewer who has seen them thousands of times."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "What this course does about it",
+        "items": [
+          {
+            "title": "The stack, in order",
+            "body": "pandas and NumPy, then scikit-learn, then deep learning, each building on the last."
+          },
+          {
+            "title": "Evaluation discipline",
+            "body": "Metrics that match the cost of being wrong, baselines and confidence in a result."
+          },
+          {
+            "title": "A real-dataset workflow",
+            "body": "A complete, documented modelling project you can explain without notes."
+          },
+          {
+            "title": "Live, recorded, mentored",
+            "body": "Instructor-led classes, recordings and mentor access."
+          }
+        ]
+      },
+      "audience": {
+        "fits": [
+          "Learners with basic Python who want applied data science",
+          "Analysts moving into machine learning",
+          "Developers adding modelling skills"
+        ],
+        "notFits": [
+          "You cannot yet read Python. Begin with the Data Analytics program",
+          "You want the full statistics-to-NLP curriculum. See the Data Science program"
+        ]
+      },
+      "curriculum": {
+        "heading": "Data Science with Python curriculum",
+        "intro": "The Python stack in the order you need it.",
+        "modules": [
+          {
+            "title": "pandas and NumPy",
+            "summary": "Where the time actually goes.",
+            "topics": [
+              "Data handling",
+              "Cleaning and preprocessing",
+              "Exploration and summary"
+            ]
+          },
+          {
+            "title": "scikit-learn",
+            "summary": "The modelling workflow.",
+            "topics": [
+              "Regression, classification and clustering",
+              "Pipelines",
+              "Train, validation and test discipline",
+              "Hyperparameter search",
+              "Data leakage"
+            ]
+          },
+          {
+            "title": "TensorFlow and PyTorch",
+            "summary": "Deep learning fundamentals.",
+            "topics": [
+              "Neural network fundamentals",
+              "Training dynamics and regularisation",
+              "Fine-tuning pretrained models"
+            ]
+          },
+          {
+            "title": "Honest evaluation",
+            "summary": "The part most courses skip.",
+            "topics": [
+              "Choosing a metric",
+              "Baselines",
+              "Confidence in a result",
+              "Knowing when the data cannot answer the question"
+            ]
+          }
+        ]
+      },
+      "tools": {
+        "slugs": [
+          "python",
+          "scikit-learn",
+          "tensorflow",
+          "pytorch",
+          "sql"
+        ],
+        "more": [
+          "Jupyter Notebooks"
+        ]
+      },
+      "projects": {
+        "heading": "What you build",
+        "items": [
+          {
+            "title": "A complete modelling workflow",
+            "body": "Cleaning decisions documented, features engineered, models compared and the result evaluated honestly."
+          }
+        ],
+        "note": ""
+      },
+      "careers": {
+        "heading": "Where this leads",
+        "roles": [
+          "Data Scientist",
+          "Machine Learning Engineer",
+          "Applied Data Analyst"
+        ],
+        "guide": "/careers/data-scientist",
+        "note": "The career guide covers what the job is really like. We do not publish salary figures we cannot source."
+      },
+      "deepDive": {
+        "heading": "Data Science with Python in depth",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "Why Python, specifically"
+          },
+          {
+            "type": "p",
+            "text": "R remains excellent for statistics and is still used in academia and some specialised industries. But if you look at where applied data science jobs in India actually are, Python has won decisively, largely because it is a general-purpose language: the same code that trains a model can serve it, schedule it and integrate it with the rest of a company's systems."
+          },
+          {
+            "type": "p",
+            "text": "Learning Python for data science therefore buys you more than the modelling. It puts you within reach of engineering-adjacent work, which is where a lot of the demand has moved."
+          },
+          {
+            "type": "h2",
+            "text": "The Python stack, in the order you need it"
+          },
+          {
+            "type": "h3",
+            "text": "pandas and NumPy — where the time actually goes"
+          },
+          {
+            "type": "p",
+            "text": "Practitioners consistently report that data preparation dominates their week, and beginners consistently underestimate this. The course spends real time on it: joins and reshaping, missing data decisions that are defensible rather than automatic, dates and time zones, categorical encoding, and the vectorised thinking that makes pandas fast instead of a slow loop in disguise."
+          },
+          {
+            "type": "h3",
+            "text": "scikit-learn — the modelling workflow"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Regression, classification and clustering — the models that solve most real business problems.",
+              "Pipelines, so preprocessing travels with the model rather than living in a notebook cell you forget to rerun.",
+              "Train/validation/test discipline and cross-validation.",
+              "Hyperparameter search, and knowing when the gain stops being worth the compute.",
+              "**Data leakage** — how it happens, why it produces impossible results, and how to catch it before an interviewer does."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "TensorFlow and PyTorch — deep learning"
+          },
+          {
+            "type": "p",
+            "text": "Neural network fundamentals, training dynamics, regularisation, and fine-tuning pretrained models. PyTorch's explicit training loop is used deliberately, because seeing each step makes what a model is doing far harder to misunderstand than a single black-box fit call."
+          },
+          {
+            "type": "h2",
+            "text": "The part most courses skip: honest evaluation"
+          },
+          {
+            "type": "callout",
+            "title": "The most common interview failure",
+            "text": "A candidate reports 97% accuracy on a fraud detection dataset where 97% of transactions are legitimate. The model predicts 'not fraud' every time and is useless. Metric choice on imbalanced data comes up constantly, and it is a fast way to end an interview."
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Choosing a metric that matches the actual cost of being wrong — precision, recall, F1, ROC-AUC and when each misleads.",
+              "Baselines: is your model better than predicting the mean? Frequently it is not.",
+              "Confidence in a result, and how much of an improvement is noise.",
+              "Knowing when the honest answer is that the data cannot support the question."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "What you build"
+          },
+          {
+            "type": "p",
+            "text": "A complete modelling workflow on a real dataset: cleaning decisions documented, features engineered with reasoning, models compared against a baseline, an evaluation metric chosen and justified, and a written summary you could defend in an interview. Plus a fine-tuned neural network with its training curves."
+          },
+          {
+            "type": "p",
+            "text": "Deliberately not Titanic or Iris. Interviewers have seen those thousands of times and they signal nothing about you."
+          },
+          {
+            "type": "h2",
+            "text": "Prerequisites, honestly"
+          },
+          {
+            "type": "p",
+            "text": "This program assumes basic Python comfort — variables, loops, functions, and the ability to read an error message without panic. If you have none of that, start with [Data Analytics for beginners](/courses/data-analytics-for-beginners), which builds it, or talk to us and we will tell you straight which starting point fits."
+          },
+          {
+            "type": "p",
+            "text": "See also: [how to become a data scientist](/careers/data-scientist) for what the role involves day to day, and the [full course page](/courses/data-science-course-online)."
+          }
+        ]
+      },
+      "related": {
+        "blog": [
+          "data-science-roadmap-for-beginners"
+        ],
+        "careers": [
+          "/careers/data-scientist"
+        ],
+        "locations": [
+          "/data-science-course-in-hyderabad",
+          "/online-data-science-course-india"
+        ],
+        "courses": [
+          "/courses/data-science-course-online",
+          "/courses/data-analytics-course-online"
+        ],
+        "other": [
+          "/placement",
+          "/tools",
+          "/faq"
+        ]
+      },
+      "faqs": [
+        {
+          "q": "How much Python do I need before starting?",
+          "a": "Variables, loops, functions and basic debugging. You do not need object-oriented programming or software engineering experience. If you have none of it, start with the analytics track and build it there."
+        },
+        {
+          "q": "Python or R for data science?",
+          "a": "Python, for applied roles in India, without much hesitation. R remains strong in academia and some statistics-heavy industries, but Python dominates job listings and takes you further into engineering-adjacent work."
+        },
+        {
+          "q": "Do I need a GPU for the deep learning sections?",
+          "a": "No. The course uses free cloud notebook environments with GPU access for the sections that need it, so a standard laptop is sufficient."
+        },
+        {
+          "q": "Is this course live?",
+          "a": "Yes. Classes are live and instructor-led, and every session is recorded for revision."
+        }
+      ],
+      "updated": "2026-12-06",
+      "cta": {
+        "title": "See the teaching before you decide",
+        "body": "Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way."
+      },
+      "keywords": "data science with python course, python data science course online, python machine learning course india, pandas scikit-learn training, learn python for data science",
+      "course": {
+        "name": "Data Science with Python Course",
+        "tools": [
+          "Python (pandas, NumPy)",
+          "scikit-learn",
+          "TensorFlow",
+          "PyTorch"
+        ],
+        "roles": [
+          "Data Scientist",
+          "Machine Learning Engineer",
+          "Applied Data Analyst"
+        ],
+        "level": "Intermediate",
+        "prerequisites": "Basic Python comfort."
+      }
+    },
+    {
+      "path": "/courses/prompt-engineering",
+      "kind": "focused",
+      "parent": "/courses/generative-ai",
+      "label": "Prompt Engineering",
+      "title": "Prompt Engineering Course Online | SkillKoder",
+      "description": "Prompt engineering taught as an engineering discipline — structured prompting, evaluation sets, retrieval and failure handling, not a list of magic phrases.",
+      "ogImage": "/genai.webp",
+      "image": {
+        "src": "/course-hero-prompt-engineering.svg",
+        "width": 1200,
+        "height": 900,
+        "alt": "Illustrated prompt engineering loop connecting input prompts, an AI model and evaluated output"
+      },
+      "eyebrow": "SKILL-FOCUSED PROGRAM",
+      "h1": "Prompt Engineering Course Online",
+      "kicker": "Taught as engineering, not folklore",
+      "intro": "Anyone can write a prompt that works once. Making one behave consistently across thousands of real inputs is a different skill, and it is the one that is actually worth money.",
+      "seo": {
+        "primary": "prompt engineering course",
+        "secondary": [
+          "prompt engineering training india",
+          "chatgpt course for beginners",
+          "llm prompting course",
+          "prompt engineering with evaluation and rag"
+        ],
+        "questions": [
+          "is prompt engineer a real job",
+          "do i need to code for prompt engineering",
+          "is there a prompt engineering certification"
+        ],
+        "intent": "Commercial, skill-specific. Funnels to /courses/generative-ai for the full curriculum."
+      },
+      "quickAnswer": "SkillKoder's Prompt Engineering course treats prompting as engineering: how models behave, structured prompting, building evaluation sets, retrieval and grounding, and handling failure and adversarial input such as prompt injection. You finish with a working LLM-backed application. It is for people who want reliable behaviour across thousands of real inputs, not a list of magic phrases.",
+      "glance": [
+        [
+          "Format",
+          "Live online, instructor-led. Every session recorded."
+        ],
+        [
+          "Focus",
+          "Structured prompting, evaluation, retrieval and grounding, failure handling"
+        ],
+        [
+          "Distinct angle",
+          "Evaluation: knowing that version B beats version A, and by how much"
+        ],
+        [
+          "Starting point",
+          "See the FAQ on coding. Python helps for the build."
+        ],
+        [
+          "Roles you can target",
+          "AI Developer, Prompt Engineering Specialist, AI Application Engineer"
+        ],
+        [
+          "Part of",
+          "The Generative AI program, taught as a skill-focused route"
+        ],
+        [
+          "Try it first",
+          "Free demo class"
+        ]
+      ],
+      "pain": {
+        "heading": "Why prompts that work once fail in production",
+        "items": [
+          {
+            "title": "Magic phrases",
+            "body": "Tricks that circulate online are mostly folklore and stop working when the model changes."
+          },
+          {
+            "title": "No way to tell better from worse",
+            "body": "Without an evaluation set you cannot say whether a new prompt is an improvement or a coincidence."
+          },
+          {
+            "title": "Confident wrong answers",
+            "body": "Models produce fluent output that is wrong. Retrieval, grounding and review points are how that is contained."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "What this course does about it",
+        "items": [
+          {
+            "title": "Structured prompting",
+            "body": "Instruction design, few-shot examples and parseable output that survive unanticipated inputs."
+          },
+          {
+            "title": "Evaluation skills",
+            "body": "Build evaluation sets and catch regressions, and measure cost and latency alongside quality."
+          },
+          {
+            "title": "Retrieval and grounding",
+            "body": "Ground answers in sources that can be checked."
+          },
+          {
+            "title": "Security awareness",
+            "body": "Prompt injection and graceful degradation, treated as real engineering concerns."
+          }
+        ]
+      },
+      "audience": {
+        "fits": [
+          "Developers and analysts building with large language models",
+          "Professionals who use ChatGPT daily and want reliable results",
+          "Learners aiming at AI application roles"
+        ],
+        "notFits": [
+          "You want a list of ready-made prompts",
+          "You want the full ML-to-agents curriculum. See the Generative AI program"
+        ]
+      },
+      "curriculum": {
+        "heading": "Prompt Engineering curriculum",
+        "intro": "Five modules, from model behaviour to adversarial input.",
+        "modules": [
+          {
+            "title": "How these models behave",
+            "summary": "The mechanics that explain the failures.",
+            "topics": [
+              "Tokens and context windows",
+              "Why outputs vary and what temperature does",
+              "Fluent but wrong output",
+              "Where model knowledge ends"
+            ]
+          },
+          {
+            "title": "Structured prompting",
+            "summary": "Designing instructions that hold up.",
+            "topics": [
+              "Instruction design",
+              "Few-shot examples",
+              "Reliable structured output",
+              "Decomposing tasks",
+              "System-level constraints and guardrails"
+            ]
+          },
+          {
+            "title": "Evaluation",
+            "summary": "The skill almost nobody has.",
+            "topics": [
+              "Building an evaluation set",
+              "Automated scoring and model-as-judge",
+              "Catching regressions",
+              "Measuring cost and latency"
+            ]
+          },
+          {
+            "title": "Retrieval and grounding",
+            "summary": "Connect the model to your documents.",
+            "topics": [
+              "Chunking strategy",
+              "Embeddings and vector search",
+              "Grounding and checkable citation",
+              "When retrieval is the wrong tool"
+            ]
+          },
+          {
+            "title": "Failure and adversarial input",
+            "summary": "Design so wrong answers degrade gracefully.",
+            "topics": [
+              "Prompt injection",
+              "Graceful degradation",
+              "Human review points"
+            ]
+          }
+        ]
+      },
+      "tools": {
+        "slugs": [
+          "chatgpt",
+          "python",
+          "hugging-face-transformers"
+        ],
+        "more": [
+          "OpenAI API clients",
+          "LangChain"
+        ]
+      },
+      "projects": {
+        "heading": "What you build",
+        "items": [
+          {
+            "title": "A working LLM-backed application",
+            "body": "Structured prompts and a retrieval layer over a document set you know well, with an evaluation set to prove it works."
+          }
+        ],
+        "note": ""
+      },
+      "careers": {
+        "heading": "Is prompt engineer a real job?",
+        "roles": [
+          "AI Developer",
+          "Prompt Engineering Specialist",
+          "AI Application Engineer"
+        ],
+        "guide": "/careers/ai-engineer",
+        "note": "As a standalone job title in India, pure prompt engineering roles are uncommon. The durable position is a competent engineer who is also fluent with these models. We do not publish salary figures we cannot source."
+      },
+      "deepDive": {
+        "heading": "Prompt engineering in depth",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "What this course is not"
+          },
+          {
+            "type": "p",
+            "text": "It is not a list of magic phrases. Those circulate freely, they are mostly folklore, and they stop working when the underlying model is updated. If someone is selling you a prompt template pack, you can find the same material free within about ten minutes."
+          },
+          {
+            "type": "callout",
+            "title": "The actual difficulty",
+            "text": "Your prompt works on the three examples you tested. Then a thousand real users arrive with inputs shaped nothing like those three, and roughly a tenth of them get an answer that is confidently wrong. Nobody notices for two weeks. This course is about that problem."
+          },
+          {
+            "type": "h2",
+            "text": "What you actually learn"
+          },
+          {
+            "type": "h3",
+            "text": "1. How these models behave"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Tokens, context windows, and what really happens when you exceed one.",
+              "Why the same prompt returns different answers, and what temperature does about it.",
+              "Why models produce fluent, confident, wrong output — and why that is a property of how they work rather than a bug to be prompted away.",
+              "Where model knowledge ends and why retrieval exists."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "2. Structured prompting"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Instruction design that survives inputs you did not anticipate.",
+              "Few-shot examples, and when they help versus when they narrow the model unhelpfully.",
+              "Getting reliable structured output you can parse, rather than prose you have to guess at.",
+              "Decomposing a task into steps instead of asking for everything at once.",
+              "System-level constraints and guardrails."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "3. Evaluation — the skill almost nobody has"
+          },
+          {
+            "type": "p",
+            "text": "This is the part that makes the difference in hiring. Being able to say 'version B is better than version A, here is the evaluation set, here is the number' puts you ahead of the overwhelming majority of applicants, because most of them are still judging prompts by trying a few examples and forming an impression."
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Building an evaluation set — even fifty hand-labelled examples changes everything.",
+              "Automated scoring, including using a model as a judge and where that goes wrong.",
+              "Catching regressions when you change a prompt or the provider updates a model.",
+              "Measuring cost and latency alongside quality, because all three ship together."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "4. Retrieval and grounding"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Chunking strategy, and why the obvious approach retrieves confidently irrelevant passages.",
+              "Embeddings and vector search.",
+              "Grounding answers in retrieved sources, and citation that can be checked.",
+              "Knowing when retrieval is the wrong tool entirely."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "5. Failure and adversarial input"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Prompt injection — what it is, why it is a genuine security problem in any system that reads untrusted text, and what actually mitigates it.",
+              "Designing so that a wrong answer degrades gracefully rather than causing harm.",
+              "Human review points, and deciding where automation should stop."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "What you build"
+          },
+          {
+            "type": "p",
+            "text": "A working LLM-backed application with structured prompts, a retrieval layer over a document set you know well enough to judge, an evaluation set with measured results, and explicit handling for the cases where the model is wrong. That last component is what makes it a portfolio piece rather than a demo."
+          },
+          {
+            "type": "h2",
+            "text": "Is 'prompt engineer' a real job?"
+          },
+          {
+            "type": "p",
+            "text": "As a standalone job title in India, it is uncommon and the number of pure prompt engineering roles is small. As a skill inside an AI developer or software engineering role, it is genuinely in demand. We would rather say that plainly than let you build a career plan on a title that may not persist."
+          },
+          {
+            "type": "p",
+            "text": "The durable position is to be a competent engineer who is also fluent with these models. That is what the wider [Generative AI program](/courses/generative-ai) is built for, and [how to become an AI engineer](/careers/ai-engineer) sets out the fuller path."
+          }
+        ]
+      },
+      "related": {
+        "blog": [
+          "what-is-generative-ai"
+        ],
+        "careers": [
+          "/careers/ai-engineer"
+        ],
+        "locations": [
+          "/generative-ai-training-in-hyderabad"
+        ],
+        "courses": [
+          "/courses/generative-ai",
+          "/courses/data-science-with-python"
+        ],
+        "other": [
+          "/placement",
+          "/tools",
+          "/faq"
+        ]
+      },
+      "faqs": [
+        {
+          "q": "Do I need to be able to code for this?",
+          "a": "Basic Python, yes. The prompting concepts are approachable without it, but building evaluation sets, retrieval and a working application requires writing code — and it is the building that makes the skill employable."
+        },
+        {
+          "q": "Will this be obsolete when the next model is released?",
+          "a": "Specific prompt tricks, yes — many already are. Evaluation discipline, retrieval design and reasoning about failure modes have survived every model generation so far, and get more important as these systems take on more. The course is weighted toward the durable half deliberately."
+        },
+        {
+          "q": "Is there a recognised prompt engineering certification?",
+          "a": "There is no widely recognised industry standard, and you should be sceptical of anyone presenting theirs as one. What demonstrably works in hiring is a working application with a measured evaluation set behind it."
+        },
+        {
+          "q": "Is this course live?",
+          "a": "Yes. Classes are live and instructor-led, and every session is recorded for revision."
+        }
+      ],
+      "updated": "2026-12-06",
+      "cta": {
+        "title": "See the teaching before you decide",
+        "body": "Book a free demo class, or talk to a career expert about which program fits your background. There is no obligation either way."
+      },
+      "keywords": "prompt engineering course, prompt engineering training india, chatgpt course for beginners, llm prompting course, prompt engineering with evaluation and rag",
+      "course": {
+        "name": "Prompt Engineering Course",
+        "tools": [
+          "ChatGPT",
+          "Python",
+          "Hugging Face Transformers"
+        ],
+        "roles": [
+          "AI Developer",
+          "Prompt Engineering Specialist",
+          "AI Application Engineer"
+        ],
+        "level": "Beginner",
+        "prerequisites": "None required. Python helps for the build."
+      }
+    }
+  ]
+}
