@@ -861,7 +861,7 @@ Exact project briefs are shared in the demo class and the counselling call.
 
 This course develops practical skills relevant to the listed roles. It does not guarantee a role, salary or placement. Career support is offered; exact eligibility and included services are confirmed by the team.
 
-- **Azure Data Engineer**: Designs the pipelines and storage that everyone else queries. Less crowded than analytics and typically better paid.
+- **Azure Data Engineer**: Designs, builds and maintains the pipelines and data storage that analysts and applications depend on.
 - **Cloud Data Engineer**: Runs data infrastructure on cloud platforms, from ingestion through transformation to serving.
 - **Analytics Engineer**: Bridges engineering and analytics — models and tests the transformed data layer that analysts build on.
 
