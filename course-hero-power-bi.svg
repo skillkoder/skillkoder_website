@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <title>Power BI report dashboard illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="75" y1="60" x2="1090" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF6E8"/>
+      <stop offset="1" stop-color="#F3F7FF"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FDBA3B"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <filter id="shadow" x="85" y="90" width="1030" height="740" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="17"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" rx="54" fill="url(#bg)"/>
+  <circle cx="1020" cy="170" r="135" fill="#FDBA74" opacity=".22"/>
+  <circle cx="166" cy="745" r="174" fill="#93C5FD" opacity=".16"/>
+  <g filter="url(#shadow)">
+    <rect x="106" y="111" width="988" height="676" rx="34" fill="#fff" stroke="#E8EDF4" stroke-width="2"/>
+    <rect x="106" y="111" width="196" height="676" rx="34" fill="#17243A"/>
+    <path d="M268 111h34v676h-34z" fill="#17243A"/>
+    <circle cx="159" cy="168" r="20" fill="#F59E0B"/>
+    <path d="M150 177v-19h7v19m6 0v-30h7v30m6 0v-11h7v11" fill="#fff"/>
+    <rect x="133" y="226" width="112" height="12" rx="6" fill="#CBD5E1" opacity=".82"/>
+    <rect x="133" y="270" width="124" height="10" rx="5" fill="#64748B"/>
+    <rect x="133" y="307" width="124" height="10" rx="5" fill="#64748B"/>
+    <rect x="133" y="344" width="124" height="10" rx="5" fill="#64748B"/>
+    <rect x="133" y="381" width="124" height="10" rx="5" fill="#64748B"/>
+    <rect x="133" y="418" width="124" height="10" rx="5" fill="#64748B"/>
+    <rect x="133" y="478" width="104" height="38" rx="12" fill="#334155"/>
+    <circle cx="153" cy="497" r="7" fill="#FB923C"/>
+    <rect x="170" y="492" width="50" height="10" rx="5" fill="#E2E8F0"/>
+    <rect x="340" y="154" width="397" height="22" rx="11" fill="#23334B"/>
+    <rect x="340" y="187" width="215" height="12" rx="6" fill="#94A3B8"/>
+    <rect x="340" y="234" width="210" height="96" rx="18" fill="#FFF8E9" stroke="#FDE7B0"/>
+    <rect x="363" y="257" width="77" height="11" rx="5.5" fill="#A3AAB5"/>
+    <rect x="363" y="282" width="112" height="24" rx="7" fill="#713F12"/>
+    <path d="m502 306 12-15 12 9 18-21" stroke="#F59E0B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="570" y="234" width="210" height="96" rx="18" fill="#F0F9FF" stroke="#D7EEFC"/>
+    <rect x="593" y="257" width="77" height="11" rx="5.5" fill="#A3AAB5"/>
+    <rect x="593" y="282" width="112" height="24" rx="7" fill="#155E75"/>
+    <path d="m732 306 12-12 12 6 18-20" stroke="#0EA5E9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="800" y="234" width="250" height="96" rx="18" fill="#F5F3FF" stroke="#E6DDFB"/>
+    <rect x="823" y="257" width="77" height="11" rx="5.5" fill="#A3AAB5"/>
+    <rect x="823" y="282" width="112" height="24" rx="7" fill="#4C1D95"/>
+    <circle cx="999" cy="282" r="24" stroke="#E9D5FF" stroke-width="9"/>
+    <path d="M999 258a24 24 0 0 1 21 36" stroke="#8B5CF6" stroke-width="9" stroke-linecap="round"/>
+    <rect x="340" y="362" width="446" height="366" rx="20" fill="#fff" stroke="#E5EAF1" stroke-width="2"/>
+    <rect x="370" y="390" width="181" height="15" rx="7.5" fill="#334155"/>
+    <path d="M375 669h375M375 612h375M375 555h375M375 498h375" stroke="#E8EEF5" stroke-width="2"/>
+    <path d="M401 663V570h43v93m33 0V512h43v151m33 0V539h43v124m33 0V468h43v195m33 0V582h43v81" fill="url(#bar)"/>
+    <path d="M401 480h43v-25h-43zm76-21h43v-18h-43zm76 35h43v-26h-43zm76-66h43v-22h-43zm76 38h43v-19h-43z" fill="#93C5FD"/>
+    <rect x="810" y="362" width="240" height="366" rx="20" fill="#fff" stroke="#E5EAF1" stroke-width="2"/>
+    <rect x="838" y="390" width="139" height="15" rx="7.5" fill="#334155"/>
+    <circle cx="930" cy="532" r="76" stroke="#E8EDF4" stroke-width="25"/>
+    <circle cx="930" cy="532" r="76" stroke="#F59E0B" stroke-width="25" stroke-dasharray="270 210" transform="rotate(-90 930 532)" stroke-linecap="round"/>
+    <circle cx="930" cy="532" r="47" fill="#fff"/>
+    <rect x="843" y="646" width="174" height="12" rx="6" fill="#E5EAF1"/>
+    <rect x="843" y="673" width="126" height="12" rx="6" fill="#E5EAF1"/>
+  </g>
+</svg>

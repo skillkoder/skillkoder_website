@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <title>Cloud data engineering pipeline illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="90" y1="75" x2="1110" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F6FF"/>
+      <stop offset=".52" stop-color="#F7FAFF"/>
+      <stop offset="1" stop-color="#E8F1FF"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <filter id="shadow" x="80" y="90" width="1040" height="730" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".15"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0v38" stroke="#93C5FD" stroke-opacity=".26"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" rx="54" fill="url(#bg)"/>
+  <rect x="54" y="54" width="1092" height="792" rx="42" fill="url(#grid)" opacity=".8"/>
+  <circle cx="1014" cy="172" r="120" fill="#38BDF8" opacity=".12"/>
+  <circle cx="165" cy="725" r="150" fill="#818CF8" opacity=".10"/>
+  <g filter="url(#shadow)">
+    <rect x="103" y="138" width="994" height="625" rx="36" fill="#fff" stroke="#D5E7F7" stroke-width="2"/>
+    <rect x="142" y="174" width="916" height="62" rx="18" fill="#F5FAFF"/>
+    <circle cx="178" cy="205" r="11" fill="#0284C7"/>
+    <rect x="204" y="197" width="208" height="16" rx="8" fill="#24476A"/>
+    <rect x="927" y="193" width="92" height="24" rx="12" fill="#DCFCE7"/>
+    <circle cx="946" cy="205" r="5" fill="#16A34A"/>
+    <rect x="957" y="201" width="45" height="8" rx="4" fill="#15803D"/>
+    <path d="M290 477h168M566 477h112M826 477h89" stroke="#60A5FA" stroke-width="8" stroke-linecap="round"/>
+    <path d="m441 460 25 17-25 17m212-17 25 17-25 17m243-17 25 17-25 17" stroke="#2563EB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="153" y="394" width="172" height="166" rx="24" fill="#F0F9FF" stroke="#B9E6FB" stroke-width="2"/>
+    <rect x="192" y="425" width="92" height="20" rx="10" fill="#0C4A6E"/>
+    <path d="M188 483c0-18 15-33 33-33h33c18 0 33 15 33 33v39H188v-39Z" fill="#38BDF8"/>
+    <path d="M206 484v20m28-31v31m28-20v20" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="240" cy="488" r="6" fill="#fff"/>
+    <rect x="412" y="394" width="172" height="166" rx="24" fill="#EFF6FF" stroke="#C7D2FE" stroke-width="2"/>
+    <path d="M454 454h89l-8 78h-73l-8-78Z" fill="#4F46E5"/>
+    <path d="M467 474h63m-60 18h57m-54 18h51" stroke="#C7D2FE" stroke-width="5" stroke-linecap="round"/>
+    <rect x="671" y="394" width="172" height="166" rx="24" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="2"/>
+    <path d="M709 461h96v70h-96z" fill="#7C3AED"/>
+    <path d="M721 476h71m-71 15h71m-71 15h48" stroke="#EDE9FE" stroke-width="5" stroke-linecap="round"/>
+    <path d="M926 442h113v103H926z" fill="#FFF7ED" stroke="#FED7AA" stroke-width="2"/>
+    <path d="M947 519v-25h15v25m12 0v-44h15v44m12 0v-32h15v32" fill="#FB923C"/>
+    <path d="M511 325c0-46 37-83 83-83 37 0 68 24 79 58 9-5 19-8 30-8 34 0 61 27 61 61 0 33-27 60-61 60H523c-34 0-62-27-62-60 0-26 16-48 39-57" fill="#EAF6FF" stroke="#60A5FA" stroke-width="5"/>
+    <path d="M586 338h78m-39-39v78m-17-24 17-17 17 17" stroke="url(#blue)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="203" y="632" width="794" height="17" rx="8.5" fill="#E6EEF7"/>
+    <rect x="203" y="632" width="526" height="17" rx="8.5" fill="url(#blue)"/>
+    <circle cx="729" cy="640" r="13" fill="#fff" stroke="#2563EB" stroke-width="5"/>
+    <rect x="203" y="678" width="300" height="12" rx="6" fill="#D9E5F0"/>
+    <rect x="203" y="705" width="205" height="12" rx="6" fill="#D9E5F0"/>
+  </g>
+</svg>

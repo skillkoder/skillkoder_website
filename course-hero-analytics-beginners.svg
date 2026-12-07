@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <title>Beginner data analytics learning path illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="78" y1="65" x2="1098" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4EA"/>
+      <stop offset="1" stop-color="#ECF7F7"/>
+    </linearGradient>
+    <linearGradient id="path" x1="192" y1="670" x2="1034" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDBA74"/>
+      <stop offset=".55" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#0EA5A4"/>
+    </linearGradient>
+    <filter id="shadow" x="80" y="90" width="1040" height="730" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="17"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".14"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" rx="54" fill="url(#bg)"/>
+  <circle cx="1040" cy="130" r="120" fill="#FDBA74" opacity=".2"/>
+  <circle cx="180" cy="730" r="160" fill="#5EEAD4" opacity=".14"/>
+  <g filter="url(#shadow)">
+    <rect x="126" y="115" width="948" height="665" rx="36" fill="#fff" stroke="#F1E8E2" stroke-width="2"/>
+    <rect x="166" y="158" width="868" height="52" rx="16" fill="#FFF8F3"/>
+    <circle cx="195" cy="184" r="9" fill="#F97316"/>
+    <rect x="218" y="177" width="204" height="14" rx="7" fill="#92400E"/>
+    <rect x="886" y="174" width="118" height="20" rx="10" fill="#DCFCE7"/>
+    <path d="M244 610c112-96 198-142 304-125 106 18 174-15 252-119 67-89 127-77 205-146" stroke="#FDE7D5" stroke-width="24" stroke-linecap="round"/>
+    <path d="M244 610c112-96 198-142 304-125 106 18 174-15 252-119 67-89 127-77 205-146" stroke="url(#path)" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 0"/>
+    <circle cx="245" cy="610" r="43" fill="#fff" stroke="#F97316" stroke-width="8"/>
+    <circle cx="548" cy="485" r="43" fill="#fff" stroke="#FB923C" stroke-width="8"/>
+    <circle cx="800" cy="366" r="43" fill="#fff" stroke="#14B8A6" stroke-width="8"/>
+    <circle cx="1005" cy="220" r="43" fill="#fff" stroke="#0F766E" stroke-width="8"/>
+    <rect x="197" y="677" width="178" height="64" rx="18" fill="#FFF7ED" stroke="#FED7AA" stroke-width="2"/>
+    <path d="M220 696h27v25h-27zm35 0h27v25h-27zm35 0h27v25h-27z" fill="#FDBA74"/>
+    <rect x="221" y="684" width="24" height="7" rx="3.5" fill="#C2410C"/>
+    <rect x="477" y="535" width="188" height="64" rx="18" fill="#FFF7ED" stroke="#FED7AA" stroke-width="2"/>
+    <ellipse cx="517" cy="552" rx="20" ry="9" fill="#FDBA74"/>
+    <path d="M497 552v29c0 5 9 9 20 9s20-4 20-9v-29m-40 14c0 5 9 9 20 9s20-4 20-9" stroke="#C2410C" stroke-width="4"/>
+    <rect x="729" y="416" width="182" height="64" rx="18" fill="#F0FDFA" stroke="#99F6E4" stroke-width="2"/>
+    <path d="M752 463v-18h14v18m10 0v-30h14v30m10 0v-22h14v22m10 0v-38h14v38" fill="#2DD4BF"/>
+    <rect x="853" y="278" width="165" height="62" rx="18" fill="#F0FDFA" stroke="#99F6E4" stroke-width="2"/>
+    <path d="m881 310 18 16 31-33" stroke="#0F766E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="398" y="698" width="372" height="15" rx="7.5" fill="#E8EDF0"/>
+    <rect x="398" y="698" width="256" height="15" rx="7.5" fill="#FB923C"/>
+    <rect x="398" y="727" width="224" height="12" rx="6" fill="#E8EDF0"/>
+  </g>
+</svg>
