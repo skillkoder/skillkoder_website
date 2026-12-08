@@ -58,6 +58,7 @@ Each link below points to a clean markdown version of the page. The HTML version
 - [Azure Data Factory Pipeline: A Beginner's Walkthrough](https://skillkoder.com/blog/azure-data-factory-pipeline-beginners/index.md): Understand the building blocks of an Azure Data Factory pipeline and how to plan, test and monitor a simple data movement workflow.
 - [Azure Data Engineering and Microsoft Fabric: Building the Future of Modern Data Analytics](https://skillkoder.com/blog/azure-data-engineering-microsoft-fabric/index.md): Explore Azure data engineering and Microsoft Fabric, including core services, OneLake, Lakehouse architecture, practical skills and career paths.
 - [Prompt Engineering for Work: A Practical Framework](https://skillkoder.com/blog/prompt-engineering-practical-framework/index.md): A grounded prompt engineering framework for everyday work: define the task, provide context, set constraints, check the output and protect sensitive data.
+- [Microsoft Fabric vs Azure Databricks: Which Should You Learn?](https://skillkoder.com/blog/microsoft-fabric-vs-azure-databricks/index.md): Compare Microsoft Fabric and Azure Databricks, including tools, storage, pricing, Power BI integration, and which platform to learn first.
 
 ## About, placement and contact
 
