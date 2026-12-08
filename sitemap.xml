@@ -195,6 +195,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://skillkoder.com/blog/category/azure-data-engineering/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://skillkoder.com/blog/what-is-data-analytics/</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -227,6 +232,36 @@
   <url>
     <loc>https://skillkoder.com/blog/what-is-generative-ai/</loc>
     <lastmod>2026-08-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skillkoder.com/blog/sql-for-data-analytics-beginners/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skillkoder.com/blog/python-for-data-science-what-to-learn-first/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skillkoder.com/blog/azure-data-factory-pipeline-beginners/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skillkoder.com/blog/azure-data-engineering-microsoft-fabric/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skillkoder.com/blog/prompt-engineering-practical-framework/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

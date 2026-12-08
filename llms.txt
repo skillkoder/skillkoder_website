@@ -53,6 +53,11 @@ Each link below points to a clean markdown version of the page. The HTML version
 - [Skills Required to Become a Data Analyst](https://skillkoder.com/blog/skills-required-to-become-a-data-analyst/index.md): The technical and non-technical skills employers actually screen for in data analyst hiring, how deep to go in each, and the ones that are overrated.
 - [Data Science Roadmap for Beginners](https://skillkoder.com/blog/data-science-roadmap-for-beginners/index.md): A realistic, ordered path into data science — what to learn, in what order, what to skip, and the mistakes that cost beginners months.
 - [What is Generative AI? Explained Simply](https://skillkoder.com/blog/what-is-generative-ai/index.md): A clear, non-hyped explanation of how generative AI works, why models hallucinate, what they are genuinely good and bad at, and what it means for your career.
+- [SQL for Data Analytics: A Practical Beginner's Guide](https://skillkoder.com/blog/sql-for-data-analytics-beginners/index.md): Learn the SQL foundations analysts use every day: filtering, grouping, joins, NULL handling and how to check that a query result makes sense.
+- [Python for Data Science: What to Learn First](https://skillkoder.com/blog/python-for-data-science-what-to-learn-first/index.md): A focused Python learning path for data science beginners, from core language concepts to pandas, visualisation and a first reproducible project.
+- [Azure Data Factory Pipeline: A Beginner's Walkthrough](https://skillkoder.com/blog/azure-data-factory-pipeline-beginners/index.md): Understand the building blocks of an Azure Data Factory pipeline and how to plan, test and monitor a simple data movement workflow.
+- [Azure Data Engineering and Microsoft Fabric: Building the Future of Modern Data Analytics](https://skillkoder.com/blog/azure-data-engineering-microsoft-fabric/index.md): Explore Azure data engineering and Microsoft Fabric, including core services, OneLake, Lakehouse architecture, practical skills and career paths.
+- [Prompt Engineering for Work: A Practical Framework](https://skillkoder.com/blog/prompt-engineering-practical-framework/index.md): A grounded prompt engineering framework for everyday work: define the task, provide context, set constraints, check the output and protect sensitive data.
 
 ## About, placement and contact
 
