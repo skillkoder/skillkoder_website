@@ -179,9 +179,9 @@ Career guide: https://skillkoder.com/careers/data-analyst/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## Frequently asked questions

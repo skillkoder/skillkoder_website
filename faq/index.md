@@ -12,7 +12,7 @@ Our programs are built for final-year students, recent graduates and working pro
 
 ### Is coding experience required to start?
 
-No. The Data Analytics program begins with Excel and SQL before introducing Python, so complete beginners can follow from the first session. The Data Science, Generative AI and Azure Data Engineering programs assume basic Python comfort, which the Data Analytics track or a short pre-course module will give you.
+No. The Data Analytics program begins with Excel and SQL before introducing Python, so complete beginners can follow from the first session. The Generative AI program also starts from zero: its first module teaches Python fundamentals. The Data Science and Azure Data Engineering programs assume basic Python comfort, which the Data Analytics track or a short pre-course module will give you.
 
 ### Are classes live or pre-recorded?
 

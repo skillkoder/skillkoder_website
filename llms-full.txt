@@ -197,9 +197,9 @@ Career guide: https://skillkoder.com/careers/data-analyst/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## Frequently asked questions
@@ -437,9 +437,9 @@ Career guide: https://skillkoder.com/careers/data-scientist/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## Frequently asked questions
@@ -489,7 +489,7 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 # Generative AI Course Online: LLMs, Prompt Engineering and AI Agents
 
-> SkillKoder's Generative AI course is a live, instructor-led online program that teaches you to build with large language models. It covers statistics and machine learning foundations, deep learning, prompt engineering, transformer architecture, Hugging Face, LangChain and building AI agents, with hands-on projects and placement assistance. It assumes basic Python comfort, and you can attend a free demo class first.
+> SkillKoder's Generative AI course is a 3-month, live, instructor-led online program. It starts with Python and machine learning, then covers transformers and LLMs, prompt engineering, LLM APIs, embeddings and vector databases, RAG, LangChain, AI agents with LangGraph, fine-tuning, multimodal AI, evaluation and deployment, ending in a capstone project. No prior coding is required, the fee is ₹15,000, and you can attend a free demo class first.
 
 Canonical page: https://skillkoder.com/generative-ai/  
 Last updated: 9 December 2026  
@@ -499,10 +499,10 @@ Provider: SkillKoder (https://skillkoder.com/)
 
 - **Format:** Live online, instructor-led. Every session recorded.
 - **Level:** Beginner to advanced
-- **Starting point:** Basic Python comfort. Statistics, ML and deep-learning foundations are taught first.
-- **Listed program length:** 8 weeks. Pace varies by batch, so confirm the current schedule.
-- **Tools:** Python, Hugging Face Transformers, PyTorch, TensorFlow, LangChain, OpenAI API clients, ChatGPT
-- **Roles you can target:** AI Developer, Prompt Engineering Specialist, AI Application Engineer
+- **Starting point:** No prior coding required. Python is taught from the fundamentals in Module 1; any coding exposure helps you move faster.
+- **Listed program length:** 3 months. Weekday and weekend batches move at different paces, so confirm the schedule of your batch.
+- **Tools:** Python, OpenAI, Claude, Gemini, LangChain, LangGraph, LlamaIndex, Hugging Face, vector databases, FastAPI, Docker and more (24 in total)
+- **Roles you can target:** Generative AI Engineer, AI Application Developer, LLM Engineer, Prompt Engineer, AI Automation Engineer
 - **Certificate:** Course completion certificate
 - **Career support:** Resume and LinkedIn review, portfolio guidance, mock interviews. Assistance, not a guaranteed job.
 - **Course fee:** ₹15,000. Confirm any taxes and exactly what is included before you pay.
@@ -544,9 +544,9 @@ Hugging Face, LangChain and OpenAI API clients, used to build working AI applica
 
 Instructor-led sessions you can interrupt, recorded for revision, with a mentor between sessions.
 
-### Weights and Biases, Docker, Git
+### Deploy, not just demo
 
-Experiment tracking and reproducible environments, so your projects look like engineering work.
+FastAPI, Streamlit and Docker, with cloud deployment on Azure AI and Amazon Bedrock, so your projects run outside a notebook.
 
 ### Placement assistance
 
@@ -556,63 +556,193 @@ Resume, portfolio and interview preparation alongside the course. Assistance, no
 
 ### Good fit if
 
+- Graduates and freshers who want a structured path into AI roles, with or without prior coding
 - Developers and analysts who want to build applications on large language models
-- Graduates and career switchers with basic Python who want a path into AI roles
 - Professionals who use AI tools daily and want to understand and build what is underneath
-- Learners who want AI agents and LLM applications in their portfolio
+- Learners who want RAG applications, AI agents and a deployed project in their portfolio
 
 ### Look elsewhere if
 
-- You have never written code. Begin with the Data Analytics program, then come back
-- You only want a quick tour of AI tools without building anything
+- You only want a quick tour of AI tools without building anything. The Prompt Engineering course is the closer match
 - You want a pure statistics and modelling route. Data Science is the closer match
+- You cannot set aside regular weekly time for three months of classes and projects
 
 ## Generative AI course curriculum
 
-Four modules take you from statistics and machine learning through deep learning to large language models and AI agents.
+Sixteen modules over three months take you from Python and machine learning through LLMs, RAG and AI agents to fine-tuning, deployment and a capstone project.
 
-### 1. Statistics and machine learning foundations
+### 1. Python Programming for AI
 
-The reasoning that every later module relies on.
+The language every later module is written in, taught from the fundamentals.
 
-- Introduction to statistics for AI and data science
-- Descriptive statistics
-- Probability basics
-- Inferential statistics
-- Exploratory data analysis (EDA)
-- Statistical foundations for machine learning
-- Introduction to machine learning
-- Supervised learning
-- Unsupervised learning
-- Model evaluation and optimisation
-- Feature engineering
+- Python fundamentals
+- Variables, data types and functions
+- Object-oriented programming
+- NumPy and Pandas
+- JSON and API integration
+- Python mini project
 
-### 2. Deep learning and NLP
+### 2. Artificial Intelligence and Machine Learning
 
-How neural networks learn, and how they work with language.
+How machines learn from data, and how to tell whether a model is any good.
 
-- Neural networks basics
-- Artificial neural networks (ANNs)
-- Convolutional neural networks (CNNs)
-- Natural language processing (NLP)
-- Recurrent neural networks (RNNs)
+- AI, ML and deep learning fundamentals
+- Supervised and unsupervised learning
+- Data preprocessing
+- Model evaluation
+- Practical ML applications
 
-### 3. Generative AI and large language models
+### 3. Generative AI Fundamentals
 
-How modern language models work, and how to direct them reliably.
+What generative models are, what they can create and where they are used.
 
-- Introduction to generative AI
-- Prompt engineering
-- Transformer architecture, LLMs and other generative models
-- Tools and frameworks
+- Introduction to Generative AI
+- Generative vs discriminative models
+- Text, image, audio and code generation
+- Business applications
+- Responsible AI
 
-### 4. AI agents
+### 4. NLP and Transformer Architecture
 
-Moving from a single prompt to systems that plan and use tools.
+How machines process language, and the architecture behind modern LLMs.
 
-- Introduction to AI agents
-- AI agent frameworks
-- Building AI agents
+- Natural language processing
+- Tokenization
+- Word embeddings
+- Attention mechanism
+- Transformer architecture
+- BERT and GPT models
+
+### 5. Large Language Models (LLMs)
+
+How LLMs work, how to choose one, and where they fail.
+
+- How LLMs work
+- Pre-training and fine-tuning
+- Context windows and tokens
+- Open and proprietary models
+- Model selection
+- LLM limitations
+
+### 6. Prompt Engineering
+
+Writing prompts that produce reliable, parseable output, and measuring it.
+
+- Zero-shot and few-shot prompting
+- Context-based prompting
+- Prompt templates
+- Structured outputs
+- Prompt optimization and evaluation
+
+### 7. Generative AI APIs
+
+Calling OpenAI, Claude and Gemini from code, safely and affordably.
+
+- OpenAI API
+- Claude API
+- Gemini API
+- Authentication and API integration
+- Error handling
+- Token and cost management
+
+### 8. Embeddings and Vector Databases
+
+Turning text into vectors and searching by meaning.
+
+- Text embeddings
+- Semantic similarity
+- Document chunking
+- FAISS
+- ChromaDB
+- Pinecone
+- Vector search
+
+### 9. Retrieval-Augmented Generation (RAG)
+
+Answering questions from your own documents, with sources.
+
+- RAG architecture
+- Document loading and processing
+- Embedding pipelines
+- Retrieval and reranking
+- Document-based chatbots
+- Advanced RAG evaluation
+
+### 10. LangChain and LlamaIndex
+
+The frameworks used to assemble real LLM applications.
+
+- Chains and prompt templates
+- Document loaders
+- Retrievers
+- Output parsers
+- Conversation memory
+- LLM application development
+
+### 11. Agentic AI and AI Agents
+
+Systems that plan, call tools and work through multi-step tasks.
+
+- AI agents and autonomous workflows
+- Tool calling
+- Planning and state management
+- LangGraph
+- Multi-agent systems
+- Human approval workflows
+- Model Context Protocol (MCP)
+
+### 12. LLM Fine-Tuning
+
+Adapting a model to your task, and knowing when not to.
+
+- Fine-tuning fundamentals
+- Training dataset preparation
+- Hugging Face
+- PEFT
+- LoRA and QLoRA
+- Fine-tuning vs RAG
+
+### 13. Multimodal Generative AI
+
+Working beyond text: images, vision and speech.
+
+- Text-to-image generation
+- Vision language models
+- Image understanding
+- Audio and speech applications
+- Multimodal use cases
+
+### 14. LLM Evaluation and Responsible AI
+
+Proving an AI application works, and keeping it safe.
+
+- Hallucination detection
+- Output evaluation
+- Prompt injection protection
+- AI guardrails
+- Data privacy
+- Cost and latency evaluation
+
+### 15. LLMOps and Cloud Deployment
+
+Shipping an AI application and keeping it running.
+
+- FastAPI
+- Streamlit
+- Docker
+- Cloud deployment fundamentals
+- Monitoring and logging
+- Azure OpenAI and Amazon Bedrock
+
+### 16. Capstone Project and Career Preparation
+
+One end-to-end application, documented and ready for interviews.
+
+- End-to-end Generative AI application
+- GitHub portfolio
+- Project documentation
+- Resume preparation
+- Technical interview preparation
 
 ## Tools you will learn
 
@@ -621,26 +751,59 @@ Moving from a single prompt to systems that plan and use tools.
 - [PyTorch](https://skillkoder.com/tools/#pytorch)
 - [TensorFlow](https://skillkoder.com/tools/#tensorflow)
 - [ChatGPT & prompt engineering](https://skillkoder.com/tools/#chatgpt)
+- Google Colab
+- GitHub
+- OpenAI
+- Claude
+- Gemini
+- Azure AI
+- Amazon Bedrock
 - LangChain
-- OpenAI API clients
-- Weights and Biases
-- Jupyter Notebooks
+- LangGraph
+- LlamaIndex
+- CrewAI
+- MCP
+- Pinecone
+- FAISS
+- ChromaDB
+- FastAPI
+- Streamlit
 - Docker
-- Git and GitHub
+- n8n
 
 ## What you build
 
-### A prompt-engineered application
+### AI Customer Support Chatbot
 
-Structured prompts with outputs you can parse, tested against inputs you did not design for.
+A chatbot that understands customer questions and gives relevant answers. Technologies: Python, OpenAI API, LangChain.
 
-### A model built with Hugging Face
+### Chat with PDF (RAG application)
 
-Load, adapt and evaluate a pretrained transformer on a task you choose.
+An assistant that answers questions from uploaded documents and cites its sources. Technologies: LangChain, FAISS, LLM APIs.
 
-### An AI agent
+### AI Resume Analyzer
 
-An agent built with a framework such as LangChain that plans steps and calls tools to finish a task.
+Compares resumes with job descriptions and suggests skill gaps to close. Technologies: Python, NLP, LLMs.
+
+### AI Content Generation Platform
+
+A tool that drafts and refines blogs, emails and marketing content. Technologies: Prompt engineering, Gemini, Streamlit.
+
+### AI Research Assistant
+
+An agent that gathers, organises and summarises information. Technologies: LangGraph, LLM APIs.
+
+### Business Process Automation
+
+An AI workflow that handles repetitive business tasks with human approval. Technologies: AI agents, APIs, n8n.
+
+### Intelligent Knowledge Base
+
+A searchable AI assistant over an organisation's own data. Technologies: RAG, vector databases, embeddings.
+
+### End-to-End AI Capstone
+
+A complete Generative AI application you develop, evaluate and deploy. Technologies: Python, FastAPI, Docker, LLMs.
 
 Exact project briefs are shared in the demo class and the counselling call.
 
@@ -648,9 +811,12 @@ Exact project briefs are shared in the demo class and the counselling call.
 
 Demand is growing as companies move generative AI projects from experiment into production, but standalone prompt-engineer titles are still uncommon. Most roles want an engineer who is also fluent with these models. We do not publish salary figures we cannot source.
 
-- **AI Developer**: Builds applications on top of large language models — retrieval, structured prompting, evaluation and the plumbing around them.
-- **Prompt Engineering Specialist**: Designs and tests the prompts and guardrails that make an LLM behave consistently across thousands of real inputs.
-- **AI Application Engineer**: Ships user-facing AI features, owning the trade-offs between model quality, latency and cost.
+- **Generative AI Engineer**
+- **AI Application Developer**
+- **LLM Engineer**
+- **Prompt Engineer**
+- **Agentic AI Developer**
+- **AI Automation Engineer**
 
 Career guide: https://skillkoder.com/careers/ai-engineer/
 
@@ -667,9 +833,9 @@ Career guide: https://skillkoder.com/careers/ai-engineer/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## Frequently asked questions
@@ -688,19 +854,19 @@ Demand is growing quickly for AI developers and prompt engineering specialists a
 
 ### Do I need to know coding for the Generative AI course?
 
-Basic Python comfort is assumed. The program builds statistics, machine learning and deep learning foundations first, then moves to large language models and agents.
+No prior coding is required. Module 1 teaches Python from the fundamentals, then the program builds machine learning and deep learning foundations before moving to large language models, RAG and agents. Any coding exposure helps you move faster.
 
 ### Is this a ChatGPT course only?
 
-No. ChatGPT is one of the tools, but the program covers how transformers and large language models work, Hugging Face Transformers, LangChain, OpenAI API clients and building AI agents.
+No. ChatGPT is one of 24 tools. The program covers how transformers and LLMs work, the OpenAI, Claude and Gemini APIs, vector databases, RAG, LangChain, LlamaIndex, LangGraph agents, fine-tuning, multimodal AI and deployment.
 
 ### Will I build AI agents?
 
-Yes. The final module introduces AI agents and agent frameworks and has you build agents that plan and use tools.
+Yes. Module 11 covers AI agents, tool calling, planning, LangGraph, multi-agent systems, human approval workflows and the Model Context Protocol (MCP), and the projects include an AI research assistant and a business automation workflow.
 
 ### How long is the Generative AI course?
 
-The program is listed at 8 weeks. Pace differs between weekday and weekend batches, so confirm the schedule of the batch you are considering during a free demo class.
+Three months, across 16 modules. Weekday and weekend batches move at different paces, so confirm the schedule of the batch you are considering during a free demo class.
 
 ### What is the fee for the Generative AI course?
 
@@ -883,9 +1049,9 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## Frequently asked questions
@@ -1086,9 +1252,9 @@ Career guide: https://skillkoder.com/careers/data-analyst/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## Power BI in depth
@@ -1303,9 +1469,9 @@ Career guide: https://skillkoder.com/careers/data-analyst/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## The beginner's guide in depth
@@ -1528,9 +1694,9 @@ Career guide: https://skillkoder.com/careers/data-scientist/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## Data Science with Python in depth
@@ -1756,9 +1922,9 @@ Career guide: https://skillkoder.com/careers/ai-engineer/
 |   | Data Analytics | Data Science | Generative AI | Azure Data Engineering |
 | --- | --- | --- | --- | --- |
 | The question it answers | What happened, and why? | What will happen, and what should we do? | How do we build products on top of language models? | How does data get to where analysts can use it? |
-| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | Basic Python comfort assumed; statistics and ML foundations taught first. | Basic Python comfort; Azure fundamentals taught first. |
-| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, Hugging Face, LangChain, OpenAI API clients | Azure Data Factory, Databricks, Synapse, Data Lake |
-| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | AI Developer, Prompt Engineering Specialist, AI Application Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
+| Where you start | No coding needed. Begins with Excel and SQL. | Basic Python comfort assumed. | No coding needed. Python taught from the fundamentals. | Basic Python comfort; Azure fundamentals taught first. |
+| Main tools | Excel, SQL, Power BI, Tableau, Python | Python, scikit-learn, TensorFlow, PyTorch | Python, OpenAI/Claude/Gemini APIs, LangChain, LangGraph, vector databases | Azure Data Factory, Databricks, Synapse, Data Lake |
+| Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
 ## Prompt engineering in depth
@@ -2151,7 +2317,7 @@ Our programs are built for final-year students, recent graduates and working pro
 
 ### Is coding experience required to start?
 
-No. The Data Analytics program begins with Excel and SQL before introducing Python, so complete beginners can follow from the first session. The Data Science, Generative AI and Azure Data Engineering programs assume basic Python comfort, which the Data Analytics track or a short pre-course module will give you.
+No. The Data Analytics program begins with Excel and SQL before introducing Python, so complete beginners can follow from the first session. The Generative AI program also starts from zero: its first module teaches Python fundamentals. The Data Science and Azure Data Engineering programs assume basic Python comfort, which the Data Analytics track or a short pre-course module will give you.
 
 ### Are classes live or pre-recorded?
 
