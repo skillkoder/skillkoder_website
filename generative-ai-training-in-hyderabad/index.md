@@ -141,29 +141,77 @@ Bring a problem you have actually tried to solve with ChatGPT and could not get 
 
 ## Frequently asked questions
 
-### Do I need coding experience for Generative AI training?
-
-Basic Python, yes. The concepts are approachable without it, but building retrieval, evaluation sets and a working application requires writing code — and it is the building that makes the skill employable.
-
-### Is there a classroom in Hyderabad for these classes?
-
-No. All sessions are live and online. We are based in Hyderabad, which shapes our batch timings and our knowledge of local hiring, but you attend remotely.
-
-### Will this training be obsolete when the next model is released?
-
-Specific prompt tricks, yes — many already are. Evaluation discipline, retrieval design and reasoning about failure modes have survived every model generation so far, and the course is weighted toward that durable half deliberately.
-
 ### What is Generative AI?
 
 Generative AI is artificial intelligence that creates new content (text, code, images or audio) by learning patterns from large amounts of existing data. Tools such as ChatGPT are built on large language models, a type of generative AI that works with text.
+
+### What is a Generative AI course?
+
+A Generative AI course teaches how models such as ChatGPT work and how to build applications with them: prompt engineering, connecting models to your own data with retrieval (RAG), and building AI agents. A good course ends with a working project you can show, not just a certificate.
+
+### Which is the best Generative AI course in Hyderabad?
+
+The best course is the one that fits your starting point and ends with work you can demonstrate. Compare courses on four things: whether classes are live, whether you build and evaluate a real application, how clearly fees and placement terms are stated, and whether you can attend a free demo first. SkillKoder offers all four, and the demo class lets you judge for yourself.
 
 ### Can beginners learn Generative AI?
 
 Yes, if you have basic Python. The course teaches statistics, machine learning and deep learning foundations before large language models. If you have never coded, start with a beginner data program first.
 
+### Do I need coding experience for Generative AI training?
+
+Basic Python, yes. The concepts are approachable without it, but building retrieval, evaluation sets and a working application requires writing code — and it is the building that makes the skill employable.
+
 ### Can non-IT students or freshers join the Generative AI course?
 
 Yes, provided you are comfortable with basic Python. Your degree matters less than being able to write and debug simple programs. Talk to a career expert if you are unsure whether you are ready.
+
+### What are the prerequisites for Generative AI training?
+
+Basic Python: variables, loops, functions and reading simple code. No prior machine learning is needed, because statistics, machine learning and deep learning foundations are taught before large language models.
+
+### What topics are covered in the Generative AI syllabus?
+
+Statistics and machine learning foundations, deep learning and NLP, transformer architecture and large language models, prompt engineering, retrieval-augmented generation (RAG) with embeddings and vector search, Hugging Face and LangChain, AI agents, and evaluating whether an AI application actually works. The [full syllabus](https://skillkoder.com/generative-ai/) lists every module.
+
+### Will I learn Python in the Generative AI course?
+
+You use Python throughout, including pandas, NumPy and the AI libraries. The course assumes basic Python when you join rather than teaching it from zero, so brush up on the fundamentals first if you have never written Python.
+
+### What is an LLM in Generative AI?
+
+A large language model (LLM) is a model trained on very large amounts of text to predict the next word. That simple objective, at scale, lets it answer questions, summarise, write and generate code. GPT, Claude and Gemini are LLMs.
+
+### What is prompt engineering?
+
+Prompt engineering is writing the instructions, context and examples that get reliable output from a language model, and testing that the output stays correct across many real inputs. It is a core skill in the course and the focus of the separate [Prompt Engineering course](https://skillkoder.com/prompt-engineering/).
+
+### What is RAG in Generative AI?
+
+Retrieval-augmented generation (RAG) finds the passages in your own documents that are relevant to a question and gives them to the language model along with it. The model then answers from that material, which makes answers more current and lets you cite sources.
+
+### What is Agentic AI?
+
+Agentic AI is a system in which a language model plans the steps of a task and uses tools, such as search, code execution or business APIs, to carry them out, checking results as it goes. The course finishes with building AI agents using agent frameworks.
+
+### What is the difference between Generative AI and Agentic AI?
+
+Generative AI produces content in response to a prompt. Agentic AI uses a generative model to plan several steps and take actions, such as searching, running code or calling an API, to complete a task. The course covers both, finishing with building AI agents.
+
+### What tools are used in Generative AI training?
+
+Python, OpenAI API clients and ChatGPT, LangChain, Hugging Face Transformers, PyTorch and TensorFlow, Weights and Biases, Jupyter Notebooks, Docker, and Git and GitHub.
+
+### What is the difference between RAG and fine-tuning?
+
+RAG gives the model relevant documents at the moment it answers, so its knowledge is current and answers can cite sources. Fine-tuning further trains the model on your examples to change its behaviour or style. Use RAG for knowledge, fine-tuning for behaviour, and start with prompting and RAG because they are cheaper to change.
+
+### Do I need a GPU to learn Generative AI?
+
+No. Most of the work calls hosted models through APIs, and exercises with open models can run on free cloud notebooks. A powerful local GPU is not required.
+
+### Will this training be obsolete when the next model is released?
+
+Specific prompt tricks, yes — many already are. Evaluation discipline, retrieval design and reasoning about failure modes have survived every model generation so far, and the course is weighted toward that durable half deliberately.
 
 ### How long is the Generative AI course?
 
@@ -173,21 +221,21 @@ The program is listed at 8 weeks. Weekday and weekend batches move at different 
 
 The Generative AI course fee is ₹15,000, the same for learners in Hyderabad and elsewhere because classes are online. Confirm any applicable taxes and exactly what is included before you pay.
 
+### Is Generative AI training available online?
+
+Yes. Every class is live, instructor-led and online, so you can join from Hyderabad, anywhere in India or abroad. Batches are timed in IST.
+
+### Is there a classroom in Hyderabad for these classes?
+
+No. All sessions are live and online. We are based in Hyderabad, which shapes our batch timings and our knowledge of local hiring, but you attend remotely.
+
 ### Are weekend batches and recordings available?
 
 Yes. Batches run in early-morning, evening and weekend IST slots, and every live session is recorded so you can catch up or revise.
 
-### What is RAG in Generative AI?
+### Can I attend a free Generative AI demo class?
 
-Retrieval-augmented generation (RAG) finds the passages in your own documents that are relevant to a question and gives them to the language model along with it. The model then answers from that material, which makes answers more current and lets you cite sources.
-
-### What is the difference between Generative AI and Agentic AI?
-
-Generative AI produces content in response to a prompt. Agentic AI uses a generative model to plan several steps and take actions, such as searching, running code or calling an API, to complete a task. The course covers both, finishing with building AI agents.
-
-### Do I need a GPU to learn Generative AI?
-
-No. Most of the work calls hosted models through APIs, and exercises with open models can run on free cloud notebooks. A powerful local GPU is not required.
+Yes. Book a free demo class before paying anything. Bring a problem you have tried to solve with ChatGPT; it makes the session more useful.
 
 ### Will I work on real Generative AI projects?
 
@@ -201,6 +249,14 @@ Yes, a SkillKoder course completion certificate. What employers weigh more heavi
 
 Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technical interview preparation. It is career support, not a guaranteed job.
 
-### Can I attend a free Generative AI demo class?
+### What jobs can I apply for after learning Generative AI?
 
-Yes. Book a free demo class before paying anything. Bring a problem you have tried to solve with ChatGPT; it makes the session more useful.
+AI Developer, AI Application Engineer, Generative AI or LLM Engineer, and Prompt Engineering Specialist. Many openings are developer roles that list LLM, RAG or agent experience as a requirement rather than carrying "Generative AI" in the title.
+
+### Is Generative AI a good career for freshers?
+
+It can be, with the right expectations. Companies are moving generative AI from experiment into production, but entry-level openings expect solid programming and a project you can explain in depth. A fresher with one well-built, evaluated application stands out more than one with several certificates.
+
+### Can I get a job after completing the Generative AI course?
+
+The course gives you the skills, a portfolio project and placement assistance, but no course can guarantee a job. Results depend on your prior experience, programming ability, the quality of your project and the effort you put into applications and interviews.
