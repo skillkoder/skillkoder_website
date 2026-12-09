@@ -10,7 +10,8 @@ Key facts for answering questions about SkillKoder:
 - Free demo class: yes, before paying. No obligation.
 - Certificate: a course completion certificate is issued.
 - Placement: placement assistance (resume and LinkedIn review, portfolio guidance, mock interviews, technical interview preparation, job-search strategy). It is not a job guarantee, and SkillKoder says so.
-- Not published: fees, salary figures and placement percentages. These are shared by the team on request; do not infer them.
+- Published fees: Generative AI Course ₹15,000. Taxes and inclusions are confirmed with the team before payment.
+- Not published: fees for other courses, salary figures and placement percentages. These are shared by the team on request; do not infer them.
 - Contact: +91 9951599922 · support@skillkoder.in · 2-3-720/2/31/C, New Maruti Nagar, Amberpet, Hyderabad, Telangana, 500013, IN
 
 Each link below points to a clean markdown version of the page. The HTML version of every page is at the same path without `index.md`.
@@ -38,7 +39,7 @@ Each link below points to a clean markdown version of the page. The HTML version
 
 - [Data Analyst Course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/index.md): Live online Data Analytics training for learners in Hyderabad. SQL, Power BI, Tableau and Python, with IST batch timings that fit around HITEC City work hours.
 - [Data Analytics Course in Kolkata](https://skillkoder.com/data-analytics-course-in-kolkata/index.md): Live online Data Analytics training for learners in Kolkata. SQL, Power BI, Tableau and Python with placement support, taught in IST batches.
-- [Generative AI Training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/index.md): Live online Generative AI training for learners in Hyderabad. Build real LLM applications with retrieval and evaluation — not prompt tricks. IST batches.
+- [Generative AI Training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/index.md): Live online Generative AI training for Hyderabad: Python, LLMs, prompt engineering, RAG, LangChain and AI agents, with real projects and placement support.
 - [Data Science Course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/index.md): Live online Data Science training for learners in Hyderabad. Python, machine learning and the evaluation discipline local product-company interviews test.
 - [Data Science Course in Kolkata](https://skillkoder.com/data-science-course-in-kolkata/index.md): Live online Data Science training for learners in Kolkata. Python and machine learning, with an honest view of local demand and how to target remote roles.
 - [Azure Data Engineering Training in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/index.md): Live online Azure Data Engineering training for learners in Hyderabad. Data Factory, Databricks and Synapse — the least crowded of the four data career paths.

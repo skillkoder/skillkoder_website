@@ -3,7 +3,7 @@
 > SkillKoder's Generative AI course is a live, instructor-led online program that teaches you to build with large language models. It covers statistics and machine learning foundations, deep learning, prompt engineering, transformer architecture, Hugging Face, LangChain and building AI agents, with hands-on projects and placement assistance. It assumes basic Python comfort, and you can attend a free demo class first.
 
 Canonical page: https://skillkoder.com/generative-ai/  
-Last updated: 6 December 2026  
+Last updated: 9 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 ## Generative AI Course at a glance
@@ -16,6 +16,7 @@ Provider: SkillKoder (https://skillkoder.com/)
 - **Roles you can target:** AI Developer, Prompt Engineering Specialist, AI Application Engineer
 - **Certificate:** Course completion certificate
 - **Career support:** Resume and LinkedIn review, portfolio guidance, mock interviews. Assistance, not a guaranteed job.
+- **Course fee:** ₹15,000. Confirm any taxes and exactly what is included before you pay.
 - **Try it first:** Free demo class
 
 ## Why using ChatGPT is not the same as a career in AI
@@ -211,6 +212,10 @@ Yes. The final module introduces AI agents and agent frameworks and has you buil
 ### How long is the Generative AI course?
 
 The program is listed at 8 weeks. Pace differs between weekday and weekend batches, so confirm the schedule of the batch you are considering during a free demo class.
+
+### What is the fee for the Generative AI course?
+
+The Generative AI course fee is ₹15,000. Confirm any applicable taxes and exactly what the fee includes with the team before you pay, and attend the free demo class first.
 
 ### Does the Generative AI course include placement assistance?
 
