@@ -840,41 +840,125 @@ Career guide: https://skillkoder.com/careers/ai-engineer/
 
 ## Frequently asked questions
 
-### Who should join the Generative AI course?
+### What is Generative AI?
 
-It suits both beginners curious about AI tools and working professionals who want to build applications on top of large language models.
+Generative AI is a type of artificial intelligence that creates content such as text, code, images or audio. A model learns patterns from training data and uses them to produce an output in response to an input such as a prompt.
 
-### Will I learn prompt engineering?
+### What is a Generative AI course?
 
-Yes. Prompt engineering is covered as a practical discipline alongside model behaviour, evaluation and building real AI applications.
+A Generative AI course teaches you to use generative models and build applications with them. SkillKoder's course covers Python, large language models, prompt engineering, retrieval, agents and deployment.
 
-### Are there career opportunities in Generative AI in India?
+### Which is the best Generative AI course in Hyderabad?
 
-Demand is growing quickly for AI developers and prompt engineering specialists as companies move generative AI projects from experiment into production.
+The best course depends on your starting level, schedule and goals. If you want live online training with Python fundamentals, LLM application development and a capstone project, you can evaluate SkillKoder's course in a free demo class.
 
-### Do I need to know coding for the Generative AI course?
+### Can beginners learn Generative AI?
 
-No prior coding is required. Module 1 teaches Python from the fundamentals, then the program builds machine learning and deep learning foundations before moving to large language models, RAG and agents. Any coding exposure helps you move faster.
+Yes. Beginners can start with prompts and simple model outputs, then learn Python and APIs to build applications. SkillKoder's course starts with Python fundamentals.
 
-### Is this a ChatGPT course only?
+### Is coding required to learn Generative AI?
 
-No. ChatGPT is one of 24 tools. The program covers how transformers and LLMs work, the OpenAI, Claude and Gemini APIs, vector databases, RAG, LangChain, LlamaIndex, LangGraph agents, fine-tuning, multimodal AI and deployment.
+You can start using generative AI tools without coding. Building applications usually involves programming. SkillKoder teaches Python from the basics, so you can join without prior coding experience.
 
-### Will I build AI agents?
+### Can non-IT students join a Generative AI course?
 
-Yes. Module 11 covers AI agents, tool calling, planning, LangGraph, multi-agent systems, human approval workflows and the Model Context Protocol (MCP), and the projects include an AI research assistant and a business automation workflow.
+Yes. Students from non-IT backgrounds can join SkillKoder's course. Plan to practise Python and work through the programming exercises as you move into application development.
 
-### How long is the Generative AI course?
+### Can freshers learn Generative AI?
 
-Three months, across 16 modules. Weekday and weekend batches move at different paces, so confirm the schedule of the batch you are considering during a free demo class.
+Yes. Freshers can start with Python, machine learning basics and prompts, then build portfolio projects that show how they use and evaluate AI models.
 
-### What is the fee for the Generative AI course?
+### What are the prerequisites for Generative AI training?
 
-The Generative AI course fee is ₹15,000. Confirm any applicable taxes and exactly what the fee includes with the team before you pay, and attend the free demo class first.
+SkillKoder requires no prior coding experience. The course starts with Python fundamentals, and some familiarity with coding can help you move through the early exercises faster.
 
-### Does the Generative AI course include placement assistance?
+### What topics are covered in the Generative AI syllabus?
 
-Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technical interview preparation. It is career support, not a guaranteed job offer.
+The syllabus covers Python, machine learning, transformers, LLMs, prompt engineering, model APIs, embeddings, vector databases, RAG, AI agents, fine-tuning, multimodal AI, evaluation and deployment. The course ends with a capstone project.
+
+### Will I learn Python in the Generative AI course?
+
+Yes. Module 1 teaches Python fundamentals. Later modules use Python to call model APIs and build AI applications.
+
+### What is an LLM in Generative AI?
+
+An LLM, or large language model, learns language patterns from large amounts of training data. It can answer questions, summarise documents, write code and perform other language tasks.
+
+### What is prompt engineering?
+
+Prompt engineering is the practice of writing and testing instructions, context and examples to guide a model?s output. A prompt can specify the task, the constraints and the format you want.
+
+### What is RAG in Generative AI?
+
+Retrieval-augmented generation, or RAG, retrieves relevant information from a source such as a document collection and gives it to the model as context before the model answers.
+
+### What is Agentic AI?
+
+Agentic AI describes systems that can work toward a goal over multiple steps. An agent can choose an action, call a tool and use the result to decide what to do next, within the limits set by the application.
+
+### What is the difference between Generative AI and Agentic AI?
+
+Generative AI creates content such as text or code. Agentic AI coordinates actions to complete a task. An AI agent can use a generative model to plan steps, interpret tool results or draft a response.
+
+### What tools are used in Generative AI training?
+
+SkillKoder's course uses Python, model APIs from OpenAI, Claude and Gemini, and frameworks such as LangChain, LangGraph, LlamaIndex and Hugging Face. It also covers vector databases, FastAPI and Docker.
+
+### What is the difference between RAG and fine-tuning?
+
+RAG adds retrieved information to the model?s input at answer time. Fine-tuning updates model parameters using training examples, often to adapt behaviour or output format.
+
+### Do I need a GPU to learn Generative AI?
+
+You can learn prompting, call hosted model APIs and build basic RAG applications on a standard laptop. A GPU can help if you run or fine-tune larger models locally.
+
+### How long is the Generative AI course in Hyderabad?
+
+SkillKoder's live online course is listed as three months across 16 modules. Weekday and weekend batches can move at different paces, so confirm the timetable for your batch.
+
+### What are the Generative AI course fees in Hyderabad?
+
+SkillKoder lists its live online Generative AI course at ₹15,000. Confirm applicable taxes and what the fee includes with the admissions team before enrolling.
+
+### Is Generative AI training available online?
+
+Yes. SkillKoder runs live, instructor-led Generative AI training online. You can attend from Hyderabad or elsewhere.
+
+### Are weekend batches available?
+
+SkillKoder offers weekday and weekend schedules. Check with the admissions team for the next weekend batch and its class timings.
+
+### Will I receive recorded training sessions?
+
+Yes. SkillKoder records every live session. Confirm how long you can access recordings for your batch before enrolling.
+
+### Can I attend a free Generative AI demo class?
+
+Yes. You can book a free SkillKoder demo class before enrolling to see how the course is taught and ask about the syllabus and batch schedule.
+
+### Will I work on real-world Generative AI projects?
+
+Yes. SkillKoder's projects include an AI research assistant and a business automation workflow. The course ends with a capstone project you can use in your portfolio.
+
+### Will I receive a Generative AI certificate?
+
+Yes. SkillKoder awards a course completion certificate after you complete the Generative AI program.
+
+### Does the Generative AI course provide placement assistance?
+
+Yes. SkillKoder provides resume and LinkedIn review, portfolio guidance, mock interviews and technical interview preparation. Hiring decisions are made by employers.
+
+### What jobs can I apply for after learning Generative AI?
+
+Depending on your programming skills and portfolio, you can explore AI application developer, generative AI engineer, LLM engineer, prompt engineer and AI automation engineer roles. Check each job description for experience requirements.
+
+### Is Generative AI a good career for freshers?
+
+It can be a good fit for freshers who enjoy programming and testing AI applications. Build Python and software fundamentals alongside a portfolio that shows how you evaluated your projects.
+
+### Can I get a job after completing a three-month Generative AI course?
+
+A three-month course can help you build a portfolio and prepare for interviews. Getting hired depends on your technical skills, project work, interview performance and the employer?s requirements.
 
 ## Next step
 
@@ -3791,4 +3875,63 @@ Yes. Power BI can connect to Azure Databricks, including its SQL warehouses. Cho
 ### Should I learn both platforms at the same time?
 
 For a beginner, completing one project on one platform is a manageable starting point. Then rebuild a small part on the second platform and compare the workflow, permissions and cost.
+
+
+---
+
+# What Is MCP in AI? A Guide to Model Context Protocol
+
+> Model Context Protocol (MCP) is a standard way for AI applications to connect to external tools, data and reusable prompts. A compatible app can discover what a connected server offers and use those capabilities within the app's permissions.
+
+Canonical page: https://skillkoder.com/blog/mcp-in-ai/
+
+Published: 2026-12-10 · Updated: 2026-12-10 · Author: SkillKoder
+
+## How does Model Context Protocol work?
+
+The host is the AI application a person uses. It manages connections and decides what to make available to the model. An MCP client inside the host communicates with a particular MCP server. The server describes the capabilities it provides and handles requests for them. A server may read files, use a database or call an existing service behind the scenes. [Official MCP architecture guide](https://modelcontextprotocol.io/docs/learn/architecture).
+
+## What are MCP tools, resources and prompts?
+
+| Capability | What it provides | Example |
+| --- | --- | --- |
+| Tool | A callable operation with defined inputs | Look up an order status by ID |
+| Resource | Data the host can read and use as context | Read a returns policy document |
+| Prompt | A reusable message template surfaced by the host | Start an order status explanation with a standard format |
+
+Servers can offer the capabilities their integration needs. Check what your host supports before relying on a particular capability. [Official MCP examples](https://py.sdk.modelcontextprotocol.io/get-started/first-steps/).
+
+## What does an MCP workflow look like?
+
+Imagine a support assistant with a read-only order lookup. A customer asks when order 1248 will arrive. The app makes the lookup tool available to the model. When the model requests a lookup, the app checks permissions and passes the order ID to the server through its MCP client. The server checks access to that order and returns the shipping status and estimated delivery date. The assistant can then explain the result in plain language.
+
+If the order has no estimate, the assistant can say the date is unavailable. Try that case alongside a normal order, an invalid ID and an order the customer cannot access. Each test checks both the tool's response and what the assistant tells the user.
+
+## How do MCP, API calls and RAG fit together?
+
+An API defines how software interacts with a particular service. An MCP server can call that service's API and expose a capability in a form that compatible hosts can discover. A direct API integration can be simpler when one application needs a single fixed operation.
+
+Retrieval-augmented generation (RAG) finds relevant information and adds it to the model's context before it answers. MCP can expose a search tool or document resource that supplies this context. Retrieval quality still depends on the data and search implementation.
+
+## What should you check before giving an assistant tool access?
+
+Start with an operation that only reads the data needed for the task. Enforce authentication and access checks in the service. If you later add an operation that changes records, show the user the exact proposed change and request confirmation before running it. Treat text returned by tools as external data, since it may contain instructions the assistant should ignore.
+
+## Where does MCP fit in the Generative AI course?
+
+Module 11 of SkillKoder's [Generative AI course](https://skillkoder.com/generative-ai/) covers MCP alongside tool calling, LangGraph, planning and human approval workflows. If you are new to model behaviour, start with [how generative AI works](https://skillkoder.com/blog/what-is-generative-ai/).
+
+## Frequently asked questions
+
+### What does MCP stand for in AI?
+
+MCP stands for Model Context Protocol. It standardizes how AI applications connect to external tools, resources and reusable prompts.
+
+### Can an MCP server use an existing API?
+
+Yes. An MCP server can call an existing API and expose a selected operation as an MCP tool for compatible hosts.
+
+### Can MCP and RAG be used together?
+
+Yes. An MCP server can expose a search tool or document resource that supplies context for a RAG workflow.
 
