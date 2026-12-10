@@ -10,6 +10,7 @@ This is a focused route within the [Data Analytics program](https://skillkoder.c
 
 ## Data Analytics Course for Beginners at a glance
 
+- **Course fee:** ₹20,000
 - **Format:** Live online, instructor-led. Every session recorded.
 - **Starting point:** None. No degree, no coding and no tool experience needed.
 - **First tools:** Excel, then SQL, then Power BI

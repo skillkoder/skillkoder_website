@@ -10,6 +10,7 @@ This is a focused route within the [Data Science program](https://skillkoder.com
 
 ## Data Science with Python Course at a glance
 
+- **Course fee:** ₹20,000
 - **Format:** Live online, instructor-led. Every session recorded.
 - **Focus:** pandas, NumPy, scikit-learn, TensorFlow, PyTorch
 - **Starting point:** Basic Python: variables, loops, functions and reading an error message

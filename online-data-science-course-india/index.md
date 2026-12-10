@@ -53,6 +53,10 @@ Not sure which program fits your background? Book a free demo class and get a st
 
 ## Frequently asked questions
 
+### What is the fee for each SkillKoder course?
+
+SkillKoder charges ₹20,000 per course.
+
 ### Can I join from any city in India?
 
 Yes. All programs are delivered live online in IST, so your location does not affect access. The only thing that varies by city is the local job market, which our career support takes into account.

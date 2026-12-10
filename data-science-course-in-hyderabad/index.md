@@ -60,6 +60,10 @@ Bring a dataset you care about to a free demo class and see how the teaching han
 
 ## Frequently asked questions
 
+### What is the Data Science course fee?
+
+The SkillKoder Data Science course fee is ₹20,000.
+
 ### What should I know before joining the Data Science batch?
 
 Basic Python — variables, loops, functions, and the ability to read an error message without panic. Everything statistical is taught in context. If you have no Python at all, start with the analytics track and build it there.

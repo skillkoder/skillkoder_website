@@ -8,6 +8,7 @@ Provider: SkillKoder (https://skillkoder.com/)
 
 ## Data Analytics Course at a glance
 
+- **Course fee:** ₹20,000
 - **Format:** Live online, instructor-led. Every session recorded.
 - **Level:** Beginner to professional
 - **Starting point:** No coding needed. Begins with Excel and SQL.
@@ -168,11 +169,11 @@ Career guide: https://skillkoder.com/careers/data-analyst/
 
 ## How it works
 
-1. **Book a free demo class.** Sit in on a live session, see how the teaching works and ask about the curriculum. It costs nothing and commits you to nothing.
-2. **Talk to a career expert.** Tell us your background and the role you are aiming for. We will tell you honestly whether this program fits, or whether a different one fits better.
-3. **Join a weekday or weekend batch.** Classes are live and instructor-led, with batches timed in IST. Weekday and weekend options exist for students and for people who work full time.
-4. **Learn by building.** Every module ends in something you built. Sessions are recorded, so a missed class is a catch-up, not a gap. Your mentor stays reachable between sessions.
-5. **Prepare for the job search.** Resume and LinkedIn review, portfolio guidance, mock interviews and technical-round preparation run alongside the course, starting once you have your first substantial project.
+1. **Check the course fit.** Ask for the exact prerequisites, syllabus, schedule and lab requirements before choosing a batch.
+2. **Attend a free demo.** See the teaching format and ask for current batch details, costs and support terms.
+3. **Confirm the terms.** Get the duration, teaching hours, tax treatment, payment terms and refund policy in writing.
+4. **Build the pipeline work.** Practise the ingestion, transformation, storage and reporting modules through course briefs.
+5. **Prepare for the role.** Use the confirmed career-support services for portfolio, interview and job-search preparation.
 
 ## Which SkillKoder program fits you?
 
@@ -224,7 +225,7 @@ Yes. Weekday and weekend batches run at different paces to suit students and wor
 
 ### What is the fee for the Data Analytics course?
 
-Fees depend on the batch and the current terms, so we share them when you speak to the team. Ask for the full fee and exactly what it includes in writing before you enrol.
+The SkillKoder Data Analytics course fee is ₹20,000.
 
 ## Next step
 

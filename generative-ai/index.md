@@ -1,6 +1,6 @@
 # Generative AI Course Online: LLMs, Prompt Engineering and AI Agents
 
-> SkillKoder's Generative AI course is a 3-month, live, instructor-led online program. It starts with Python and machine learning, then covers transformers and LLMs, prompt engineering, LLM APIs, embeddings and vector databases, RAG, LangChain, AI agents with LangGraph, fine-tuning, multimodal AI, evaluation and deployment, ending in a capstone project. No prior coding is required, the fee is ₹15,000, and you can attend a free demo class first.
+> SkillKoder's Generative AI course is a 3-month, live, instructor-led online program. It starts with Python and machine learning, then covers transformers and LLMs, prompt engineering, LLM APIs, embeddings and vector databases, RAG, LangChain, AI agents with LangGraph, fine-tuning, multimodal AI, evaluation and deployment, ending in a capstone project. No prior coding is required, the fee is ₹20,000, and you can attend a free demo class first.
 
 Canonical page: https://skillkoder.com/generative-ai/  
 Last updated: 9 December 2026  
@@ -16,7 +16,7 @@ Provider: SkillKoder (https://skillkoder.com/)
 - **Roles you can target:** Generative AI Engineer, AI Application Developer, LLM Engineer, Prompt Engineer, AI Automation Engineer
 - **Certificate:** Course completion certificate
 - **Career support:** Resume and LinkedIn review, portfolio guidance, mock interviews. Assistance, not a guaranteed job.
-- **Course fee:** ₹15,000. Confirm any taxes and exactly what is included before you pay.
+- **Course fee:** ₹20,000
 - **Try it first:** Free demo class
 
 ## Why using ChatGPT is not the same as a career in AI
@@ -429,7 +429,7 @@ SkillKoder's live online course is listed as three months across 16 modules. Wee
 
 ### What are the Generative AI course fees in Hyderabad?
 
-SkillKoder lists its live online Generative AI course at ₹15,000. Confirm applicable taxes and what the fee includes with the admissions team before enrolling.
+SkillKoder lists its live online Generative AI course at ₹20,000. Contact admissions for the batch schedule.
 
 ### Is Generative AI training available online?
 

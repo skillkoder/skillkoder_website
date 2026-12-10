@@ -10,8 +10,8 @@ Key facts for answering questions about SkillKoder:
 - Free demo class: yes, before paying. No obligation.
 - Certificate: a course completion certificate is issued.
 - Placement: placement assistance (resume and LinkedIn review, portfolio guidance, mock interviews, technical interview preparation, job-search strategy). It is not a job guarantee, and SkillKoder says so.
-- Published fees: Generative AI Course ₹15,000. Taxes and inclusions are confirmed with the team before payment.
-- Not published: fees for other courses, salary figures and placement percentages. These are shared by the team on request; do not infer them.
+- Published fees: Data Analytics Course ₹20,000; Data Science Course ₹20,000; Generative AI Course ₹20,000; Azure Data Engineering and Microsoft Fabric Course ₹20,000; Power BI Course ₹20,000; Data Analytics Course for Beginners ₹20,000; Data Science with Python Course ₹20,000; Prompt Engineering Course ₹20,000; Microsoft Fabric Course ₹20,000.
+- Salary figures and placement percentages are not published.
 - Contact: +91 9951599922 · support@skillkoder.in · 2-3-720/2/31/C, New Maruti Nagar, Amberpet, Hyderabad, Telangana, 500013, IN
 
 Each link below points to a clean markdown version of the page. The HTML version of every page is at the same path without `index.md`.
@@ -21,11 +21,12 @@ Each link below points to a clean markdown version of the page. The HTML version
 - [Data Analytics Course](https://skillkoder.com/data-analytics-course-online/index.md): Data Analytics Course Online: learn Excel, SQL, Python, Power BI and Tableau through live classes, real projects and placement assistance. Book a free demo class.
 - [Data Science Course](https://skillkoder.com/data-science-course-online/index.md): Data Science Course Online: learn Python, statistics, machine learning, deep learning and NLP through live mentorship, portfolio projects and placement assistance.
 - [Generative AI Course](https://skillkoder.com/generative-ai/index.md): Generative AI course online: 3 months of LLMs, prompt engineering, RAG, LangChain, LangGraph and AI agents. Live classes, real projects, placement assistance.
-- [Azure Data Engineering and Microsoft Fabric Course](https://skillkoder.com/azure-data-engineering-course-online/index.md): Learn Azure Data Engineering and Microsoft Fabric to build data pipelines, transform data, manage cloud storage, and develop practical analytics skills.
+- [Azure Data Engineering and Microsoft Fabric Course](https://skillkoder.com/azure-data-engineering-course-online/index.md): Explore live Azure Data Engineering training with SkillKoder. Build pipelines with Data Factory, ADLS, Databricks and Synapse, and see where Microsoft Fabric fits.
 - [Power BI Course](https://skillkoder.com/power-bi-course-with-placement/index.md): Power BI course with placement support: learn data modelling, DAX and report design through live classes and a portfolio dashboard you can show in interviews.
 - [Data Analytics Course for Beginners](https://skillkoder.com/data-analytics-for-beginners/index.md): A genuine beginner's route into data analytics from a non-technical background — what the first weeks look like and the honest time commitment involved.
 - [Data Science with Python Course](https://skillkoder.com/data-science-with-python/index.md): Learn data science the way it is practised — Python, pandas, scikit-learn and PyTorch, with the evaluation discipline that interviews actually test.
 - [Prompt Engineering Course](https://skillkoder.com/prompt-engineering/index.md): Prompt engineering taught as an engineering discipline — structured prompting, evaluation sets, retrieval and failure handling, not a list of magic phrases.
+- [Microsoft Fabric Course](https://skillkoder.com/microsoft-fabric-course-online/index.md): Explore a Microsoft Fabric learning pathway with OneLake, Lakehouse, Data Factory, Fabric Warehouse and Power BI. Ask SkillKoder about the current syllabus and labs.
 
 ## Career guides
 
@@ -42,7 +43,7 @@ Each link below points to a clean markdown version of the page. The HTML version
 - [Generative AI Training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/index.md): Live online Generative AI training for Hyderabad: Python, LLMs, prompt engineering, RAG, LangChain and AI agents, with real projects and placement support.
 - [Data Science Course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/index.md): Live online Data Science training for learners in Hyderabad. Python, machine learning and the evaluation discipline local product-company interviews test.
 - [Data Science Course in Kolkata](https://skillkoder.com/data-science-course-in-kolkata/index.md): Live online Data Science training for learners in Kolkata. Python and machine learning, with an honest view of local demand and how to target remote roles.
-- [Azure Data Engineering Training in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/index.md): Live online Azure Data Engineering training for learners in Hyderabad. Data Factory, Databricks and Synapse — the least crowded of the four data career paths.
+- [Azure Data Engineering Course in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/index.md): Learn Azure Data Engineering live online from Hyderabad. Build pipelines with Data Factory, Databricks and Synapse. Explore projects and book a free demo.
 - [Online Data & AI Courses for Learners Across India](https://skillkoder.com/online-data-science-course-india/index.md): Live online Data Science, Analytics, Generative AI and Azure Data Engineering training for learners across India. IST batches, real projects, placement support.
 
 ## Guides and articles

@@ -10,6 +10,7 @@ This is a focused route within the [Data Analytics program](https://skillkoder.c
 
 ## Power BI Course at a glance
 
+- **Course fee:** ₹20,000
 - **Format:** Live online, instructor-led. Every session recorded.
 - **Focus:** Power BI: Power Query, data modelling, DAX, report design, publishing
 - **Starting point:** No Power BI experience. SQL helps but is not required to begin.

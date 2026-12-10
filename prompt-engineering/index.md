@@ -10,6 +10,7 @@ This is a focused route within the [Generative AI program](https://skillkoder.co
 
 ## Prompt Engineering Course at a glance
 
+- **Course fee:** ₹20,000
 - **Format:** Live online, instructor-led. Every session recorded.
 - **Focus:** Structured prompting, evaluation, retrieval and grounding, failure handling
 - **Distinct angle:** Evaluation: knowing that version B beats version A, and by how much

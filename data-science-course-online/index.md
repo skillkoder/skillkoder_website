@@ -8,6 +8,7 @@ Provider: SkillKoder (https://skillkoder.com/)
 
 ## Data Science Course at a glance
 
+- **Course fee:** ₹20,000
 - **Format:** Live online, instructor-led. Every session recorded.
 - **Level:** Intermediate to advanced
 - **Starting point:** Basic Python comfort and school-level maths. Statistics and linear algebra are taught in context.

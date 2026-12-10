@@ -24,7 +24,7 @@ SkillKoder's Generative AI training is a 3-month, live, instructor-led online pr
 
 | Detail | What to expect |
 | --- | --- |
-| Course fee | ₹15,000. Confirm any taxes and exactly what is included before you pay. |
+| Course fee | ₹20,000 |
 | Duration | 3 months. Weekday and weekend batches move at different paces, so confirm the schedule of your batch. |
 | Batch timings | Early-morning and evening IST slots on weekdays, plus weekend batches |
 | Format | Live online classes with an instructor. Every session is recorded. |
@@ -301,7 +301,7 @@ There are now a great many people who can write a good prompt. There are very fe
 
 - **Build and evaluate**, not just prompt: retrieval, agents and measured results.
 - **Live teaching** with every session recorded.
-- **A published fee**: ₹15,000, with no surprises at the end of a sales call.
+- **Course fee:** ₹20,000.
 - **Honest placement terms**: assistance, never a job guarantee.
 - **Free demo class** so you can judge the teaching first.
 
@@ -314,7 +314,7 @@ Not sure this is the right course? Compare it with the two closest SkillKoder pr
 | Best for | Building LLM, RAG and agent applications | Using and evaluating AI at work, faster | Predictive modelling and machine learning |
 | Starting point | None; Python taught from basics | None required; Python helps | Basic Python and school-level maths |
 | Listed length | 3 months | Ask the team | 16 weeks |
-| Fee | ₹15,000 | Ask the team | Ask the team |
+| Fee | ₹20,000 | Ask the team | Ask the team |
 | Learn more | [Generative AI course](https://skillkoder.com/generative-ai/) | [Prompt Engineering course](https://skillkoder.com/prompt-engineering/) | [Data Science course](https://skillkoder.com/data-science-course-online/) |
 
 ## Frequently asked questions
@@ -397,7 +397,7 @@ Three months, across 16 modules. Weekday and weekend batches move at different p
 
 ### What are the Generative AI course fees in Hyderabad?
 
-The Generative AI course fee is ₹15,000, the same for learners in Hyderabad and elsewhere because classes are online. Confirm any applicable taxes and exactly what is included before you pay.
+The Generative AI course fee is ₹20,000, the same for learners in Hyderabad and elsewhere because classes are online. Ask SkillKoder for the current timetable.
 
 ### Is Generative AI training available online?
 

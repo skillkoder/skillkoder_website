@@ -46,6 +46,10 @@ Sit in on a live class before deciding. It costs nothing and it is the only hone
 
 ## Frequently asked questions
 
+### What is the Data Analytics course fee?
+
+The SkillKoder Data Analytics course fee is ₹20,000.
+
 ### Do you have a classroom in Hyderabad?
 
 No. All classes are live and online. We are based in Hyderabad, which is why our batch timings and job-market guidance are built around the city, but you attend remotely.

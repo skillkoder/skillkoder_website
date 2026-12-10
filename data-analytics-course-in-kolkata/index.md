@@ -46,6 +46,10 @@ Book a free demo class and bring your questions about the local market — we wi
 
 ## Frequently asked questions
 
+### What is the Data Analytics course fee?
+
+The SkillKoder Data Analytics course fee is ₹20,000.
+
 ### Do you have a centre in Kolkata?
 
 No. All classes are live and online, attended from wherever you are. We would rather say that plainly than let you assume otherwise.

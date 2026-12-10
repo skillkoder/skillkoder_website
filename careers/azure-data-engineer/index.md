@@ -42,7 +42,7 @@ Analytics attracts far more entrants, partly because it is more visible and part
 3. **Learn the medallion pattern** — bronze, silver, gold — and build one yourself end to end.
 4. **Build a pipeline that runs on a schedule** against a real source, with failure handling. This is the portfolio piece that matters.
 5. **Understand cost.** Cloud data work has a bill attached, and engineers who consider it are noticeably more valuable.
-6. **Consider the DP-203 certification.** In this specific field, unlike analytics, cloud certifications carry real weight with recruiters.
+6. **Choose a credential that matches your work.** Microsoft retired DP-203 on 31 March 2025. If your role uses Microsoft Fabric, review the [Fabric Data Engineer Associate objectives](https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-700/).
 
 ## Coming from an adjacent role
 

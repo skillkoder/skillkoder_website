@@ -47,6 +47,10 @@ Book a free demo class and bring your questions about the local market. We will 
 
 ## Frequently asked questions
 
+### What is the Data Science course fee?
+
+The SkillKoder Data Science course fee is ₹20,000.
+
 ### Are there data science jobs in Kolkata?
 
 There is real demand, concentrated in IT services, business process operations and BFSI functions, but fewer dedicated data science roles than in the southern tech hubs. Remote roles are worth targeting alongside local ones, and the skills transfer directly.
