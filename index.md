@@ -1,6 +1,6 @@
-# We build AI solutions, automations and business software
+# AI and software built for your business.
 
-> SkillKoder is a Hyderabad-based technology company. We design and ship AI solutions, workflow automations and custom business software, and through SkillKoder Academy we train professionals in Data Analytics, Data Science and Generative AI.
+> We build AI assistants, workflow automations and custom software that connect your systems and take manual work off your team’s plate.
 
 Canonical page: https://skillkoder.com/
 

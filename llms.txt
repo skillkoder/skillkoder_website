@@ -38,10 +38,10 @@ Each link below points to a clean markdown version of the page. The HTML version
 
 ## Courses by city
 
-- [Data Analyst Course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/index.md): Live online Data Analytics training for learners in Hyderabad. SQL, Power BI, Tableau and Python, with IST batch timings that fit around HITEC City work hours.
+- [Data Analytics Course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/index.md): Learn Excel, SQL, Python, Power BI and Tableau in SkillKoder’s live online Data Analytics course for Hyderabad learners. Explore the syllabus and book a free demo.
 - [Data Analytics Course in Kolkata](https://skillkoder.com/data-analytics-course-in-kolkata/index.md): Live online Data Analytics training for learners in Kolkata. SQL, Power BI, Tableau and Python with placement support, taught in IST batches.
 - [Generative AI Training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/index.md): Live online Generative AI training for Hyderabad: Python, LLMs, prompt engineering, RAG, LangChain and AI agents, with real projects and placement support.
-- [Data Science Course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/index.md): Live online Data Science training for learners in Hyderabad. Python, machine learning and the evaluation discipline local product-company interviews test.
+- [Data Science Course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/index.md): Explore SkillKoder’s live online Data Science course in Hyderabad. See the 16-week roadmap, Python and machine learning syllabus, project examples and ₹20,000 fee.
 - [Data Science Course in Kolkata](https://skillkoder.com/data-science-course-in-kolkata/index.md): Live online Data Science training for learners in Kolkata. Python and machine learning, with an honest view of local demand and how to target remote roles.
 - [Azure Data Engineering Course in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/index.md): Learn Azure Data Engineering live online from Hyderabad. Build pipelines with Data Factory, Databricks and Synapse. Explore projects and book a free demo.
 - [Online Data & AI Courses for Learners Across India](https://skillkoder.com/online-data-science-course-india/index.md): Live online Data Science, Analytics, Generative AI and Azure Data Engineering training for learners across India. IST batches, real projects, placement support.
