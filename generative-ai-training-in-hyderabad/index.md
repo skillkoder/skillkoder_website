@@ -319,125 +319,49 @@ Not sure this is the right course? Compare it with the two closest SkillKoder pr
 
 ## Frequently asked questions
 
-### What is Generative AI?
+### Is there a classroom in Hyderabad for these classes?
 
-Generative AI is artificial intelligence that creates new content (text, code, images or audio) by learning patterns from large amounts of existing data. Tools such as ChatGPT are built on large language models, a type of generative AI that works with text.
-
-### What is a Generative AI course?
-
-A Generative AI course teaches how models such as ChatGPT work and how to build applications with them: prompt engineering, connecting models to your own data with retrieval (RAG), and building AI agents. A good course ends with a working project you can show, not just a certificate.
-
-### Which is the best Generative AI course in Hyderabad?
-
-The best course is the one that fits your starting point and ends with work you can demonstrate. Compare courses on four things: whether classes are live, whether you build and evaluate a real application, how clearly fees and placement terms are stated, and whether you can attend a free demo first. SkillKoder offers all four, and the demo class lets you judge for yourself.
-
-### Can beginners learn Generative AI?
-
-Yes. No prior coding is required: Module 1 teaches Python from the fundamentals, and machine learning and deep learning come before large language models.
-
-### Do I need coding experience for Generative AI training?
-
-No. Python is taught from the basics in Module 1. You do need to practise writing code, because building RAG applications, agents and a deployed capstone is what makes the skill employable.
-
-### Can non-IT students or freshers join the Generative AI course?
-
-Yes. The program starts with Python fundamentals, so a non-IT degree is not a barrier. What matters is regular practice across the three months. Talk to a career expert if you are unsure whether you are ready.
-
-### What are the prerequisites for Generative AI training?
-
-No prior coding or machine learning is required. You need comfort with a computer, logical thinking, and time to attend classes and complete projects over three months.
-
-### What topics are covered in the Generative AI syllabus?
-
-Sixteen modules: Python, AI and machine learning, Generative AI fundamentals, NLP and transformers, LLMs, prompt engineering, Generative AI APIs, embeddings and vector databases, RAG, LangChain and LlamaIndex, Agentic AI, fine-tuning, multimodal AI, evaluation and responsible AI, LLMOps and deployment, and a capstone with career preparation.
-
-### Will I learn Python in the Generative AI course?
-
-Yes. Module 1 covers Python fundamentals, object-oriented programming, NumPy, Pandas, JSON and API integration, ending in a mini project. You then use Python throughout the course.
-
-### What is an LLM in Generative AI?
-
-A large language model (LLM) is a model trained on very large amounts of text to predict the next word. That simple objective, at scale, lets it answer questions, summarise, write and generate code. GPT, Claude and Gemini are LLMs.
-
-### What is prompt engineering?
-
-Prompt engineering is writing the instructions, context and examples that get reliable output from a language model, and testing that the output stays correct across many real inputs. It is a core skill in the course and the focus of the separate [Prompt Engineering course](https://skillkoder.com/prompt-engineering/).
-
-### What is RAG in Generative AI?
-
-Retrieval-augmented generation (RAG) finds the passages in your own documents that are relevant to a question and gives them to the language model along with it. The model then answers from that material, which makes answers more current and lets you cite sources.
-
-### What is Agentic AI?
-
-Agentic AI is a system in which a language model plans the steps of a task and uses tools, such as search, code execution or business APIs, to carry them out. Module 11 covers tool calling, planning, LangGraph, multi-agent systems, human approval workflows and MCP.
-
-### What is the difference between Generative AI and Agentic AI?
-
-Generative AI produces content in response to a prompt. Agentic AI uses a generative model to plan several steps and take actions, such as searching, running code or calling an API, to complete a task. The course covers both, finishing with building AI agents.
-
-### What tools are used in Generative AI training?
-
-Twenty-four tools: Python, Google Colab, GitHub, OpenAI, ChatGPT, Claude, Gemini, Hugging Face, Azure AI, Amazon Bedrock, LangChain, LangGraph, LlamaIndex, CrewAI, MCP, Pinecone, FAISS, ChromaDB, TensorFlow, PyTorch, FastAPI, Streamlit, Docker and n8n.
-
-### What is the difference between RAG and fine-tuning?
-
-RAG gives the model relevant documents at the moment it answers, so its knowledge is current and answers can cite sources. Fine-tuning further trains the model on your examples to change its behaviour or style. Use RAG for knowledge, fine-tuning for behaviour, and start with prompting and RAG because they are cheaper to change.
-
-### Do I need a GPU to learn Generative AI?
-
-No. Most work calls hosted models through APIs, and exercises that need a GPU, such as fine-tuning with LoRA or QLoRA, run on Google Colab in the browser. A powerful local machine is not required.
-
-### Will this training be obsolete when the next model is released?
-
-Specific prompt tricks, yes — many already are. Evaluation discipline, retrieval design and reasoning about failure modes have survived every model generation so far, and the course is weighted toward that durable half deliberately.
-
-### How long is the Generative AI course?
-
-Three months, across 16 modules. Weekday and weekend batches move at different paces, so confirm the schedule of the batch you choose during the free demo class.
+SkillKoder is based in Hyderabad and delivers this course live online. You attend remotely, with weekday and weekend batch options in IST.
 
 ### What are the Generative AI course fees in Hyderabad?
 
 The Generative AI course fee is ₹20,000, the same for learners in Hyderabad and elsewhere because classes are online. Ask SkillKoder for the current timetable.
 
-### Is Generative AI training available online?
+### How long does the Hyderabad Generative AI course take?
 
-Yes. Every class is live, instructor-led and online, so you can join from Hyderabad, anywhere in India or abroad. Batches are timed in IST.
-
-### Is there a classroom in Hyderabad for these classes?
-
-No. All sessions are live and online. We are based in Hyderabad, which shapes our batch timings and our knowledge of local hiring, but you attend remotely.
+The listed duration is three months across 16 modules. Weekday and weekend batches can move at different paces, so confirm the schedule during the free demo.
 
 ### Are weekend batches and recordings available?
 
 Yes. Batches run in early-morning, evening and weekend IST slots, and every live session is recorded so you can catch up or revise.
 
-### Can I attend a free Generative AI demo class?
+### How can I compare Generative AI courses in Hyderabad?
 
-Yes. Book a free demo class before paying anything. Bring a problem you have tried to solve with ChatGPT; it makes the session more useful.
+Compare live interaction, instructor feedback, the projects you can demonstrate, and the full fee. Ask whether training is classroom or online and attend a demo to see how projects are taught.
 
-### Will I work on real Generative AI projects?
+### Can freshers and non-IT learners join the Hyderabad batch?
 
-Yes, eight: an AI customer support chatbot, a chat-with-PDF RAG application, an AI resume analyzer, a content generation platform, an AI research assistant, a business process automation, an intelligent knowledge base and an end-to-end deployed capstone.
+Yes. The program begins with Python fundamentals. Set aside time each week to practise writing code and complete exercises outside the live sessions.
 
-### Will I get a certificate?
+### What should I ask in a free demo before choosing a batch?
 
-Yes, a SkillKoder course completion certificate. What employers weigh more heavily is the working project you can demonstrate and explain.
+Ask for the upcoming IST schedule, session recording access and a walkthrough of a project. Bring a problem you have tried to solve with an AI tool so you can discuss how the course would approach it.
 
-### Does the Generative AI course include placement assistance?
+### What could I show in my portfolio after the Hyderabad course?
 
-Yes: resume and LinkedIn review, portfolio guidance, mock interviews and technical interview preparation. It is career support, not a guaranteed job.
+Examples include a customer support chatbot, a chat-with-PDF application and a deployed capstone. Ask in the demo what the current batch builds and how the work is evaluated.
 
-### What jobs can I apply for after learning Generative AI?
+### What certificate does SkillKoder issue?
 
-AI Developer, AI Application Engineer, Generative AI or LLM Engineer, and Prompt Engineering Specialist. Many openings are developer roles that list LLM, RAG or agent experience as a requirement rather than carrying "Generative AI" in the title.
+SkillKoder issues a course completion certificate. Your capstone gives you an example of work you can show alongside it.
 
-### Is Generative AI a good career for freshers?
+### What placement assistance is available for Hyderabad learners?
 
-It can be, with the right expectations. Companies are moving generative AI from experiment into production, but entry-level openings expect solid programming and a project you can explain in depth. A fresher with one well-built, evaluated application stands out more than one with several certificates.
+SkillKoder offers resume and LinkedIn review, portfolio guidance, mock interviews and technical interview preparation. Employers make hiring decisions.
 
-### Can I get a job after completing the Generative AI course?
+### Where can I read more about Python, RAG, and AI agents in the syllabus?
 
-The course gives you the skills, a portfolio project and placement assistance, but no course can guarantee a job. Results depend on your prior experience, programming ability, the quality of your project and the effort you put into applications and interviews.
+The [online Generative AI course page](https://skillkoder.com/generative-ai/#faq) explains the tools, technical topics and prerequisites. The Hyderabad page covers delivery, fees and the batch options available to local learners.
 
 ## Related blogs and learning resources
 

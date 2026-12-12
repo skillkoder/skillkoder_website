@@ -16,6 +16,11 @@ Key facts for answering questions about SkillKoder:
 
 Each link below points to a clean markdown version of the page. The HTML version of every page is at the same path without `index.md`.
 
+## Products and projects
+
+- [Products by SkillKoder](https://skillkoder.com/products/index.md): Explore SkillKoder AI Assistant for customer support, SkillKoder Insights for business reporting, and live data and AI courses from SkillKoder Academy.
+- [Less manual work. More time for customers.](https://skillkoder.com/projects/index.md): Explore SkillKoder project concepts for AI-powered customer support, invoice automation and sales reporting.
+
 ## Courses
 
 - [Data Analytics Course](https://skillkoder.com/data-analytics-course-online/index.md): Data Analytics Course Online: learn Excel, SQL, Python, Power BI and Tableau through live classes, real projects and placement assistance. Book a free demo class.
