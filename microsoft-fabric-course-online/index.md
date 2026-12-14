@@ -159,11 +159,48 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 | Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
-## Microsoft Fabric and Azure Data Engineering
+## Microsoft Fabric: platform architecture and operating practices
 
-Choose a Fabric learning path if your goal is to work with OneLake, lakehouses, Fabric Data Factory and Power BI in one environment. Explore the [Azure Data Engineering course](https://skillkoder.com/azure-data-engineering-course-online/) if your goal is to build across Azure Data Factory, Azure Data Lake Storage, Azure Databricks and Synapse. [Microsoft Fabric overview](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview).
+### Fabric workflow at a glance
 
-Compare the [Fabric Lakehouse and Warehouse options](https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-lakehouse-warehouse) before deciding where each layer of your project belongs.
+Fabric connects data integration, engineering, warehousing and analytics around OneLake. Choose the workspace, item types and capacity to fit the workload and governance needs.
+
+**Microsoft Fabric analytics flow**
+
+1. **Sources:** Databases, files, SaaS or events
+2. **Ingest:** Data Factory pipelines or Dataflows Gen2
+3. **Store:** OneLake with Lakehouse or Warehouse
+4. **Transform:** Notebooks, Spark or SQL
+5. **Model:** Semantic model and governed measures
+6. **Use:** Power BI reports and data consumers
+
+| Fabric item | Typical use | Check before adopting |
+| --- | --- | --- |
+| Pipeline | Coordinate movement and dependencies | Connector support, retries and monitoring |
+| Dataflow Gen2 | Shape data with Power Query | Refresh behavior and destination |
+| Lakehouse | Files, tables and Spark-oriented engineering | Schema, table ownership and access |
+| Warehouse | SQL-oriented analytical serving | Model grain, workload and permissions |
+
+### Governance and delivery
+
+Use clear workspace roles, managed identities and least privilege. Separate development from production and review capacity, lineage, deployment and retention requirements.
+
+| Area | Practical check |
+| --- | --- |
+| Security | Can each user or workload identity access only its required data? |
+| Deployment | Are changes reviewed and promoted through a repeatable path? |
+| Operations | Are failures, freshness and capacity usage visible to an owner? |
+| Cost | Are capacity and workspace access terms understood for this workload? |
+
+### Lakehouse or Warehouse?
+
+A Lakehouse suits flexible file and Spark work; a Warehouse suits relational, SQL-first serving. A solution can use both when each has a clear consumer and responsibility.
+
+| Decision factor | Lakehouse | Warehouse |
+| --- | --- | --- |
+| Work style | Files, notebooks and Spark | SQL tables and relational models |
+| Common consumer | Data engineering and exploration | SQL analytics and structured reporting |
+| Design priority | File/table layout and transformation contracts | Grain, relationships and query behavior |
 
 ## Frequently asked questions
 

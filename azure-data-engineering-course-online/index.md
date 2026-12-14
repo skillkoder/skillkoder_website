@@ -161,21 +161,59 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 | Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
-## Azure, Microsoft Fabric and certification
+## Azure data engineering: architecture, delivery and operating practices
 
-Azure Data Engineering connects services such as Data Factory, Azure Data Lake Storage, Databricks and Synapse. Microsoft Fabric brings ingestion, engineering, warehousing and reporting into an integrated platform built around OneLake. Read the [Azure and Microsoft Fabric comparison](https://skillkoder.com/blog/azure-data-engineering-microsoft-fabric/) to see how the workflows differ.
+### Architecture at a glance
 
-If your goal is to work inside Fabric, explore the [Microsoft Fabric course pathway](https://skillkoder.com/microsoft-fabric-course-online/) for OneLake, lakehouses and Power BI semantic models.
+A typical data path moves from source systems through ingestion, storage, transformation and analytics. Select services to meet the workload’s latency, security, scale and support requirements.
 
-| Your goal | What to look for |
+**Azure data engineering flow**
+
+1. **Sources:** Databases, APIs, files or events
+2. **Ingest:** Data Factory pipelines
+3. **Store:** Azure Data Lake Storage
+4. **Transform:** Databricks and Spark
+5. **Serve:** Synapse or a suitable SQL store
+6. **Consume:** Power BI and data applications
+
+| Layer | Typical service | Purpose |
+| --- | --- | --- |
+| Ingestion | Azure Data Factory | Schedule and coordinate data movement |
+| Storage | Azure Data Lake Storage | Land and retain source and curated data |
+| Transformation | Azure Databricks / Spark | Validate, clean and transform data |
+| Analytics | Synapse / Power BI | Query, model and present trusted data |
+
+### Delivery practices
+
+Make pipeline runs repeatable, validate data before publishing, and keep code and configuration under version control. Use separate development and production environments with controlled promotion.
+
+| Practice | Simple check |
 | --- | --- |
-| Build pipelines across Azure services | Data Factory orchestration, data lake storage, Spark transformations and Synapse serving |
-| Build within Microsoft Fabric | OneLake, lakehouses, Fabric pipelines and access to a Fabric workspace |
-| Extend Power BI into analytics engineering | Data preparation, reporting models and semantic-model management |
+| Incremental loads | Can a retry avoid duplicates or missed records? |
+| Data quality | Are schema, keys, row counts and required fields checked? |
+| Deployment | Was the change reviewed and tested before promotion? |
+| Security | Does each workload identity have only needed access? |
 
-### Microsoft exams and course completion
+### Operating practices
 
-Microsoft retired DP-203 on 31 March 2025. DP-700 is the exam for Microsoft Certified: Fabric Data Engineer Associate. Ask SkillKoder what completion certificate, exam preparation or voucher terms apply to your batch. Sources: [DP-203 retirement](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-203) and [DP-700 credential](https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-700/).
+Monitor freshness, failures, data quality and runtime. Keep a short runbook that explains how to diagnose, recover and communicate a delayed or incomplete dataset.
+
+| Signal | Monitor | First response |
+| --- | --- | --- |
+| Freshness | Latest source and publish timestamps | Check source arrival and dependencies |
+| Pipeline health | Failures, retries and run duration | Identify the failed activity and error type |
+| Data quality | Nulls, duplicates and reconciliation | Hold or quarantine invalid output |
+| Performance | Job duration and query latency | Inspect workload changes before scaling |
+
+### Azure services or Microsoft Fabric?
+
+Azure services provide separate components for teams that need those boundaries and controls. Fabric combines analytics experiences around OneLake; choose after comparing workload, governance, skills, cost and operating needs.
+
+| Consideration | Azure services | Microsoft Fabric |
+| --- | --- | --- |
+| Architecture | Compose services for each workload | Use connected analytics experiences |
+| Operations | Coordinate monitoring across services | Operate within Fabric workspaces and capacity |
+| Decision point | Existing Azure standards or specific service needs | Integrated analytics workflow fits the requirement |
 
 ## Frequently asked questions
 
