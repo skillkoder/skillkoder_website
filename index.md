@@ -1,10 +1,11 @@
-# AI and software built for your business.
+# SkillKoder Academy
 
-> We build AI assistants, workflow automations and custom software that connect your systems and take manual work off your team’s plate.
+> Premium Data, AI and Analytics training for career-ready professionals. Learn live with mentors, build a real project portfolio, and get placement support across Data Analytics, Data Science, Generative AI and Azure Data Engineering.
 
 Canonical page: https://skillkoder.com/
 
-- AI Solutions — chatbots, assistants, document intelligence and predictive models
-- Automations — workflows, integrations and reporting that run themselves
-- Business Solutions — CRMs, dashboards and custom web applications
-- SkillKoder Academy — live, project-based Data and AI courses
+- Live instructor-led classes
+- Project-based portfolio
+- Career guidance and placement support
+- Tools covered: Python, SQL, Excel, Power BI, Tableau, ChatGPT, Azure
+- Roles you can target: Data Analyst, Data Scientist, AI Developer, Azure Data Engineer

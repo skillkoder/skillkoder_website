@@ -135,6 +135,22 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 | Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
+## PySpark & Apache Spark: execution model and performance tuning
+
+### Why Spark jobs slow down (and how to diagnose them)
+
+Spark uses lazy evaluation: transformations build a logical plan and nothing executes until an action triggers a job. Most slow Spark jobs come from unnecessary shuffles, data skew or producing thousands of tiny files.
+
+| Symptom in Spark UI | Root cause | Fix to try first |
+| --- | --- | --- |
+| One task runs 10x longer than others | Data skew on a join or groupBy key | Use broadcast() for small tables, enable AQE, or salt skewed keys |
+| Huge shuffle read/write | Wide transformations like join or distinct | Filter early, drop unused columns and avoid repartition() when coalesce() suffices |
+| Slow downstream reads | Small-file problem from frequent appends | Compact output files and choose sensible partition columns |
+
+### repartition() vs coalesce()
+
+Use `repartition(n)` when you need balanced partitions or are increasing partition count (triggers a full shuffle). Use `coalesce(n)` when reducing partition count before writing files to ADLS or Delta Lake without paying for a full shuffle.
+
 ## Frequently asked questions
 
 ### What does PySpark training cover?

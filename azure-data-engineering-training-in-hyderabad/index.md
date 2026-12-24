@@ -379,6 +379,17 @@ Choose the Azure course if you want to build across Data Factory, Azure storage,
 
 Compare the platforms in the [Azure Data Engineering and Microsoft Fabric guide](https://skillkoder.com/blog/azure-data-engineering-microsoft-fabric/), or see the [Azure data engineer career guide](https://skillkoder.com/careers/azure-data-engineer/) for typical responsibilities.
 
+## Tools
+
+- Azure Data Factory
+- Azure Data Lake Storage
+- Azure Databricks
+- PySpark
+- Azure Synapse Analytics
+- Microsoft Fabric
+- SQL
+- Power BI
+
 ## Frequently asked questions
 
 ### Is the Azure Data Engineering course available in Hyderabad?

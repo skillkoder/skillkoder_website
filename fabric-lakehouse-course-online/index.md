@@ -138,6 +138,22 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 | Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
+## Microsoft Fabric Lakehouse: OneLake, shortcuts and Direct Lake
+
+### Files, managed tables and OneLake shortcuts
+
+A Fabric Lakehouse combines unstructured **Files** storage with governed **Tables** stored in Delta format inside OneLake. You get both Spark notebook access and an automatic read-only SQL analytics endpoint over the same tables.
+
+| Fabric Lakehouse feature | How teams use it |
+| --- | --- |
+| OneLake shortcuts | Point to ADLS Gen2 or another workspace without copying duplicate files |
+| SQL analytics endpoint | Run T-SQL queries and views directly over Delta tables for analysts |
+| Direct Lake mode | Feed Power BI semantic models directly from Delta Parquet files in OneLake |
+
+### When to pick Lakehouse over Warehouse
+
+Pick a Fabric Lakehouse when your pipelines rely on [PySpark](https://skillkoder.com/pyspark-course-online/), mixed file formats (JSON, CSV, Parquet) or machine learning notebooks. If your team is strictly SQL-first and needs full T-SQL DML, compare the [Fabric Data Warehouse path](https://skillkoder.com/fabric-data-warehouse-course-online/).
+
 ## Frequently asked questions
 
 ### What does Fabric Lakehouse training cover?

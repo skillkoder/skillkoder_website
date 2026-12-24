@@ -18,7 +18,7 @@ Example source: Billing help guide
 
 **Live training.** Live, project-based courses in Data Analytics, Data Science, Generative AI and Azure Data Engineering.
 
-[Explore courses](https://skillkoder.com/academy/)
+[Explore courses](https://skillkoder.com/)
 
 ### SkillKoder AI Assistant
 

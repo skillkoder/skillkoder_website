@@ -136,6 +136,22 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 | Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
+## Microsoft Fabric Data Warehouse: T-SQL modelling and serving
+
+### SQL-first analytics in OneLake
+
+Unlike a Lakehouse (centred on Spark notebooks), a Fabric Data Warehouse gives SQL developers and BI teams full T-SQL DDL/DML, multi-table transactions and dimensional modelling stored openly as Delta tables in OneLake.
+
+| Comparison point | Fabric Lakehouse | Fabric Data Warehouse |
+| --- | --- | --- |
+| Primary authoring language | PySpark, Spark SQL, Scala | Full T-SQL (DDL and DML) |
+| Storage format | Delta Parquet in OneLake | Delta Parquet in OneLake |
+| Best fit | Engineering pipelines, raw files, mixed formats | Star schemas, governed SQL views, BI teams |
+
+### Modelling discipline
+
+Design clear fact and dimension tables at a stated grain, avoid `SELECT *` in semantic models, and separate raw staging schemas from reporting schemas so downstream Power BI dashboards stay fast and trustworthy.
+
 ## Frequently asked questions
 
 ### What does Fabric Data Warehouse training cover?

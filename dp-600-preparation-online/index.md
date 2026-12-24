@@ -138,6 +138,22 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 | Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
+## DP-600 Fabric Analytics Engineer: exam map and study checks
+
+### How DP-600 differs from DP-700
+
+DP-600 tests your ability to turn curated Fabric stores into fast, governed enterprise analytics — especially semantic models, DAX, Direct Lake performance and deployment lifecycles. If your target role is heavy on ingestion pipelines and Spark, review [DP-700 preparation](https://skillkoder.com/dp-700-preparation-online/) or read our [DP-203 retired: DP-700 vs DP-600 guide](https://skillkoder.com/blog/dp-203-retired-dp-700-vs-dp-600/).
+
+| DP-600 focus area | What to practise hands-on |
+| --- | --- |
+| Maintain a data analytics solution | Workspace security, sensitivity labels, Git and deployment pipelines |
+| Prepare data | Choose Lakehouse vs Warehouse, ingest via Dataflows Gen2/pipelines, cleanse with SQL or PySpark |
+| Implement and manage semantic models | Star schema relationships, DAX measures, Direct Lake vs Import/DirectQuery and RLS |
+
+### Readiness check
+
+Certification is awarded by Microsoft upon passing the official exam; always verify the latest skills outline and pricing on Microsoft Learn before booking.
+
 ## Frequently asked questions
 
 ### What does DP-600 Preparation training cover?

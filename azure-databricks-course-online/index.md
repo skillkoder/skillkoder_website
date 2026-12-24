@@ -138,6 +138,29 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 | Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
+## Azure Databricks & Delta Lake: medallion architecture and tuning
+
+### Medallion architecture in Databricks
+
+Teams structure Delta tables into three progressive layers so raw data stays replayable while business dashboards query clean, reconciled metrics.
+
+**Databricks medallion pipeline**
+
+1. **Bronze (Raw):** Append-only ingested files with load timestamps
+2. **Silver (Cleaned):** Deduplicated, typed and schema-enforced Delta tables
+3. **Gold (Curated):** Star-schema facts, dimensions and business KPIs
+
+| Delta Lake capability | Problem it solves |
+| --- | --- |
+| ACID transaction log | Prevents half-written corrupt tables during concurrent reads and writes |
+| MERGE upserts | Handles slowly changing dimensions and late-arriving updates cleanly |
+| Schema enforcement | Blocks unexpected bad column types before they break BI reports |
+| Time travel | Lets you audit or roll back to an earlier table version after a bad load |
+
+### Cost and cluster hygiene
+
+Use job clusters rather than leaving all-purpose interactive clusters running overnight, enable auto-termination, and check the Spark UI for skew or small-file bloat before bumping cluster size. Pair Databricks with [PySpark optimisation patterns](https://skillkoder.com/pyspark-course-online/) for reliable production runs.
+
 ## Frequently asked questions
 
 ### What does Azure Databricks training cover?

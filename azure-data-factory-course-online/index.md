@@ -136,6 +136,30 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 | Typical first roles | Data Analyst, BI Analyst, Reporting Analyst | Data Scientist, ML Engineer, Applied Data Analyst | Generative AI Engineer, AI Application Developer, LLM Engineer | Azure Data Engineer, Cloud Data Engineer, Analytics Engineer |
 | Choose it if | You want to analyse data and report on it. | You want to build predictive models. | You want to build AI applications. | You prefer infrastructure and pipelines to analysis. |
 
+## Azure Data Factory (ADF): pipeline design, triggers and monitoring
+
+### How an incremental ADF pipeline works
+
+Most real-world ETL interviews ask how you move only new or changed rows safely without creating duplicates when a job retries.
+
+**ADF incremental load flow**
+
+1. **Lookup:** Read the last successful watermark from control table
+2. **Copy Activity:** Query source rows greater than the watermark
+3. **Stage in ADLS:** Land Parquet or CSV files in a dated folder
+4. **Validate:** Check row counts, schema and required columns
+5. **Update Watermark:** Commit new timestamp only after downstream success
+
+| Integration Runtime | Where it runs | Typical use |
+| --- | --- | --- |
+| Azure IR | Microsoft-managed cloud compute | Cloud-to-cloud movement (ADLS, Synapse, Azure SQL) |
+| Self-Hosted IR | On-premises or VNet VM | Pulling data from SQL Server or Oracle behind a firewall |
+| Azure-SSIS IR | Managed SSIS cluster | Lift-and-shift of existing SSIS packages |
+
+### Production checklist for ADF pipelines
+
+Parameterise linked services, datasets and environments so the same pipeline promotes cleanly from Dev to Test and Prod via Git and [Azure DevOps](https://skillkoder.com/azure-devops-course-online/). Store credentials in Azure Key Vault and authenticate using Managed Identities rather than hard-coded keys.
+
 ## Frequently asked questions
 
 ### What does Azure Data Factory training cover?
