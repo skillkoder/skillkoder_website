@@ -1,9 +1,9 @@
 # DP-700 Preparation Course Online
 
-> The DP-700 Preparation learning path focuses on study areas for microsoft’s fabric data engineer associate exam: ingestion, lakehouse and warehouse implementation, real-time data, security, and environment operations. It is intended for Data engineers who already work with SQL, Python or Spark and are preparing to assess their Fabric engineering skills. This page outlines example learning areas and project ideas. Contact SkillKoder to confirm whether this topic runs as a standalone batch, plus the current syllabus, duration, fees, lab access, and any exam preparation before enrolling.
+> DP-700 Preparation training covers Study areas for Microsoft’s Fabric Data Engineer Associate exam: ingestion, Lakehouse and Warehouse implementation, real-time data, security, and environment operations. It suits Data engineers who already work with SQL, Python or Spark and are preparing to assess their Fabric engineering skills. Ask SkillKoder about upcoming batches, labs and exam preparation.
 
 Canonical page: https://skillkoder.com/dp-700-preparation-online/  
-Last updated:   
+Last updated: 7 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Microsoft Fabric program](https://skillkoder.com/microsoft-fabric-course-online/).
@@ -13,7 +13,7 @@ This is a focused route within the [Microsoft Fabric program](https://skillkoder
 - **Focus:** Study areas for Microsoft’s Fabric Data Engineer Associate exam: ingestion, Lakehouse and Warehouse implementation, real-time data, security, and environment operations.
 - **Starting point:** Practical data engineering experience is recommended. Confirm whether the current SkillKoder batch includes DP-700 exam preparation.
 - **Course availability:** Ask SkillKoder to confirm the next batch and whether this topic is delivered as a standalone course.
-- **Syllabus and labs:** Confirm the current syllabus, software access and any cloud capacity requirements before enrolling.
+- **Syllabus and labs:** Review the outline below; confirm hands-on coverage, software access and any cloud capacity requirements for the current batch.
 - **Exam preparation:** Confirm whether instructor-led exam preparation, practice assessments or vouchers are included.
 - **Fee and schedule:** Contact SkillKoder for the current fee, duration and timetable.
 
@@ -64,7 +64,7 @@ Relate DP-700 Preparation skills to a role or certification goal without treatin
 
 ## DP-700 Preparation learning outline
 
-These are illustrative learning areas based on the topic. Ask SkillKoder for the current batch syllabus and confirm which modules are taught hands-on.
+This outline describes the course topics. Confirm the next batch schedule and which topics include guided hands-on practice with SkillKoder.
 
 ### 1. Ingest and orchestrate
 
@@ -126,7 +126,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 ## How it works
 
 1. **Discuss your goal.** Tell SkillKoder how you plan to use DP-700 Preparation and what you already know.
-2. **Confirm the details.** Ask for the current syllabus, batch schedule, duration, fees, trainer format and lab requirements.
+2. **Confirm the details.** Review the outline and ask about the next batch schedule, trainer format, hands-on labs and any exam details.
 3. **Choose after reviewing the scope.** Compare the confirmed learning outcomes with your role or exam goal before enrolling.
 
 ## Which SkillKoder program fits you?
@@ -175,7 +175,7 @@ Certification is awarded by Microsoft after passing its exam; training does not 
 
 ### What does DP-700 Preparation training cover?
 
-DP-700 Preparation learning can include Study areas for Microsoft’s Fabric Data Engineer Associate exam: ingestion, Lakehouse and Warehouse implementation, real-time data, security, and environment operations. The exact modules and practical exercises depend on the current batch, so request the latest syllabus before enrolling.
+The outline above covers Study areas for Microsoft’s Fabric Data Engineer Associate exam: ingestion, Lakehouse and Warehouse implementation, real-time data, security, and environment operations. Ask SkillKoder which topics include guided hands-on practice in the next batch.
 
 ### Who should take a DP-700 Preparation course?
 

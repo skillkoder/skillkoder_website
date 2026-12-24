@@ -1,6 +1,6 @@
-# Data Analytics Course in Hyderabad
+# Online Data Analytics Course in Hyderabad
 
-> Learn to clean data in Excel, write SQL queries, analyse records with Python and build dashboards in Power BI and Tableau. Join live online classes with IST batch options and placement assistance.
+> Learn to clean data in Excel, write SQL queries, analyse records with Python and build dashboards in Power BI and Tableau. Current batches are online; Hyderabad classroom delivery is planned.
 
 Canonical page: https://skillkoder.com/data-analytics-course-in-hyderabad/
 
@@ -78,7 +78,7 @@ See the [full Data Analytics curriculum](https://skillkoder.com/data-analytics-c
 
 ## Data Analytics course fees and batches
 
-SkillKoder’s Data Analytics course fee is ₹20,000. The listed program length is 12 weeks, with pace varying by batch. Classes are live online, with early-morning, evening and weekend IST options. Session recordings are available for revision. [Contact SkillKoder](https://skillkoder.com/contact/) for the next batch schedule.
+SkillKoder’s Data Analytics course fee is ₹20,000. The listed program length is 12 weeks, with pace varying by batch. Current batches are online; Hyderabad classroom delivery is planned but is not currently available. [Contact SkillKoder](https://skillkoder.com/contact/) for the next online batch details.
 
 ## Career support
 
@@ -106,9 +106,9 @@ Yes. The course starts with the foundations of SQL and Python. Basic spreadsheet
 
 The SkillKoder Data Analytics course fee is ₹20,000.
 
-### Do you have a classroom in Hyderabad?
+### Can I attend this course in a Hyderabad classroom?
 
-No. All classes are live and online. We are based in Hyderabad, which is why our batch timings and job-market guidance are built around the city, but you attend remotely.
+Current Data Analytics batches are online. Hyderabad classroom delivery is planned, but no classroom batch is currently available. Contact SkillKoder to register interest.
 
 ### Are the batch timings suitable if I work in HITEC City?
 

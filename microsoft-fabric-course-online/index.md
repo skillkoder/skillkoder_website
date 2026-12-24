@@ -64,47 +64,63 @@ Explain permissions, scheduled runs and how to investigate a failure.
 
 ## Microsoft Fabric learning roadmap
 
-Use these topics to plan your learning and confirm the actual batch syllabus with SkillKoder.
+Follow the data path from a Fabric workspace through ingestion, engineering, storage, analytics and governed reporting. Confirm the next batch schedule and which topics include guided hands-on practice with SkillKoder.
 
-### 1. Workspace and OneLake
+### 1. Fabric workspaces, OneLake and capacity
 
-Understand where data, compute and permissions fit.
+Understand the shared storage layer and the workspace controls around Fabric items.
 
-- Workspaces and capacity
-- OneLake and shortcuts
-- Files, tables and access
+- Workspaces, items and domains
+- OneLake files, tables and shortcuts
+- Capacity concepts and access boundaries
 
-### 2. Pipelines and dataflows
+### 2. Ingest and prepare data
 
-Map source data into reusable ingestion and preparation steps.
+Choose a suitable Fabric path for bringing source data into an analytics workflow.
 
-- Fabric Data Factory pipelines
-- Schedules and monitoring
+- Fabric Data Factory pipelines and activities
 - Dataflows Gen2 and Power Query
+- Parameters, incremental loads and run monitoring
 
-### 3. Lakehouse and Spark
+### 3. Lakehouse engineering with Spark
 
-Prepare clean Delta tables with a reproducible transformation.
+Transform data into maintained tables using Lakehouse and notebook workflows.
 
-- Lakehouse files and tables
-- Spark notebooks and PySpark
-- Validation and incremental loading concepts
+- Lakehouse files, Delta tables and medallion layers
+- Spark notebooks and PySpark transformations
+- Data quality, incremental processing and table maintenance
 
-### 4. Warehouse and Power BI
+### 4. Warehouse and SQL analytics
 
-Serve reporting data and define reusable business measures.
+Build SQL-oriented analytical structures and understand how Fabric serves them.
 
-- Warehouse and T-SQL
-- Facts and dimensions
-- Semantic models and Direct Lake concepts
+- Warehouse and SQL analytics endpoint
+- T-SQL, staging and dimensional models
+- Query behavior and performance checks
 
-### 5. Governance and operations
+### 5. Real-time analytics
 
-Review how data is accessed, refreshed and maintained.
+Review the Fabric components used when data needs to be explored as events arrive.
 
-- Workspace permissions and lineage
-- Run history and failure investigation
-- Capacity and performance considerations
+- Eventstreams and Eventhouse concepts
+- KQL databases and queries
+- Real-time dashboards and alerting
+
+### 6. Semantic models and Power BI
+
+Prepare governed analytical models and reports for business users.
+
+- Model relationships, measures and DAX
+- Direct Lake concepts and storage modes
+- Report validation and model performance
+
+### 7. Security, deployment and operations
+
+Manage access, promote changes and observe platform workloads.
+
+- Workspace permissions, lineage and sensitivity
+- Git integration and deployment pipelines
+- Capacity monitoring, troubleshooting and recovery
 
 ## Tools you will learn
 

@@ -4,7 +4,7 @@
 
 Canonical page: https://skillkoder.com/blog/what-is-data-analytics/
 
-Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
+Published: 2026-08-01 · Updated: 2026-12-08 · Author: SkillKoder
 
 Data analytics is the practice of examining data in order to answer a question that someone actually cares about. That is the whole definition. Everything else — the tools, the dashboards, the job titles — is machinery built around that one activity.
 

@@ -4,7 +4,7 @@
 
 Canonical page: https://skillkoder.com/blog/sql-for-data-analytics-beginners/
 
-Published: 2026-12-08 · Updated: 2026-12-08 · Author: SkillKoder
+Published: 2026-12-08 · Updated: 2026-12-24 · Author: SkillKoder
 
 SQL is how analysts ask a relational database for the rows and summaries they need. The first useful goal is not knowing every command; it is being able to turn a clear business question into a query and explain what the result includes.
 
@@ -47,6 +47,46 @@ NULL means a value is missing or unknown. It does not equal zero, and a comparis
 3. Check row counts and a few individual records before grouping.
 4. Add one aggregation or join, then compare totals with a simple baseline.
 5. Write a one-sentence explanation of what the result does and does not show.
+
+## Practice questions: apply the SQL patterns
+
+1. Using the orders table, return the latest order for each customer. If two orders share a date, use order_id to make the ordering deterministic.
+2. Using the customers and orders tables, list customers who have never placed an order.
+3. Before trusting a revenue-by-segment total after a join, identify a check that would reveal duplicated customer rows.
+
+### Worked query: latest order for each customer
+
+```sql
+WITH ranked_orders AS (
+  SELECT
+    customer_id,
+    order_id,
+    order_date,
+    amount,
+    ROW_NUMBER() OVER (
+      PARTITION BY customer_id
+      ORDER BY order_date DESC, order_id DESC
+    ) AS row_num
+  FROM orders
+)
+SELECT customer_id, order_id, order_date, amount
+FROM ranked_orders
+WHERE row_num = 1;
+```
+
+The window function ranks orders within each customer. Filtering to row_num = 1 keeps one latest row per customer; the order_id tie-breaker makes the result repeatable when dates match.
+
+### Worked query: customers with no orders
+
+```sql
+SELECT c.customer_id, c.customer_name
+FROM customers AS c
+LEFT JOIN orders AS o
+  ON o.customer_id = c.customer_id
+WHERE o.order_id IS NULL;
+```
+
+A LEFT JOIN keeps every customer, including those with no matching order. The NULL filter selects only the unmatched customers. Check that order_id is a non-nullable key before using it as the match test.
 
 A query that runs successfully can still answer the wrong question. Clear definitions, careful joins and basic reconciliation are what make SQL useful in analysis, rather than a collection of syntax exercises.
 

@@ -1,6 +1,6 @@
 # Generative AI Training in Hyderabad
 
-> Learn LLMs, Prompt Engineering, RAG, LangChain and Agentic AI through practical application development: live, instructor-led and online, for learners in Hyderabad and across India.
+> Learn LLMs, prompt engineering, RAG, LangChain and AI agents through practical application development. Current batches are online; Hyderabad classroom delivery is planned.
 
 Canonical page: https://skillkoder.com/generative-ai-training-in-hyderabad/
 
@@ -18,7 +18,7 @@ SkillKoder's Generative AI training is a 3-month, live, instructor-led online pr
 - **Course completion certificate** and **placement assistance**.
 - **Weekday, early-morning, evening and weekend IST batches**, plus a **free demo class** before you pay.
 
-> **This is online training** SkillKoder classes are delivered live and online, not from a classroom in Hyderabad. We are based in Hyderabad, so the batch timings and the hiring context on this page are built around the city — but you attend from wherever you are.
+> **Online now; Hyderabad classroom planned** All current batches are online. Hyderabad classroom delivery is planned but is not currently available; register interest if you would prefer a future classroom batch.
 
 ## Upcoming batches, duration and fees
 
@@ -27,7 +27,7 @@ SkillKoder's Generative AI training is a 3-month, live, instructor-led online pr
 | Course fee | ₹20,000 |
 | Duration | 3 months. Weekday and weekend batches move at different paces, so confirm the schedule of your batch. |
 | Batch timings | Early-morning and evening IST slots on weekdays, plus weekend batches |
-| Format | Live online classes with an instructor. Every session is recorded. |
+| Format | Current batches are online. Hyderabad classroom delivery is planned, not currently available. |
 | Next batch | Start dates are shared on a call. Book a free demo to hear the next start date and seats available. |
 | Try it first | Free demo class, no obligation |
 
@@ -319,13 +319,13 @@ Not sure this is the right course? Compare it with the two closest SkillKoder pr
 
 ## Frequently asked questions
 
-### Is there a classroom in Hyderabad for these classes?
+### Can I attend Generative AI training in a Hyderabad classroom?
 
-SkillKoder is based in Hyderabad and delivers this course live online. You attend remotely, with weekday and weekend batch options in IST.
+Current Generative AI batches are online. Hyderabad classroom delivery is planned but is not currently available; contact SkillKoder to register interest.
 
 ### What are the Generative AI course fees in Hyderabad?
 
-The Generative AI course fee is ₹20,000, the same for learners in Hyderabad and elsewhere because classes are online. Ask SkillKoder for the current timetable.
+The Generative AI course fee is ₹20,000. Current batches are online; contact SkillKoder for the next batch timetable.
 
 ### How long does the Hyderabad Generative AI course take?
 
@@ -337,7 +337,7 @@ Yes. Batches run in early-morning, evening and weekend IST slots, and every live
 
 ### How can I compare Generative AI courses in Hyderabad?
 
-Compare live interaction, instructor feedback, the projects you can demonstrate, and the full fee. Ask whether training is classroom or online and attend a demo to see how projects are taught.
+Compare live interaction, instructor feedback, the projects you can demonstrate, and the full fee. Current SkillKoder batches are online; attend a demo to see how projects are taught.
 
 ### Can freshers and non-IT learners join the Hyderabad batch?
 

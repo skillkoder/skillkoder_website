@@ -1,9 +1,9 @@
 # DP-600 Preparation Course Online
 
-> The DP-600 Preparation learning path focuses on a study pathway for the dp-600 analytics-focused fabric exam, with attention to data stores, transformations, semantic models, security, and analytics delivery. It is intended for Analytics engineers and BI developers with practical Fabric experience planning certification study. This page outlines example learning areas and project ideas. Contact SkillKoder to confirm whether this topic runs as a standalone batch, plus the current syllabus, duration, fees, lab access, and any exam preparation before enrolling.
+> DP-600 Preparation training covers A study pathway for the DP-600 analytics-focused Fabric exam, with attention to data stores, transformations, semantic models, security, and analytics delivery. It suits Analytics engineers and BI developers with practical Fabric experience planning certification study. Ask SkillKoder about upcoming batches, labs and exam preparation.
 
 Canonical page: https://skillkoder.com/dp-600-analytics-preparation/  
-Last updated:   
+Last updated: 7 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Microsoft Fabric program](https://skillkoder.com/microsoft-fabric-course-online/).
@@ -13,7 +13,7 @@ This is a focused route within the [Microsoft Fabric program](https://skillkoder
 - **Focus:** A study pathway for the DP-600 analytics-focused Fabric exam, with attention to data stores, transformations, semantic models, security, and analytics delivery.
 - **Starting point:** SQL, DAX, semantic modelling, and Fabric familiarity are recommended. Confirm instructor-led exam prep availability with SkillKoder.
 - **Course availability:** Ask SkillKoder to confirm the next batch and whether this topic is delivered as a standalone course.
-- **Syllabus and labs:** Confirm the current syllabus, software access and any cloud capacity requirements before enrolling.
+- **Syllabus and labs:** Review the outline below; confirm hands-on coverage, software access and any cloud capacity requirements for the current batch.
 - **Exam preparation:** Confirm whether instructor-led exam preparation, practice assessments or vouchers are included.
 - **Fee and schedule:** Contact SkillKoder for the current fee, duration and timetable.
 
@@ -64,7 +64,7 @@ Relate DP-600 Preparation skills to a role or certification goal without treatin
 
 ## DP-600 Preparation learning outline
 
-These are illustrative learning areas based on the topic. Ask SkillKoder for the current batch syllabus and confirm which modules are taught hands-on.
+This outline describes the course topics. Confirm the next batch schedule and which topics include guided hands-on practice with SkillKoder.
 
 ### 1. Data preparation and storage
 
@@ -124,7 +124,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 ## How it works
 
 1. **Discuss your goal.** Tell SkillKoder how you plan to use DP-600 Preparation and what you already know.
-2. **Confirm the details.** Ask for the current syllabus, batch schedule, duration, fees, trainer format and lab requirements.
+2. **Confirm the details.** Review the outline and ask about the next batch schedule, trainer format, hands-on labs and any exam details.
 3. **Choose after reviewing the scope.** Compare the confirmed learning outcomes with your role or exam goal before enrolling.
 
 ## Which SkillKoder program fits you?
@@ -141,7 +141,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 
 ### What does DP-600 Preparation training cover?
 
-DP-600 Preparation learning can include A study pathway for the DP-600 analytics-focused Fabric exam, with attention to data stores, transformations, semantic models, security, and analytics delivery. The exact modules and practical exercises depend on the current batch, so request the latest syllabus before enrolling.
+The outline above covers A study pathway for the DP-600 analytics-focused Fabric exam, with attention to data stores, transformations, semantic models, security, and analytics delivery. Ask SkillKoder which topics include guided hands-on practice in the next batch.
 
 ### Who should take a DP-600 Preparation course?
 

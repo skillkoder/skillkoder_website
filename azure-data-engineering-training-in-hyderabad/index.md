@@ -1,6 +1,6 @@
 # Azure Data Engineering Course in Hyderabad
 
-> Build and monitor cloud data pipelines in SkillKoder’s live online course for Hyderabad learners. Start with Data Factory and Azure Data Lake Storage, transform data with Databricks and Spark, and serve it through Synapse and Power BI.
+> Build and monitor cloud data pipelines with Data Factory, Azure Data Lake Storage, Databricks, Spark and Synapse. Current batches are online; Hyderabad classroom delivery is planned.
 
 Canonical page: https://skillkoder.com/azure-data-engineering-training-in-hyderabad/
 
@@ -363,7 +363,7 @@ Organize SQL files, record changes and prepare project documentation in a shared
 
 ## Fees, batch schedules and lab access
 
-**Course fee: ₹20,000.** SkillKoder delivers the course live online and records the sessions. Ask for the next batch timings in IST, the recording access period and the lab requirements.
+**Course fee: ₹20,000.** Current batches are online; Hyderabad classroom delivery is planned but not currently available. Ask for the next online batch timing, recording access period and lab requirements.
 
 ## Certification and career support
 
@@ -383,11 +383,11 @@ Compare the platforms in the [Azure Data Engineering and Microsoft Fabric guide]
 
 ### Is the Azure Data Engineering course available in Hyderabad?
 
-Yes. Hyderabad learners attend live online classes. Ask SkillKoder for the current batch timetable in IST.
+Current Azure Data Engineering batches are online. Hyderabad classroom delivery is planned but is not currently available; contact SkillKoder to register interest.
 
 ### What are the Azure Data Engineering course fees in Hyderabad?
 
-SkillKoder's live online Azure Data Engineering course costs ₹20,000.
+The course fee is ₹20,000. Current batches are online; contact SkillKoder for the next batch timetable.
 
 ### Can I join without an Azure background?
 
@@ -471,7 +471,7 @@ ETL transforms data before loading it into its destination. ELT loads data first
 
 ### What is Delta Lake?
 
-Delta Lake is a storage layer for data lake tables that supports reliable reads and updates. Ask whether it is covered in the current batch.
+The Azure Data Engineering project outline includes a bronze-silver-gold data flow in Delta Lake using Databricks and PySpark. Ask SkillKoder which hands-on steps are available in the next batch.
 
 ### Does the syllabus cover streaming?
 

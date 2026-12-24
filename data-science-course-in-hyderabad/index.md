@@ -1,6 +1,6 @@
-# Data Science Course in Hyderabad
+# Online Data Science Course in Hyderabad
 
-> Use Python and statistics to build machine learning models, measure how they perform and explain your results. Join live online classes with portfolio projects and placement assistance.
+> Use Python and statistics to build machine learning models, measure how they perform and explain your results. Current batches are online; Hyderabad classroom delivery is planned.
 
 Canonical page: https://skillkoder.com/data-science-course-in-hyderabad/
 
@@ -8,8 +8,8 @@ Canonical page: https://skillkoder.com/data-science-course-in-hyderabad/
 
 - **Course fee:** ₹20,000
 - **Listed duration:** 16 weeks
-- **Format:** Live online with recordings
-- **Batch options:** Weekdays and weekends, IST
+- **Format:** Current batches are online; Hyderabad classroom delivery is planned
+- **Batch timings:** Contact SkillKoder for current online batch times
 - **Starting point:** Basic Python and school-level maths
 - **Certificate:** SkillKoder course completion certificate
 
@@ -86,7 +86,7 @@ SkillKoder offers resume and LinkedIn review, portfolio guidance and mock interv
 
 ## Course fees and batch timings
 
-SkillKoder lists the Data Science course in Hyderabad at ₹20,000 for a 16-week program. Classes are live online, with early-morning, evening and weekend IST options and session recordings. [Contact SkillKoder](https://skillkoder.com/contact/) to confirm the next batch timetable.
+SkillKoder lists the Data Science course in Hyderabad at ₹20,000 for a 16-week program. Current batches are online; Hyderabad classroom delivery is planned but is not currently available. [Contact SkillKoder](https://skillkoder.com/contact/) for the next online batch timetable.
 
 ## Other programs for Hyderabad learners
 
@@ -102,9 +102,9 @@ When comparing the Data Science course in Hyderabad with other SkillKoder progra
 
 The SkillKoder Data Science course fee is ₹20,000.
 
-### Are classes held in a Hyderabad classroom?
+### Can I attend Data Science classes in a Hyderabad classroom?
 
-Classes are live online. Hyderabad learners can attend remotely and use session recordings for revision.
+Current Data Science batches are online. Hyderabad classroom delivery is planned but is not currently available; contact SkillKoder to register interest.
 
 ### What should I know before joining the Data Science course?
 

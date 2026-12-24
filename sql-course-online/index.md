@@ -1,9 +1,9 @@
 # SQL Course Online
 
-> The SQL learning path focuses on sql for querying, validating, and shaping analytical data, from filtering and joins to ctes, window functions, and query reasoning. It is intended for Beginners, analysts, and aspiring data engineers who want a practical foundation in relational data. This page outlines example learning areas and project ideas. Contact SkillKoder to confirm whether this topic runs as a standalone batch, plus the current syllabus, duration, fees, lab access, and any exam preparation before enrolling.
+> SQL training covers SQL for querying, validating, and shaping analytical data, from filtering and joins to CTEs, window functions, and query reasoning. It suits Beginners, analysts, and aspiring data engineers who want a practical foundation in relational data. The listed course fee is ₹20,000. The listed duration is 1 month. Ask SkillKoder about upcoming batches, labs and exam preparation.
 
 Canonical page: https://skillkoder.com/sql-course-online/  
-Last updated:   
+Last updated: 7 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Data Analytics program](https://skillkoder.com/data-analytics-course-online/).
@@ -13,8 +13,10 @@ This is a focused route within the [Data Analytics program](https://skillkoder.c
 - **Focus:** SQL for querying, validating, and shaping analytical data, from filtering and joins to CTEs, window functions, and query reasoning.
 - **Starting point:** No prior SQL experience is required; basic computer familiarity is enough to start.
 - **Course availability:** Ask SkillKoder to confirm the next batch and whether this topic is delivered as a standalone course.
-- **Syllabus and labs:** Confirm the current syllabus, software access and any cloud capacity requirements before enrolling.
-- **Fee and schedule:** Contact SkillKoder for the current fee, duration and timetable.
+- **Syllabus and labs:** Review the outline below; confirm hands-on coverage, software access and any cloud capacity requirements for the current batch.
+- **Course fee:** ₹20,000
+- **Duration:** 1 month
+- **Next batch:** Contact SkillKoder for the next start date and timetable.
 
 ## Questions to resolve when learning SQL
 
@@ -63,30 +65,31 @@ Relate SQL skills to a role or certification goal without treating course comple
 
 ## SQL learning outline
 
-These are illustrative learning areas based on the topic. Ask SkillKoder for the current batch syllabus and confirm which modules are taught hands-on.
+This outline describes the course topics. Confirm the next batch schedule and which topics include guided hands-on practice with SkillKoder.
 
-### 1. Query and filter records
+### 1. Query and shape relational data
 
-Build accurate queries and understand how conditions affect results.
+Build accurate queries from selected columns through conditional results.
 
-- SELECT, WHERE and ordering
-- NULLs and data types
-- CASE expressions
+- SELECT, filtering, sorting and aliases
+- Data types, NULLs and CASE expressions
+- Scalar and aggregate functions
 
-### 2. Join and summarise data
+### 2. Combine data and structure analysis
 
-Combine tables and answer grouped business questions.
+Join related tables and organise multi-step queries.
 
 - Inner and outer joins
-- Grouping and aggregates
-- Subqueries and CTEs
+- Grouping, HAVING and subqueries
+- Common table expressions
 
-### 3. Analyse and improve queries
+### 3. Advanced analysis and query quality
 
-Use advanced SQL patterns to solve practical data tasks.
+Use analytical SQL patterns and check results for correctness.
 
-- Window functions
-- Query plans and indexes
+- Window functions and ranking
+- Stored procedure concepts
+- Query plans, indexes and optimisation
 - Validation and reconciliation
 
 ## Tools you will learn
@@ -101,13 +104,13 @@ Use advanced SQL patterns to solve practical data tasks.
 
 ### Practice idea 1
 
-Answer a set of business questions using a multi-table schema. Confirm whether comparable guided project work is included in the current batch.
+Answer a set of business questions using a multi-table schema.
 
 ### Practice idea 2
 
-Write window-function queries and reconcile totals against source records. Confirm whether comparable guided project work is included in the current batch.
+Write window-function queries and reconcile totals against source records.
 
-Examples are learning prompts, not a promise of a specific client project or lab environment.
+These are guided SQL practice tasks, not client or production projects.
 
 ## Roles that use these skills
 
@@ -122,7 +125,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 ## How it works
 
 1. **Discuss your goal.** Tell SkillKoder how you plan to use SQL and what you already know.
-2. **Confirm the details.** Ask for the current syllabus, batch schedule, duration, fees, trainer format and lab requirements.
+2. **Confirm the details.** Review the outline and ask about the next batch schedule, trainer format, hands-on labs and any exam details.
 3. **Choose after reviewing the scope.** Compare the confirmed learning outcomes with your role or exam goal before enrolling.
 
 ## Which SkillKoder program fits you?
@@ -139,7 +142,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 
 ### What does SQL training cover?
 
-SQL learning can include SQL for querying, validating, and shaping analytical data, from filtering and joins to CTEs, window functions, and query reasoning. The exact modules and practical exercises depend on the current batch, so request the latest syllabus before enrolling.
+The outline above covers SQL for querying, validating, and shaping analytical data, from filtering and joins to CTEs, window functions, and query reasoning. Ask SkillKoder which topics include guided hands-on practice in the next batch.
 
 ### Who should take a SQL course?
 

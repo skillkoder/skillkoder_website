@@ -1,9 +1,9 @@
 # Fabric Data Warehouse Course Online
 
-> The Fabric Data Warehouse learning path focuses on sql-first warehousing in fabric: warehouse structures, loading patterns, t-sql analysis, security, and semantic models for reporting. It is intended for SQL developers, BI professionals, and analytics engineers building reporting-ready data models. This page outlines example learning areas and project ideas. Contact SkillKoder to confirm whether this topic runs as a standalone batch, plus the current syllabus, duration, fees, lab access, and any exam preparation before enrolling.
+> Fabric Data Warehouse training covers SQL-first warehousing in Fabric: warehouse structures, loading patterns, T-SQL analysis, security, and semantic models for reporting. It suits SQL developers, BI professionals, and analytics engineers building reporting-ready data models. Ask SkillKoder about upcoming batches, labs and exam preparation.
 
 Canonical page: https://skillkoder.com/fabric-data-warehouse-course-online/  
-Last updated:   
+Last updated: 7 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Microsoft Fabric program](https://skillkoder.com/microsoft-fabric-course-online/).
@@ -13,7 +13,7 @@ This is a focused route within the [Microsoft Fabric program](https://skillkoder
 - **Focus:** SQL-first warehousing in Fabric: warehouse structures, loading patterns, T-SQL analysis, security, and semantic models for reporting.
 - **Starting point:** Working SQL and basic relational modelling are recommended.
 - **Course availability:** Ask SkillKoder to confirm the next batch and whether this topic is delivered as a standalone course.
-- **Syllabus and labs:** Confirm the current syllabus, software access and any cloud capacity requirements before enrolling.
+- **Syllabus and labs:** Review the outline below; confirm hands-on coverage, software access and any cloud capacity requirements for the current batch.
 - **Fee and schedule:** Contact SkillKoder for the current fee, duration and timetable.
 
 ## Questions to resolve when learning Fabric Data Warehouse
@@ -63,7 +63,7 @@ Relate Fabric Data Warehouse skills to a role or certification goal without trea
 
 ## Fabric Data Warehouse learning outline
 
-These are illustrative learning areas based on the topic. Ask SkillKoder for the current batch syllabus and confirm which modules are taught hands-on.
+This outline describes the course topics. Confirm the next batch schedule and which topics include guided hands-on practice with SkillKoder.
 
 ### 1. Warehouse foundations
 
@@ -123,7 +123,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 ## How it works
 
 1. **Discuss your goal.** Tell SkillKoder how you plan to use Fabric Data Warehouse and what you already know.
-2. **Confirm the details.** Ask for the current syllabus, batch schedule, duration, fees, trainer format and lab requirements.
+2. **Confirm the details.** Review the outline and ask about the next batch schedule, trainer format, hands-on labs and any exam details.
 3. **Choose after reviewing the scope.** Compare the confirmed learning outcomes with your role or exam goal before enrolling.
 
 ## Which SkillKoder program fits you?
@@ -140,7 +140,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 
 ### What does Fabric Data Warehouse training cover?
 
-Fabric Data Warehouse learning can include SQL-first warehousing in Fabric: warehouse structures, loading patterns, T-SQL analysis, security, and semantic models for reporting. The exact modules and practical exercises depend on the current batch, so request the latest syllabus before enrolling.
+The outline above covers SQL-first warehousing in Fabric: warehouse structures, loading patterns, T-SQL analysis, security, and semantic models for reporting. Ask SkillKoder which topics include guided hands-on practice in the next batch.
 
 ### Who should take a Fabric Data Warehouse course?
 

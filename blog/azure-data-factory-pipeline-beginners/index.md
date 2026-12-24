@@ -4,11 +4,11 @@
 
 Canonical page: https://skillkoder.com/blog/azure-data-factory-pipeline-beginners/
 
-Published: 2026-12-08 · Updated: 2026-12-08 · Author: SkillKoder
+Published: 2026-12-08 · Updated: 2026-12-24 · Author: SkillKoder
 
 Azure Data Factory (ADF) is a managed service for orchestrating data movement and transformation workflows. A beginner project can start with one clear task: copy a file from a source location into a destination and make the run observable. The point is to learn the pieces and their responsibilities, not to click through a wizard without understanding it.
 
-## Know the building blocks
+## Step 1: Know the building blocks
 
 - **Linked service:** connection information for a data store or compute service. Credentials should be managed securely, not pasted into notes or source control.
 - **Dataset:** a named view of the data you want to read or write, such as a folder and file format.
@@ -16,21 +16,21 @@ Azure Data Factory (ADF) is a managed service for orchestrating data movement an
 - **Activity:** an operation such as copying data or invoking a transformation.
 - **Trigger:** a schedule or event that starts a pipeline run.
 
-## Plan a small copy workflow
+## Step 2: Plan a small copy workflow
 
 Write down the source, destination, expected file format, naming convention and what should happen when a file is missing. For a learning exercise, use a small sample dataset and a development environment. A pipeline should have a defined input and output before you configure its connectors.
 
-## Connect and configure
+## Step 3: Connect and configure
 
 Create or select linked services for the source and destination, then define datasets that point to the relevant files or tables. Add a Copy Data activity to a pipeline and map the source and sink datasets. Preview a small sample where supported, and confirm the schema and file format rather than assuming the defaults match.
 
-## Parameterise repeated runs
+## Step 4: Parameterise repeated runs
 
 Hard-coded paths work for one test but become awkward when the same workflow needs to process different dates or files. Pipeline and dataset parameters let you pass values at run time. Start with one parameter, such as a folder date, and test that the value reaches the correct source or destination path.
 
 > **Keep the first version simple** Test one known file end-to-end before adding schedules, complex branching or multiple transformations. When something fails, a small pipeline makes the cause easier to isolate.
 
-## Test, monitor and recover
+## Step 5: Test, monitor and recover
 
 Run the pipeline manually with a controlled input. Check the activity status, duration, rows read and rows written, then verify the destination itself. A green run is not proof that the data is complete or correct. Compare record counts or a few key values with the source.
 

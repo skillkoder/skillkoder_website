@@ -1,9 +1,9 @@
 # PySpark Course Online
 
-> The PySpark learning path focuses on pyspark for practical data engineering: dataframes, transformations, joins, partitions, file formats, data quality, and batch or streaming workloads. It is intended for Python developers, analysts, and data engineers learning distributed data processing. This page outlines example learning areas and project ideas. Contact SkillKoder to confirm whether this topic runs as a standalone batch, plus the current syllabus, duration, fees, lab access, and any exam preparation before enrolling.
+> PySpark training covers PySpark for practical data engineering: DataFrames, transformations, joins, partitions, file formats, data quality, and batch or streaming workloads. It suits Python developers, analysts, and data engineers learning distributed data processing. The listed course fee is ₹20,000. The listed duration is 1 month. Ask SkillKoder about upcoming batches, labs and exam preparation.
 
 Canonical page: https://skillkoder.com/pyspark-course-online/  
-Last updated:   
+Last updated: 7 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Azure Data Engineering program](https://skillkoder.com/azure-data-engineering-course-online/).
@@ -13,8 +13,10 @@ This is a focused route within the [Azure Data Engineering program](https://skil
 - **Focus:** PySpark for practical data engineering: DataFrames, transformations, joins, partitions, file formats, data quality, and batch or streaming workloads.
 - **Starting point:** Python fundamentals and basic SQL are recommended.
 - **Course availability:** Ask SkillKoder to confirm the next batch and whether this topic is delivered as a standalone course.
-- **Syllabus and labs:** Confirm the current syllabus, software access and any cloud capacity requirements before enrolling.
-- **Fee and schedule:** Contact SkillKoder for the current fee, duration and timetable.
+- **Syllabus and labs:** Review the outline below; confirm hands-on coverage, software access and any cloud capacity requirements for the current batch.
+- **Course fee:** ₹20,000
+- **Duration:** 1 month
+- **Next batch:** Contact SkillKoder for the next start date and timetable.
 
 ## Questions to resolve when learning PySpark
 
@@ -63,31 +65,31 @@ Relate PySpark skills to a role or certification goal without treating course co
 
 ## PySpark learning outline
 
-These are illustrative learning areas based on the topic. Ask SkillKoder for the current batch syllabus and confirm which modules are taught hands-on.
+This outline describes the course topics. Confirm the next batch schedule and which topics include guided hands-on practice with SkillKoder.
 
-### 1. PySpark and DataFrames
+### 1. Spark sessions and DataFrames
 
-Read structured data and reason about transformations.
+Use PySpark to inspect and transform structured data.
 
-- Spark sessions and DataFrames
-- Schemas and data types
-- Select, filter and aggregate
+- Spark sessions and notebooks
+- Schemas, types and DataFrame operations
+- Filtering, aggregation and joins
 
-### 2. Joins and scalable transformations
+### 2. Distributed transformations
 
-Build multi-step transformations and consider distributed execution.
+Build multi-step transformations with attention to execution and data quality.
 
-- Joins and window functions
-- Partitions and shuffles
-- Null handling and data quality
+- Window operations and reusable functions
+- Partitions, shuffles and skew
+- Null handling and validation
 
-### 3. Storage and pipeline patterns
+### 3. Lakehouse storage and jobs
 
-Connect notebooks to durable outputs and repeatable jobs.
+Connect notebook work to durable tables and repeatable processing.
 
-- Parquet and Delta concepts
-- Incremental processing
-- Batch and streaming overview
+- Parquet and Delta Lake concepts
+- Incremental and batch processing
+- Structured streaming foundations
 
 ## Tools you will learn
 
@@ -103,13 +105,9 @@ Connect notebooks to durable outputs and repeatable jobs.
 
 ### Practice idea 1
 
-Clean and join multiple source files into a curated PySpark dataset. Confirm whether comparable guided project work is included in the current batch.
+Practise the bronze-silver-gold Delta Lake flow used in the Azure Data Engineering program, implementing transformations in PySpark.
 
-### Practice idea 2
-
-Explain a partitioning choice and add checks for missing or duplicate records. Confirm whether comparable guided project work is included in the current batch.
-
-Examples are learning prompts, not a promise of a specific client project or lab environment.
+The confirmed medallion flow belongs to Azure Data Engineering; no separate PySpark-only project has been confirmed.
 
 ## Roles that use these skills
 
@@ -124,7 +122,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 ## How it works
 
 1. **Discuss your goal.** Tell SkillKoder how you plan to use PySpark and what you already know.
-2. **Confirm the details.** Ask for the current syllabus, batch schedule, duration, fees, trainer format and lab requirements.
+2. **Confirm the details.** Review the outline and ask about the next batch schedule, trainer format, hands-on labs and any exam details.
 3. **Choose after reviewing the scope.** Compare the confirmed learning outcomes with your role or exam goal before enrolling.
 
 ## Which SkillKoder program fits you?
@@ -141,7 +139,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 
 ### What does PySpark training cover?
 
-PySpark learning can include PySpark for practical data engineering: DataFrames, transformations, joins, partitions, file formats, data quality, and batch or streaming workloads. The exact modules and practical exercises depend on the current batch, so request the latest syllabus before enrolling.
+The outline above covers PySpark for practical data engineering: DataFrames, transformations, joins, partitions, file formats, data quality, and batch or streaming workloads. Ask SkillKoder which topics include guided hands-on practice in the next batch.
 
 ### Who should take a PySpark course?
 

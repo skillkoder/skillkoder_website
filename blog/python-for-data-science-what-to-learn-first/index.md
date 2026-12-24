@@ -4,7 +4,7 @@
 
 Canonical page: https://skillkoder.com/blog/python-for-data-science-what-to-learn-first/
 
-Published: 2026-12-08 · Updated: 2026-12-08 · Author: SkillKoder
+Published: 2026-12-08 · Updated: 2026-12-24 · Author: SkillKoder
 
 Python is widely used in data science because its ecosystem makes it practical to inspect data, automate analysis and build models. Beginners often lose momentum by trying to learn every language feature before touching a dataset. A better approach is to learn a small foundation, then apply it to a real question.
 

@@ -24,7 +24,7 @@ Canonical page: https://skillkoder.com/courses/
 - [Azure Data Factory Course](https://skillkoder.com/azure-data-factory-course-online/): Azure Data Factory: learn Azure Data Factory, Pipelines, Triggers. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [Azure Databricks Course](https://skillkoder.com/azure-databricks-course-online/): Azure Databricks: learn Azure Databricks, Apache Spark, PySpark. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [Azure Administrator Course](https://skillkoder.com/azure-administrator-course-online/): Azure Administrator: learn Microsoft Azure, Microsoft Entra ID, Azure Storage. Confirm current course availability, syllabus and lab access with SkillKoder.
-- [Azure DevOps Course](https://skillkoder.com/azure-devops-course-online/): Azure DevOps: learn Azure DevOps, Git, Repositories. Confirm current course availability, syllabus and lab access with SkillKoder.
+- [Azure DevOps Course](https://skillkoder.com/azure-devops-course-online/): Learn Azure Boards, Repos, Git and CI/CD pipelines online. Fee ₹20,000; one-month outline. Ask SkillKoder about the next batch.
 - [Fabric Training Course](https://skillkoder.com/fabric-training-online/): Fabric Training: learn Microsoft Fabric, OneLake, Fabric Data Factory. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [Fabric Data Engineering Course](https://skillkoder.com/fabric-data-engineering-course-online/): Fabric Data Engineering: learn Microsoft Fabric, OneLake, Fabric Data Factory. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [Fabric Data Factory Course](https://skillkoder.com/fabric-data-factory-course-online/): Fabric Data Factory: learn Fabric Data Factory, Pipelines, Dataflows Gen2. Confirm current course availability, syllabus and lab access with SkillKoder.
@@ -38,7 +38,7 @@ Canonical page: https://skillkoder.com/courses/
 - [Data Warehouse Course](https://skillkoder.com/data-warehouse-course-online/): Data Warehouse: learn SQL, Dimensional modelling, Data warehouse. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [DP-600 Preparation Course](https://skillkoder.com/dp-600-analytics-preparation/): Study DP-600 topics for Fabric analytics engineers, including models, security and deployment. Confirm instructor-led prep with SkillKoder.
 - [DP-700 Preparation Course](https://skillkoder.com/dp-700-analytics-preparation/): Study DP-700 topics for Fabric data engineers, including ingestion, Spark, governance and operations. Confirm prep availability with SkillKoder.
-- [PySpark Course](https://skillkoder.com/pyspark-course-online/): PySpark: learn PySpark, Apache Spark, Python. Confirm current course availability, syllabus and lab access with SkillKoder.
-- [Apache Spark Course](https://skillkoder.com/apache-spark-course-online/): Apache Spark: learn Apache Spark, PySpark, DataFrames. Confirm current course availability, syllabus and lab access with SkillKoder.
-- [SQL Course](https://skillkoder.com/sql-course-online/): SQL: learn SQL, Joins, Aggregations. Confirm current course availability, syllabus and lab access with SkillKoder.
+- [PySpark Course](https://skillkoder.com/pyspark-course-online/): Learn PySpark DataFrames, transformations, joins, Delta Lake and distributed processing online. Fee ₹20,000; one month.
+- [Apache Spark Course](https://skillkoder.com/apache-spark-course-online/): Learn Spark execution, DataFrames, Spark SQL, Delta Lake and job monitoring online. Fee ₹20,000; one month.
+- [SQL Course](https://skillkoder.com/sql-course-online/): Learn SQL queries, joins, CTEs, window functions and query optimisation online. Fee ₹20,000; one month.
 - [Python Course](https://skillkoder.com/python-course-online/): Python: learn Python, pandas, NumPy. Confirm current course availability, syllabus and lab access with SkillKoder.

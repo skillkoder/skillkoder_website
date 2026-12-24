@@ -1,9 +1,9 @@
 # Azure Databricks Course Online
 
-> The Azure Databricks learning path focuses on databricks and apache spark concepts for transforming data at scale, including notebooks, pyspark, delta tables, and lakehouse design patterns. It is intended for Python or SQL learners, ETL developers, and analysts preparing to work with distributed data processing. This page outlines example learning areas and project ideas. Contact SkillKoder to confirm whether this topic runs as a standalone batch, plus the current syllabus, duration, fees, lab access, and any exam preparation before enrolling.
+> Azure Databricks training covers Databricks and Apache Spark concepts for transforming data at scale, including notebooks, PySpark, Delta tables, and lakehouse design patterns. It suits Python or SQL learners, ETL developers, and analysts preparing to work with distributed data processing. Ask SkillKoder about upcoming batches, labs and exam preparation.
 
 Canonical page: https://skillkoder.com/azure-databricks-course-online/  
-Last updated:   
+Last updated: 7 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Azure Data Engineering program](https://skillkoder.com/azure-data-engineering-course-online/).
@@ -13,7 +13,7 @@ This is a focused route within the [Azure Data Engineering program](https://skil
 - **Focus:** Databricks and Apache Spark concepts for transforming data at scale, including notebooks, PySpark, Delta tables, and lakehouse design patterns.
 - **Starting point:** Basic Python or SQL is useful. Confirm the current batch’s environment and lab access before enrolling.
 - **Course availability:** Ask SkillKoder to confirm the next batch and whether this topic is delivered as a standalone course.
-- **Syllabus and labs:** Confirm the current syllabus, software access and any cloud capacity requirements before enrolling.
+- **Syllabus and labs:** Review the outline below; confirm hands-on coverage, software access and any cloud capacity requirements for the current batch.
 - **Fee and schedule:** Contact SkillKoder for the current fee, duration and timetable.
 
 ## Questions to resolve when learning Azure Databricks
@@ -63,7 +63,7 @@ Relate Azure Databricks skills to a role or certification goal without treating 
 
 ## Azure Databricks learning outline
 
-These are illustrative learning areas based on the topic. Ask SkillKoder for the current batch syllabus and confirm which modules are taught hands-on.
+This outline describes the course topics. Confirm the next batch schedule and which topics include guided hands-on practice with SkillKoder.
 
 ### 1. Spark and distributed data
 
@@ -125,7 +125,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 ## How it works
 
 1. **Discuss your goal.** Tell SkillKoder how you plan to use Azure Databricks and what you already know.
-2. **Confirm the details.** Ask for the current syllabus, batch schedule, duration, fees, trainer format and lab requirements.
+2. **Confirm the details.** Review the outline and ask about the next batch schedule, trainer format, hands-on labs and any exam details.
 3. **Choose after reviewing the scope.** Compare the confirmed learning outcomes with your role or exam goal before enrolling.
 
 ## Which SkillKoder program fits you?
@@ -142,7 +142,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 
 ### What does Azure Databricks training cover?
 
-Azure Databricks learning can include Databricks and Apache Spark concepts for transforming data at scale, including notebooks, PySpark, Delta tables, and lakehouse design patterns. The exact modules and practical exercises depend on the current batch, so request the latest syllabus before enrolling.
+The outline above covers Databricks and Apache Spark concepts for transforming data at scale, including notebooks, PySpark, Delta tables, and lakehouse design patterns. Ask SkillKoder which topics include guided hands-on practice in the next batch.
 
 ### Who should take a Azure Databricks course?
 

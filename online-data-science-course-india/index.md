@@ -59,7 +59,7 @@ SkillKoder charges ₹20,000 per course.
 
 ### Can I join from any city in India?
 
-Yes. All programs are delivered live online in IST, so your location does not affect access. The only thing that varies by city is the local job market, which our career support takes into account.
+Yes. Current live online batches run in IST, so learners can join from anywhere. Hyderabad classroom delivery is planned but is not currently available.
 
 ### Are recordings provided if I miss a live class?
 

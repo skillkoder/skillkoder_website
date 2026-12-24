@@ -92,9 +92,18 @@ The Silver layer contains data that has been checked and standardised. Teams may
 
 The Gold layer contains refined datasets shaped for specific analytics, reporting or downstream applications. It should make metric definitions and important business rules understandable to the people using the data.
 
-## A retail data analytics example
+## Example project: retail data analytics (illustrative)
 
 Consider a retailer with stores across India and separate records for sales, customers, inventory, payments and returns. A cloud data solution could bring these sources together, organise the data and provide a consistent foundation for analysis.
+
+**Illustrative source-to-report data flow**
+
+1. **Sources:** Sales, customer, inventory and returns records
+2. **Ingest:** Azure Data Factory or Fabric Data Factory
+3. **Store:** Azure Data Lake Storage or OneLake
+4. **Transform:** Databricks/Spark or Fabric engineering tools
+5. **Serve:** Synapse or Fabric Warehouse, as appropriate
+6. **Report:** Power BI measures and dashboards
 
 1. Ingest store and business-system data using pipelines.
 2. Land source data in a lakehouse on OneLake or an Azure data lake, depending on the architecture.
@@ -147,6 +156,8 @@ Data platforms are moving toward more integrated analytics, automated workflows,
 ## Conclusion
 
 Azure provides a broad set of cloud services for designing data architectures, while Microsoft Fabric brings engineering, analytics and reporting experiences together. Learning SQL, Python, pipelines, storage, Spark and Lakehouse concepts gives you a foundation for working with either approach. Build small projects, validate your results and be ready to explain why each design choice fits the use case.
+
+Explore the [Azure Data Engineering course](https://skillkoder.com/azure-data-engineering-course-online/) and the [Microsoft Fabric course](https://skillkoder.com/microsoft-fabric-course-online/) to compare the learning paths.
 
 Build practical Azure data engineering skills with guided work in Azure Data Factory, Azure storage, Databricks and modern data platforms. [Explore the Azure Data Engineering course](https://skillkoder.com/azure-data-engineering-course-online/)
 

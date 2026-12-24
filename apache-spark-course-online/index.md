@@ -1,9 +1,9 @@
 # Apache Spark Course Online
 
-> The Apache Spark learning path focuses on apache spark fundamentals for distributed data processing: execution, dataframes, partitions, joins, storage formats, and workload troubleshooting. It is intended for Developers and data practitioners preparing to process datasets beyond single-machine workflows. This page outlines example learning areas and project ideas. Contact SkillKoder to confirm whether this topic runs as a standalone batch, plus the current syllabus, duration, fees, lab access, and any exam preparation before enrolling.
+> Apache Spark training covers Apache Spark fundamentals for distributed data processing: execution, DataFrames, partitions, joins, storage formats, and workload troubleshooting. It suits Developers and data practitioners preparing to process datasets beyond single-machine workflows. The listed course fee is ₹20,000. The listed duration is 1 month. Ask SkillKoder about upcoming batches, labs and exam preparation.
 
 Canonical page: https://skillkoder.com/apache-spark-course-online/  
-Last updated:   
+Last updated: 7 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Azure Data Engineering program](https://skillkoder.com/azure-data-engineering-course-online/).
@@ -13,8 +13,10 @@ This is a focused route within the [Azure Data Engineering program](https://skil
 - **Focus:** Apache Spark fundamentals for distributed data processing: execution, DataFrames, partitions, joins, storage formats, and workload troubleshooting.
 - **Starting point:** Basic programming experience in Python or Scala and working SQL are useful.
 - **Course availability:** Ask SkillKoder to confirm the next batch and whether this topic is delivered as a standalone course.
-- **Syllabus and labs:** Confirm the current syllabus, software access and any cloud capacity requirements before enrolling.
-- **Fee and schedule:** Contact SkillKoder for the current fee, duration and timetable.
+- **Syllabus and labs:** Review the outline below; confirm hands-on coverage, software access and any cloud capacity requirements for the current batch.
+- **Course fee:** ₹20,000
+- **Duration:** 1 month
+- **Next batch:** Contact SkillKoder for the next start date and timetable.
 
 ## Questions to resolve when learning Apache Spark
 
@@ -63,31 +65,31 @@ Relate Apache Spark skills to a role or certification goal without treating cour
 
 ## Apache Spark learning outline
 
-These are illustrative learning areas based on the topic. Ask SkillKoder for the current batch syllabus and confirm which modules are taught hands-on.
+This outline describes the course topics. Confirm the next batch schedule and which topics include guided hands-on practice with SkillKoder.
 
-### 1. Distributed processing concepts
+### 1. Spark architecture and execution
 
-Understand how Spark plans and executes work across partitions.
+Understand how a Spark application turns transformations into distributed work.
 
-- Driver and executors
-- Lazy transformations and actions
-- Partitioning and shuffles
+- Driver, executors and jobs
+- Lazy evaluation and execution plans
+- Partitions, stages and shuffles
 
-### 2. DataFrames and query work
+### 2. Structured data processing
 
-Use structured APIs for practical transformations.
+Use DataFrames and Spark SQL for common analytical transformations.
 
-- Read and write datasets
-- Joins, aggregations and windows
-- Schema and data quality
+- Read and write common file formats
+- Joins, aggregations and window operations
+- Schemas and data-quality checks
 
-### 3. Performance and reliability
+### 3. Storage, performance and operations
 
-Find common sources of slow or fragile jobs.
+Recognise practical choices that affect reliable job runs.
 
-- File sizes and partition counts
-- Caching and query plans
-- Retries and job monitoring
+- Delta Lake concepts and table writes
+- Partition sizing, caching and query plans
+- Failure handling and job monitoring
 
 ## Tools you will learn
 
@@ -104,13 +106,9 @@ Find common sources of slow or fragile jobs.
 
 ### Practice idea 1
 
-Transform a multi-file dataset with Spark and validate row counts. Confirm whether comparable guided project work is included in the current batch.
+Practise the bronze-silver-gold data flow in Delta Lake under Databricks, validating each layer.
 
-### Practice idea 2
-
-Inspect a query plan and explain one opportunity to reduce unnecessary shuffles. Confirm whether comparable guided project work is included in the current batch.
-
-Examples are learning prompts, not a promise of a specific client project or lab environment.
+This medallion flow belongs to Azure Data Engineering; it is not a separate confirmed Apache Spark project.
 
 ## Roles that use these skills
 
@@ -125,7 +123,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 ## How it works
 
 1. **Discuss your goal.** Tell SkillKoder how you plan to use Apache Spark and what you already know.
-2. **Confirm the details.** Ask for the current syllabus, batch schedule, duration, fees, trainer format and lab requirements.
+2. **Confirm the details.** Review the outline and ask about the next batch schedule, trainer format, hands-on labs and any exam details.
 3. **Choose after reviewing the scope.** Compare the confirmed learning outcomes with your role or exam goal before enrolling.
 
 ## Which SkillKoder program fits you?
@@ -142,7 +140,7 @@ Career guide: https://skillkoder.com/careers/azure-data-engineer/
 
 ### What does Apache Spark training cover?
 
-Apache Spark learning can include Apache Spark fundamentals for distributed data processing: execution, DataFrames, partitions, joins, storage formats, and workload troubleshooting. The exact modules and practical exercises depend on the current batch, so request the latest syllabus before enrolling.
+The outline above covers Apache Spark fundamentals for distributed data processing: execution, DataFrames, partitions, joins, storage formats, and workload troubleshooting. Ask SkillKoder which topics include guided hands-on practice in the next batch.
 
 ### Who should take a Apache Spark course?
 

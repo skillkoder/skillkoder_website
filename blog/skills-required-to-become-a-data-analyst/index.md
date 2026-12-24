@@ -10,7 +10,7 @@ Search this question and you will find lists of twenty skills, which is unhelpfu
 
 What follows is ordered by how much difference it makes to whether you get hired.
 
-## Tier 1: you will not be hired without these
+## Data analyst skills: what employers assess first
 
 ### SQL
 
@@ -61,6 +61,10 @@ Rarely listed as a skill and constantly assessed in interviews. Deciding what to
 - **Big data tooling.** Spark and Hadoop are engineering concerns. Add them if a role requires it.
 - **Certification collecting.** One relevant certification is fine. Six is a signal that you have been studying instead of building.
 - **Advanced statistics.** Diminishing returns until you are doing modelling work.
+
+## Data analyst qualifications: degree, experience and portfolio
+
+Employers set qualifications role by role. Some job descriptions ask for a particular degree or prior experience; others focus more on practical skills and relevant work. There is no single qualification that applies to every data analyst role. Read the requirements for the jobs you want, then show evidence through relevant experience, a clear portfolio and the ability to explain your decisions.
 
 ## The portfolio matters more than any single skill
 

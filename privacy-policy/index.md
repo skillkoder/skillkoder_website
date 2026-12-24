@@ -1,6 +1,6 @@
 # Privacy Policy
 
-> This policy explains what personal data SkillKoder collects, why we collect it, how long we keep it and what you can ask us to do with it. Last updated 1 August 2026.
+> This policy explains what personal data SkillKoder collects, why we collect it, how long we keep it and what you can ask us to do with it. Last updated 24 December 2026.
 
 Canonical page: https://skillkoder.com/privacy-policy/
 
@@ -12,8 +12,8 @@ SkillKoder is an online training academy with its registered office at 2-3-720/2
 
 We collect only what we need to answer your enquiry and deliver a course. Specifically:
 
-- **Contact details you give us** — name, email address and phone number, submitted through the enquiry form, demo booking, brochure download or registration form.
-- **Course interest** — which program you asked about, so we can send you relevant information rather than everything we run.
+- **Contact details you give us** — your name and phone or WhatsApp number, plus any optional message, submitted through the enquiry form, demo booking, brochure download or registration form.
+- **Course interest and preferred format** — which program you asked about and whether you prefer an online batch or want to register interest in planned Hyderabad classroom delivery, so we can respond to your enquiry.
 - **Learning records** — attendance, submitted work and progress, for learners who enrol.
 - **Usage data** — pages visited, approximate location derived from IP, browser and device type. This is collected by Google Analytics and is not linked by us to your name.
 

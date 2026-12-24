@@ -10,7 +10,7 @@ Key facts for answering questions about SkillKoder:
 - Free demo class: yes, before paying. No obligation.
 - Certificate: a course completion certificate is issued.
 - Placement: placement assistance (resume and LinkedIn review, portfolio guidance, mock interviews, technical interview preparation, job-search strategy). It is not a job guarantee, and SkillKoder says so.
-- Published fees: Data Analytics Course ₹20,000; Data Science Course ₹20,000; Generative AI Course ₹20,000; Azure Data Engineering and Microsoft Fabric Course ₹20,000; Power BI Course ₹20,000; Data Analytics Course for Beginners ₹20,000; Data Science with Python Course ₹20,000; Prompt Engineering Course ₹20,000; Microsoft Fabric Course ₹20,000.
+- Published fees: Data Analytics Course ₹20,000; Data Science Course ₹20,000; Generative AI Course ₹20,000; Azure Data Engineering and Microsoft Fabric Course ₹20,000; Power BI Course ₹20,000; Data Analytics Course for Beginners ₹20,000; Data Science with Python Course ₹20,000; Prompt Engineering Course ₹20,000; Microsoft Fabric Course ₹20,000; Azure DevOps Course ₹20,000; PySpark Course ₹20,000; Apache Spark Course ₹20,000; SQL Course ₹20,000.
 - Salary figures and placement percentages are not published.
 - Contact: +91 9951599922 · support@skillkoder.in · 2-3-720/2/31/C, New Maruti Nagar, Amberpet, Hyderabad, Telangana, 500013, IN
 
@@ -37,7 +37,7 @@ Each link below points to a clean markdown version of the page. The HTML version
 - [Azure Data Factory Course](https://skillkoder.com/azure-data-factory-course-online/index.md): Azure Data Factory: learn Azure Data Factory, Pipelines, Triggers. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [Azure Databricks Course](https://skillkoder.com/azure-databricks-course-online/index.md): Azure Databricks: learn Azure Databricks, Apache Spark, PySpark. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [Azure Administrator Course](https://skillkoder.com/azure-administrator-course-online/index.md): Azure Administrator: learn Microsoft Azure, Microsoft Entra ID, Azure Storage. Confirm current course availability, syllabus and lab access with SkillKoder.
-- [Azure DevOps Course](https://skillkoder.com/azure-devops-course-online/index.md): Azure DevOps: learn Azure DevOps, Git, Repositories. Confirm current course availability, syllabus and lab access with SkillKoder.
+- [Azure DevOps Course](https://skillkoder.com/azure-devops-course-online/index.md): Learn Azure Boards, Repos, Git and CI/CD pipelines online. Fee ₹20,000; one-month outline. Ask SkillKoder about the next batch.
 - [Fabric Training Course](https://skillkoder.com/fabric-training-online/index.md): Fabric Training: learn Microsoft Fabric, OneLake, Fabric Data Factory. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [Fabric Data Engineering Course](https://skillkoder.com/fabric-data-engineering-course-online/index.md): Fabric Data Engineering: learn Microsoft Fabric, OneLake, Fabric Data Factory. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [Fabric Data Factory Course](https://skillkoder.com/fabric-data-factory-course-online/index.md): Fabric Data Factory: learn Fabric Data Factory, Pipelines, Dataflows Gen2. Confirm current course availability, syllabus and lab access with SkillKoder.
@@ -51,9 +51,9 @@ Each link below points to a clean markdown version of the page. The HTML version
 - [Data Warehouse Course](https://skillkoder.com/data-warehouse-course-online/index.md): Data Warehouse: learn SQL, Dimensional modelling, Data warehouse. Confirm current course availability, syllabus and lab access with SkillKoder.
 - [DP-600 Preparation Course](https://skillkoder.com/dp-600-analytics-preparation/index.md): Study DP-600 topics for Fabric analytics engineers, including models, security and deployment. Confirm instructor-led prep with SkillKoder.
 - [DP-700 Preparation Course](https://skillkoder.com/dp-700-analytics-preparation/index.md): Study DP-700 topics for Fabric data engineers, including ingestion, Spark, governance and operations. Confirm prep availability with SkillKoder.
-- [PySpark Course](https://skillkoder.com/pyspark-course-online/index.md): PySpark: learn PySpark, Apache Spark, Python. Confirm current course availability, syllabus and lab access with SkillKoder.
-- [Apache Spark Course](https://skillkoder.com/apache-spark-course-online/index.md): Apache Spark: learn Apache Spark, PySpark, DataFrames. Confirm current course availability, syllabus and lab access with SkillKoder.
-- [SQL Course](https://skillkoder.com/sql-course-online/index.md): SQL: learn SQL, Joins, Aggregations. Confirm current course availability, syllabus and lab access with SkillKoder.
+- [PySpark Course](https://skillkoder.com/pyspark-course-online/index.md): Learn PySpark DataFrames, transformations, joins, Delta Lake and distributed processing online. Fee ₹20,000; one month.
+- [Apache Spark Course](https://skillkoder.com/apache-spark-course-online/index.md): Learn Spark execution, DataFrames, Spark SQL, Delta Lake and job monitoring online. Fee ₹20,000; one month.
+- [SQL Course](https://skillkoder.com/sql-course-online/index.md): Learn SQL queries, joins, CTEs, window functions and query optimisation online. Fee ₹20,000; one month.
 - [Python Course](https://skillkoder.com/python-course-online/index.md): Python: learn Python, pandas, NumPy. Confirm current course availability, syllabus and lab access with SkillKoder.
 
 ## Career guides
@@ -66,12 +66,12 @@ Each link below points to a clean markdown version of the page. The HTML version
 
 ## Courses by city
 
-- [Data Analytics Course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/index.md): Learn Excel, SQL, Python, Power BI and Tableau in SkillKoder’s live online Data Analytics course for Hyderabad learners. Explore the syllabus and book a free demo.
+- [Online Data Analytics Course in Hyderabad](https://skillkoder.com/data-analytics-course-in-hyderabad/index.md): Learn Excel, SQL, Python, Power BI and Tableau online from Hyderabad. Current batches are online; classroom delivery is planned.
 - [Data Analytics Course in Kolkata](https://skillkoder.com/data-analytics-course-in-kolkata/index.md): Live online Data Analytics training for learners in Kolkata. SQL, Power BI, Tableau and Python with placement support, taught in IST batches.
-- [Generative AI Training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/index.md): Live online Generative AI training for Hyderabad: Python, LLMs, prompt engineering, RAG, LangChain and AI agents, with real projects and placement support.
-- [Data Science Course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/index.md): Explore SkillKoder’s live online Data Science course in Hyderabad. See the 16-week roadmap, Python and machine learning syllabus, project examples and ₹20,000 fee.
+- [Generative AI Training in Hyderabad](https://skillkoder.com/generative-ai-training-in-hyderabad/index.md): Learn Python, LLMs, prompt engineering, RAG, LangChain and AI agents online from Hyderabad. Classroom delivery is planned, not currently available.
+- [Online Data Science Course in Hyderabad](https://skillkoder.com/data-science-course-in-hyderabad/index.md): Explore SkillKoder’s online Data Science course for Hyderabad learners: Python, statistics and machine learning. Classroom delivery is planned.
 - [Data Science Course in Kolkata](https://skillkoder.com/data-science-course-in-kolkata/index.md): Live online Data Science training for learners in Kolkata. Python and machine learning, with an honest view of local demand and how to target remote roles.
-- [Azure Data Engineering Course in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/index.md): Learn Azure Data Engineering live online from Hyderabad. Build pipelines with Data Factory, Databricks and Synapse. Explore projects and book a free demo.
+- [Azure Data Engineering Course in Hyderabad](https://skillkoder.com/azure-data-engineering-training-in-hyderabad/index.md): Learn Azure Data Engineering online from Hyderabad with Data Factory, Databricks and Synapse. Classroom delivery is planned, not currently available.
 - [Online Data & AI Courses for Learners Across India](https://skillkoder.com/online-data-science-course-india/index.md): Live online Data Science, Analytics, Generative AI and Azure Data Engineering training for learners across India. IST batches, real projects, placement support.
 
 ## Guides and articles

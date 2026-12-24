@@ -84,6 +84,8 @@ Move data into Azure Data Lake Storage with Data Factory and inspect the pipelin
 Clean, join and reshape data in Databricks and explain how processing changes when events arrive continuously.
 
 - Databricks Spark development
+- PySpark transformations and Delta Lake
+- Bronze, silver and gold data layers
 - Structured streaming and batch processing
 
 ### 3. Store, model and serve
@@ -126,6 +128,10 @@ Build a scheduled Data Factory pipeline that lands source data in Azure Data Lak
 ### A Spark transformation in Databricks
 
 Clean and reshape data using Spark in Databricks. Explain the transformation steps and compare batch and streaming inputs.
+
+### A Delta Lake medallion flow
+
+Process data through bronze, silver and gold layers in Databricks using Delta Lake, with transformations written in PySpark.
 
 ### A warehouse and reporting layer
 
@@ -243,7 +249,7 @@ Azure Data Engineering commonly connects individual services such as Data Factor
 
 ### What will I build in the course?
 
-The listed projects cover a Data Factory pipeline, a Spark transformation in Databricks, and a Synapse reporting model connected to Power BI. Ask for the current project briefs during your free demo.
+The listed projects include a Data Factory pipeline, a Spark transformation in Databricks, a bronze-silver-gold Delta Lake flow using PySpark, and a Synapse reporting model connected to Power BI. Ask for the current project briefs during your free demo.
 
 ### Is DP-203 still available?
 

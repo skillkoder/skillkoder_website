@@ -4,7 +4,7 @@
 
 Canonical page: https://skillkoder.com/blog/prompt-engineering-practical-framework/
 
-Published: 2026-12-08 · Updated: 2026-12-08 · Author: SkillKoder
+Published: 2026-12-08 · Updated: 2026-12-24 · Author: SkillKoder
 
 Prompt engineering is the practice of giving a generative AI system instructions and context that help it produce useful output. It is not a guarantee of correctness, and there is no wording that removes the need to check the answer. The most reliable gains come from defining the task clearly and reviewing the result against the original need.
 
