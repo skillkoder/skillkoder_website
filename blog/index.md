@@ -24,3 +24,6 @@ Canonical page: https://skillkoder.com/blog/
 - [What Is MCP in AI? A Guide to Model Context Protocol](https://skillkoder.com/blog/mcp-in-ai/): See how Model Context Protocol connects AI assistants to tools and data, using a read-only order lookup as an example.
 - [DP-203 Retired: Should You Take DP-700 or DP-600 in 2026?](https://skillkoder.com/blog/dp-203-retired-dp-700-vs-dp-600/): Microsoft retired DP-203 on 31 March 2025. Compare DP-700 and DP-600 side by side to decide which Microsoft Fabric certification matches your background.
 - [Azure Data Engineer Interview Questions: ADF, Databricks, PySpark & Fabric](https://skillkoder.com/blog/azure-data-engineer-interview-questions/): Practical interview questions covering Azure Data Factory, ADLS Gen2, Databricks, PySpark, Delta Lake, Azure DevOps and Microsoft Fabric.
+- [What Is RAG (Retrieval-Augmented Generation)? Architecture & Common Mistakes](https://skillkoder.com/blog/what-is-rag-retrieval-augmented-generation/): undefined
+- [LangChain vs LangGraph for AI Agents: When to Use Each](https://skillkoder.com/blog/langgraph-vs-langchain-ai-agents/): undefined
+- [5 Machine Learning Projects That Actually Hold Up in Data Science Interviews](https://skillkoder.com/blog/machine-learning-projects-for-resume/): undefined
