@@ -1,6 +1,6 @@
 # Data Science Course Online with Python and Machine Learning
 
-> SkillKoder's Data Science Course Online is a live, instructor-led program covering Python, statistics, machine learning, deep learning and natural language processing. You build portfolio projects from data cleaning through modelling to a result you can defend in an interview, with placement assistance alongside. It assumes basic Python comfort and school-level maths, and you can attend a free demo class first.
+> SkillKoder's Data Science Course Online is a live, instructor-led program (listed length: 16 weeks) covering Python, statistics, machine learning, deep learning and natural language processing. You build portfolio projects from data cleaning through modelling to a result you can defend in an interview, with placement assistance alongside. The listed course fee is ₹20,000, it assumes basic Python comfort and school-level maths, and you can attend a free demo class first.
 
 Canonical page: https://skillkoder.com/data-science-course-online/  
 Last updated: 6 December 2026  

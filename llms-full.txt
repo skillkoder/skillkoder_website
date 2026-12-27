@@ -254,7 +254,7 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 # Data Science Course Online with Python and Machine Learning
 
-> SkillKoder's Data Science Course Online is a live, instructor-led program covering Python, statistics, machine learning, deep learning and natural language processing. You build portfolio projects from data cleaning through modelling to a result you can defend in an interview, with placement assistance alongside. It assumes basic Python comfort and school-level maths, and you can attend a free demo class first.
+> SkillKoder's Data Science Course Online is a live, instructor-led program (listed length: 16 weeks) covering Python, statistics, machine learning, deep learning and natural language processing. You build portfolio projects from data cleaning through modelling to a result you can defend in an interview, with placement assistance alongside. The listed course fee is ₹20,000, it assumes basic Python comfort and school-level maths, and you can attend a free demo class first.
 
 Canonical page: https://skillkoder.com/data-science-course-online/  
 Last updated: 6 December 2026  
@@ -2173,7 +2173,7 @@ Book a free demo class, or talk to a career expert about which program fits your
 
 # Microsoft Fabric Course Online
 
-> Microsoft Fabric combines data ingestion, engineering, warehousing and reporting around OneLake. This SkillKoder pathway shows how those parts fit together, from a scheduled pipeline to a Power BI semantic model. Contact SkillKoder for current Fabric learning options, confirmed syllabus coverage, the batch timetable, and workspace or capacity requirements.
+> Microsoft Fabric combines data ingestion, engineering, warehousing and reporting around OneLake. This SkillKoder pathway shows how those parts fit together, from a scheduled pipeline to a Power BI semantic model. The listed course fee is ₹20,000, and you can book a free demo to confirm current Fabric learning options, syllabus coverage, the batch timetable, and workspace or capacity requirements.
 
 Canonical page: https://skillkoder.com/microsoft-fabric-course-online/  
 Last updated: 10 December 2026  

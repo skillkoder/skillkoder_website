@@ -1,6 +1,6 @@
 # Microsoft Fabric Course Online
 
-> Microsoft Fabric combines data ingestion, engineering, warehousing and reporting around OneLake. This SkillKoder pathway shows how those parts fit together, from a scheduled pipeline to a Power BI semantic model. Contact SkillKoder for current Fabric learning options, confirmed syllabus coverage, the batch timetable, and workspace or capacity requirements.
+> Microsoft Fabric combines data ingestion, engineering, warehousing and reporting around OneLake. This SkillKoder pathway shows how those parts fit together, from a scheduled pipeline to a Power BI semantic model. The listed course fee is ₹20,000, and you can book a free demo to confirm current Fabric learning options, syllabus coverage, the batch timetable, and workspace or capacity requirements.
 
 Canonical page: https://skillkoder.com/microsoft-fabric-course-online/  
 Last updated: 10 December 2026  
