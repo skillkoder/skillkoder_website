@@ -4,7 +4,7 @@
 
 Canonical page: https://skillkoder.com/blog/dp-203-retired-dp-700-vs-dp-600/
 
-Published: 2026-12-24 · Updated: 2026-12-24 · Author: SkillKoder
+Published: 2026-12-24 · Updated: 2026-12-30 · Author: SkillKoder
 
 ## What replaced DP-203?
 

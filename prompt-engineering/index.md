@@ -3,7 +3,7 @@
 > SkillKoder's Prompt Engineering course treats prompting as engineering: how models behave, structured prompting, building evaluation sets, retrieval and grounding, and handling failure and adversarial input such as prompt injection. You finish with a working LLM-backed application. It is for people who want reliable behaviour across thousands of real inputs, not a list of magic phrases.
 
 Canonical page: https://skillkoder.com/prompt-engineering/  
-Last updated: 6 December 2026  
+Last updated: 30 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Generative AI program](https://skillkoder.com/generative-ai/).

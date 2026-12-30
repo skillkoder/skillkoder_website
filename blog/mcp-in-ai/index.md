@@ -4,7 +4,7 @@
 
 Canonical page: https://skillkoder.com/blog/mcp-in-ai/
 
-Published: 2026-12-10 · Updated: 2026-12-10 · Author: SkillKoder
+Published: 2026-12-10 · Updated: 2026-12-30 · Author: SkillKoder
 
 ## How does Model Context Protocol work?
 

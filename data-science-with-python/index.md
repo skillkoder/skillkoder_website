@@ -3,7 +3,7 @@
 > SkillKoder's Data Science with Python course teaches the Python stack in the order you need it: pandas and NumPy for data preparation, scikit-learn for modelling, then TensorFlow and PyTorch for deep learning, with a strong emphasis on honest evaluation. It assumes basic Python comfort and ends in a complete modelling workflow on a real dataset.
 
 Canonical page: https://skillkoder.com/data-science-with-python/  
-Last updated: 6 December 2026  
+Last updated: 30 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Data Science program](https://skillkoder.com/data-science-course-online/).

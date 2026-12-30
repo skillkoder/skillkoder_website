@@ -1717,7 +1717,7 @@ Book a free demo class, or talk to a career expert about which program fits your
 > SkillKoder's Data Science with Python course teaches the Python stack in the order you need it: pandas and NumPy for data preparation, scikit-learn for modelling, then TensorFlow and PyTorch for deep learning, with a strong emphasis on honest evaluation. It assumes basic Python comfort and ends in a complete modelling workflow on a real dataset.
 
 Canonical page: https://skillkoder.com/data-science-with-python/  
-Last updated: 6 December 2026  
+Last updated: 30 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Data Science program](https://skillkoder.com/data-science-course-online/).
@@ -1937,7 +1937,7 @@ Book a free demo class, or talk to a career expert about which program fits your
 > SkillKoder's Prompt Engineering course treats prompting as engineering: how models behave, structured prompting, building evaluation sets, retrieval and grounding, and handling failure and adversarial input such as prompt injection. You finish with a working LLM-backed application. It is for people who want reliable behaviour across thousands of real inputs, not a list of magic phrases.
 
 Canonical page: https://skillkoder.com/prompt-engineering/  
-Last updated: 6 December 2026  
+Last updated: 30 December 2026  
 Provider: SkillKoder (https://skillkoder.com/)
 
 This is a focused route within the [Generative AI program](https://skillkoder.com/generative-ai/).
@@ -5310,7 +5310,7 @@ Yes. You still have to get the data out before you can model it, and this surpri
 
 Canonical page: https://skillkoder.com/blog/skills-required-to-become-a-data-analyst/
 
-Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
+Published: 2026-08-01 · Updated: 2026-12-30 · Author: SkillKoder
 
 Search this question and you will find lists of twenty skills, which is unhelpful in a specific way: it gives no sense of proportion. Some of these matter enormously and some are nice to have, and treating them equally is how people spend six months on the wrong things.
 
@@ -5601,7 +5601,7 @@ Traditional ML mostly predicts or classifies from a fixed set of outputs — spa
 
 Canonical page: https://skillkoder.com/blog/sql-for-data-analytics-beginners/
 
-Published: 2026-12-08 · Updated: 2026-12-24 · Author: SkillKoder
+Published: 2026-12-08 · Updated: 2026-12-30 · Author: SkillKoder
 
 SQL is how analysts ask a relational database for the rows and summaries they need. The first useful goal is not knowing every command; it is being able to turn a clear business question into a query and explain what the result includes.
 
@@ -6106,7 +6106,7 @@ Only when the tool and use case are approved under your organisation's policies.
 
 Canonical page: https://skillkoder.com/blog/microsoft-fabric-vs-azure-databricks/
 
-Published: 2026-12-08 · Updated: 2026-12-08 · Author: SkillKoder
+Published: 2026-12-08 · Updated: 2026-12-30 · Author: SkillKoder
 
 > **Short answer** Choose Microsoft Fabric when your immediate goal is an integrated Microsoft analytics path with OneLake and Power BI. Choose Azure Databricks when your target team or workload is built around Databricks engineering and Spark. Neither platform is universally better; compare the workload, governance and operating requirements.
 
@@ -6276,7 +6276,7 @@ For a beginner, completing one project on one platform is a manageable starting 
 
 Canonical page: https://skillkoder.com/blog/mcp-in-ai/
 
-Published: 2026-12-10 · Updated: 2026-12-10 · Author: SkillKoder
+Published: 2026-12-10 · Updated: 2026-12-30 · Author: SkillKoder
 
 ## How does Model Context Protocol work?
 
@@ -6335,7 +6335,7 @@ Yes. An MCP server can expose a search tool or document resource that supplies c
 
 Canonical page: https://skillkoder.com/blog/dp-203-retired-dp-700-vs-dp-600/
 
-Published: 2026-12-24 · Updated: 2026-12-24 · Author: SkillKoder
+Published: 2026-12-24 · Updated: 2026-12-30 · Author: SkillKoder
 
 ## What replaced DP-203?
 

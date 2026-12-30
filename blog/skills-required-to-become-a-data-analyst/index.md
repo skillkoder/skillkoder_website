@@ -4,7 +4,7 @@
 
 Canonical page: https://skillkoder.com/blog/skills-required-to-become-a-data-analyst/
 
-Published: 2026-08-01 · Updated: 2026-08-01 · Author: SkillKoder
+Published: 2026-08-01 · Updated: 2026-12-30 · Author: SkillKoder
 
 Search this question and you will find lists of twenty skills, which is unhelpful in a specific way: it gives no sense of proportion. Some of these matter enormously and some are nice to have, and treating them equally is how people spend six months on the wrong things.
 
